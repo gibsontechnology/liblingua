@@ -44,7 +44,7 @@ export default function Sidebar({ compact = false }) {
 
         {/* Same rule as ProtectedRoute's adminOnly guard, so researchers and
             governance signers can reach the Admin Panel they are allowed into. */}
-        {(user?.is_admin || ['RESEARCHER', 'MODERATOR', 'ANALYST'].includes(user?.role)) && (
+        {(user?.is_admin || ['SUPER_ADMIN', 'ADMIN', 'RESEARCHER', 'MODERATOR', 'ANALYST'].includes(user?.role)) && (
           <>
             <div className={`pt-3 pb-1 px-1 ${compact ? 'hidden' : ''}`}>
               <p className="text-[10px] font-semibold uppercase tracking-widest text-gray-400">Admin</p>

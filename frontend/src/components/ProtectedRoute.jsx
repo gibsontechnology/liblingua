@@ -20,8 +20,8 @@ export default function ProtectedRoute({ children, adminOnly = false }) {
   // SSO users who haven't filled in their profile yet
   if (!user.is_profile_complete) return <Navigate to="/auth/complete" replace />;
 
-  const hasAdminAccess = user.is_admin || user.role === 'RESEARCHER' ||
-    user.role === 'MODERATOR' || user.role === 'ANALYST';
+  const hasAdminAccess = user.is_admin ||
+    ['SUPER_ADMIN', 'ADMIN', 'RESEARCHER', 'MODERATOR', 'ANALYST'].includes(user.role);
   if (adminOnly && !hasAdminAccess) return <Navigate to="/dashboard" replace />;
 
   return children;
