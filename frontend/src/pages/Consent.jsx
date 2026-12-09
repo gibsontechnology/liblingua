@@ -1,5 +1,6 @@
 import { useEffect, useState } from 'react';
 import Sidebar from '../components/Sidebar';
+import PolicyDocumentModal from '../components/PolicyDocumentModal';
 import { getActiveConsentPolicies, getMyConsent, recordConsent } from '../api/consent';
 
 const LABELS = {
@@ -18,6 +19,8 @@ export default function Consent() {
   const [selected, setSelected] = useState({});
   const [message, setMessage] = useState('');
   const [saving, setSaving] = useState(false);
+  const [reader, setReader] = useState(null); // null | 'read' | 'grant'
+  const [readPolicyId, setReadPolicyId] = useState(null);
 
   const load = async () => {
     const [policyResponse, consentResponse] = await Promise.all([getActiveConsentPolicies(), getMyConsent()]);
@@ -59,7 +62,7 @@ export default function Consent() {
           <div className="card">
             <div className="flex justify-between gap-4 mb-4">
               <div><h2 className="font-bold">{activePolicy.title}</h2><p className="text-sm text-gray-500">Version {activePolicy.version}</p></div>
-              {activePolicy.content_url && <a className="text-liberia-blue underline text-sm" href={activePolicy.content_url} target="_blank" rel="noreferrer">Read the document</a>}
+              {activePolicy.content_url && <button type="button" className="text-liberia-blue underline text-sm whitespace-nowrap" onClick={() => setReader('read')}>Read the document</button>}
             </div>
             <div className="space-y-3">
               {Object.entries(LABELS).map(([scope, label]) => (
@@ -70,12 +73,26 @@ export default function Consent() {
               ))}
             </div>
             <div className="flex gap-3 mt-5">
-              <button className="btn-primary" disabled={saving} onClick={() => submit('GRANTED')}>Record selected grants</button>
+              {/* Granting always follows a full read of the exact consent text in this visit. */}
+              <button className="btn-primary" disabled={saving || !Object.values(selected).some(Boolean)}
+                onClick={() => (activePolicy.content_url && readPolicyId !== activePolicy.id ? setReader('grant') : submit('GRANTED'))}>Record selected grants</button>
               <button className="btn-secondary" disabled={saving} onClick={() => submit('WITHDRAWN')}>Withdraw selected scopes</button>
             </div>
           </div>
         )}
         {current?.events?.length > 0 && <div className="card mt-5"><h2 className="font-bold mb-3">History</h2>{[...current.events].reverse().map((event) => <div key={event.id} className="border-t py-3 text-sm"><span className="font-medium">{event.decision}</span> — {event.scopes.join(', ')}<span className="block text-xs text-gray-500">{new Date(event.recorded_at).toLocaleString()}</span></div>)}</div>}
+        {reader && activePolicy && <PolicyDocumentModal
+          policy={activePolicy}
+          busy={saving}
+          onClose={() => setReader(null)}
+          acceptLabel={reader === 'grant' ? 'I have read this — record my choices' : 'I have read this document'}
+          onAccept={async () => {
+            setReadPolicyId(activePolicy.id);
+            const mode = reader;
+            setReader(null);
+            if (mode === 'grant') await submit('GRANTED');
+          }}
+        />}
       </main>
     </div>
   );

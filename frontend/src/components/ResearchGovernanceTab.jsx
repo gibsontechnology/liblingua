@@ -13,6 +13,7 @@ import {
   recordGovernanceApproval,
 } from '../api/linguisticMetadata';
 import { listReleasesAdmin } from '../api/dataset';
+import PolicyDocumentModal from './PolicyDocumentModal';
 
 function StatusBadge({ status }) {
   const style = status === 'ACTIVE' || status === 'PUBLISHED'
@@ -59,6 +60,7 @@ export default function ResearchGovernanceTab({ onNavigate }) {
   const [authorityDraft, setAuthorityDraft] = useState({ COMMUNITY: '', RESEARCH: '' });
   const [releases, setReleases] = useState([]);
   const [loading, setLoading] = useState(true);
+  const [reading, setReading] = useState(null); // { policy, approve }
   const [busy, setBusy] = useState(false);
   const [error, setError] = useState('');
   const [notice, setNotice] = useState('');
@@ -185,8 +187,10 @@ export default function ResearchGovernanceTab({ onNavigate }) {
         <div className="grid lg:grid-cols-2 gap-4">
           {policies.map((policy) => <div key={policy.id} className="card !p-5">
             <div className="flex justify-between gap-3"><div><h3 className="font-bold text-gray-900">{policy.title}</h3><p className="text-xs text-gray-500 mt-1">{policy.policy_key} · version {policy.version}</p></div><StatusBadge status={policy.status} /></div>
-            {policy.content_url && <a className="text-xs text-liberia-blue underline inline-block mt-3" href={policy.content_url} target="_blank" rel="noreferrer">Review exact document</a>}
-            <ResourceActions type="RESEARCH_POLICY" resource={policy} approvals={approvals} onAction={action} busy={busy} authorityRole={myAuthority} />
+            {policy.content_url && <button type="button" className="text-xs text-liberia-blue underline inline-block mt-3" onClick={() => setReading({ policy, approve: false })}>Review exact document</button>}
+            {/* Approving a policy always goes through the reader, so the signer sees the exact hashed text first. */}
+            <ResourceActions type="RESEARCH_POLICY" resource={policy} approvals={approvals} busy={busy} authorityRole={myAuthority}
+              onAction={(kind, ...rest) => (kind === 'approve' && policy.content_url ? setReading({ policy, approve: true }) : action(kind, ...rest))} />
           </div>)}
         </div>
       </section>
@@ -223,6 +227,13 @@ export default function ResearchGovernanceTab({ onNavigate }) {
       </section>
 
       <div className="mt-8 rounded-2xl bg-gray-950 text-white p-6 flex flex-wrap items-center justify-between gap-4"><div><h2 className="font-black">Ready to freeze a release candidate?</h2><p className="text-sm text-gray-300 mt-1">Release creation, checksums, persistent splits, and corrections are managed separately.</p></div><button className="bg-white text-gray-950 font-bold px-4 py-2 rounded-lg" onClick={() => onNavigate?.('dataset')}>Open release management</button></div>
+      {reading && <PolicyDocumentModal
+        policy={reading.policy}
+        busy={busy}
+        onClose={() => setReading(null)}
+        acceptLabel={reading.approve ? `Approve as ${myAuthority.toLowerCase()} authority` : undefined}
+        onAccept={reading.approve ? async () => { await action('approve', 'RESEARCH_POLICY', reading.policy.id, myAuthority); setReading(null); } : undefined}
+      />}
     </div>
   );
 }
