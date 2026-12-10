@@ -1,0 +1,4726 @@
+[
+    {
+      "en": "mat",
+      "kpe": "ara"
+    },
+    {
+      "en": "trousers",
+      "kpe": "bɛrɛ"
+    },
+    {
+      "en": "trap",
+      "kpe": "ƃáre"
+    },
+    {
+      "en": "ladder",
+      "kpe": "déle"
+    },
+    {
+      "en": "pot",
+      "kpe": "leɣi"
+    },
+    {
+      "en": "shirt",
+      "kpe": "yɛkɛ"
+    },
+    {
+      "en": "drum",
+      "kpe": "fɛ̂li"
+    },
+    {
+      "en": "crab",
+      "kpe": "gêeŋ"
+    },
+    {
+      "en": "cutlass",
+      "kpe": "gbêɣa"
+    },
+    {
+      "en": "butter-fly",
+      "kpe": "gwéi-gono"
+    },
+    {
+      "en": "dog",
+      "kpe": "ɣîla"
+    },
+    {
+      "en": "hammock",
+      "kpe": "làli"
+    },
+    {
+      "en": "snake",
+      "kpe": "kàli"
+    },
+    {
+      "en": "worm",
+      "kpe": "kpeli"
+    },
+    {
+      "en": "monkey",
+      "kpe": "kwala"
+    },
+    {
+      "en": "toothbrush",
+      "kpe": "lawâ"
+    },
+    {
+      "en": "tooth paste",
+      "kpe": "la waa kpolo"
+    },
+    {
+      "en": "spoon",
+      "kpe": "minâ"
+    },
+    {
+      "en": "mushroom",
+      "kpe": "féna"
+    },
+    {
+      "en": "cat",
+      "kpe": "nyàle"
+    },
+    {
+      "en": "rat",
+      "kpe": "ŋína"
+    },
+    {
+      "en": "wash",
+      "kpe": "ŋwaa"
+    },
+    {
+      "en": "lizard",
+      "kpe": "korô"
+    },
+    {
+      "en": "book",
+      "kpe": "kɔlɔ"
+    },
+    {
+      "en": "house",
+      "kpe": "pɛ́rɛ"
+    },
+    {
+      "en": "kitchen",
+      "kpe": "kêre"
+    },
+    {
+      "en": "elephant",
+      "kpe": "séle"
+    },
+    {
+      "en": "ground-nut",
+      "kpe": "telâŋ"
+    },
+    {
+      "en": "crocodile",
+      "kpe": "zûu"
+    },
+    {
+      "en": "comb",
+      "kpe": "va"
+    },
+    {
+      "en": "broom",
+      "kpe": "tɛ̃ɣɛŋ"
+    },
+    {
+      "en": "yard broom",
+      "kpe": "wawa"
+    },
+    {
+      "en": "axe",
+      "kpe": "yûɔ"
+    },
+    {
+      "en": "ant",
+      "kpe": "zaza"
+    },
+    {
+      "en": "hand, hill",
+      "kpe": "yée"
+    },
+    {
+      "en": "thread",
+      "kpe": "yèe"
+    },
+    {
+      "en": "chicken",
+      "kpe": "tɛ́ɛ"
+    },
+    {
+      "en": "bed",
+      "kpe": "gbìŋ"
+    },
+    {
+      "en": "leaf",
+      "kpe": "láa"
+    },
+    {
+      "en": "bread",
+      "kpe": "kpólo"
+    },
+    {
+      "en": "town",
+      "kpe": "taa"
+    },
+    {
+      "en": "go",
+      "kpe": "lí"
+    },
+    {
+      "en": "come",
+      "kpe": "pá"
+    },
+    {
+      "en": "law",
+      "kpe": "tɔ̂ŋ"
+    },
+    {
+      "en": "quiet",
+      "kpe": "tɔ̀ŋ"
+    },
+    {
+      "en": "hoe",
+      "kpe": "kâli"
+    },
+    {
+      "en": "sacrifice",
+      "kpe": "sâla"
+    },
+    {
+      "en": "horse",
+      "kpe": "soo"
+    },
+    {
+      "en": "dryer",
+      "kpe": "táa"
+    },
+    {
+      "en": "drier",
+      "kpe": "táa"
+    },
+    {
+      "en": "funnel",
+      "kpe": "sóo"
+    },
+    {
+      "en": "maybe",
+      "kpe": "sôla"
+    },
+    {
+      "en": "me",
+      "kpe": "ńyãa"
+    },
+    {
+      "en": "review",
+      "kpe": "sia-pôlu"
+    },
+    {
+      "en": "rabbit",
+      "kpe": "ŋela"
+    },
+    {
+      "en": "that",
+      "kpe": "tí"
+    },
+    {
+      "en": "this",
+      "kpe": "ŋí"
+    },
+    {
+      "en": "stick",
+      "kpe": "wúru"
+    },
+    {
+      "en": "tree",
+      "kpe": "wúru"
+    },
+    {
+      "en": "cut",
+      "kpe": "tee"
+    },
+    {
+      "en": "my father",
+      "kpe": "nâŋ"
+    },
+    {
+      "en": "my mother",
+      "kpe": "nee"
+    },
+    {
+      "en": "fall",
+      "kpe": "too"
+    },
+    {
+      "en": "father-in-law",
+      "kpe": "ɓɔ̂lɔ"
+    },
+    {
+      "en": "forest",
+      "kpe": "wolaa"
+    },
+    {
+      "en": "fire",
+      "kpe": "ŋɔŋ"
+    },
+    {
+      "en": "water",
+      "kpe": "yá"
+    },
+    {
+      "en": "lesson",
+      "kpe": "kɔlɔ-woo"
+    },
+    {
+      "en": "sasa",
+      "kpe": "kɛɛ̂"
+    },
+    {
+      "en": "porcupine",
+      "kpe": "pii"
+    },
+    {
+      "en": "beans",
+      "kpe": "tɔɔ"
+    },
+    {
+      "en": "beans",
+      "kpe": "tɔɔŋ"
+    },
+    {
+      "en": "wind",
+      "kpe": "fãa"
+    },
+    {
+      "en": "breeze",
+      "kpe": "fãa"
+    },
+    {
+      "en": "fish",
+      "kpe": "nyɛ̃́ɛ"
+    },
+    {
+      "en": "raccoon",
+      "kpe": "gwuye"
+    },
+    {
+      "en": "paper",
+      "kpe": "kɔlɔ-lâa"
+    },
+    {
+      "en": "rock or stone",
+      "kpe": "kɔni"
+    },
+    {
+      "en": "iron",
+      "kpe": "kɔli"
+    },
+    {
+      "en": "sheep",
+      "kpe": "ƃála"
+    },
+    {
+      "en": "goat",
+      "kpe": "ƃoli"
+    },
+    {
+      "en": "cow",
+      "kpe": "niŋa"
+    },
+    {
+      "en": "bird",
+      "kpe": "ŋɔni"
+    },
+    {
+      "en": "pig or hog",
+      "kpe": "ƃoi"
+    },
+    {
+      "en": "clothes",
+      "kpe": "seɣe"
+    },
+    {
+      "en": "grass or trash",
+      "kpe": "kala"
+    },
+    {
+      "en": "sand",
+      "kpe": "ŋãya"
+    },
+    {
+      "en": "meat",
+      "kpe": "sua"
+    },
+    {
+      "en": "soup",
+      "kpe": "láo"
+    },
+    {
+      "en": "cooked rice",
+      "kpe": "ƃá"
+    },
+    {
+      "en": "pan",
+      "kpe": "pâne"
+    },
+    {
+      "en": "cassava",
+      "kpe": "manaŋ"
+    },
+    {
+      "en": "banana",
+      "kpe": "gôi"
+    },
+    {
+      "en": "drinking cup",
+      "kpe": "kpele-kɔɛ̂ɛ"
+    },
+    {
+      "en": "umbrella",
+      "kpe": "fólo-kpanâŋ"
+    },
+    {
+      "en": "table",
+      "kpe": "têɓele"
+    },
+    {
+      "en": "orange",
+      "kpe": "gamɛ́nɛ"
+    },
+    {
+      "en": "pineapple",
+      "kpe": "kwíi-tou"
+    },
+    {
+      "en": "plantain",
+      "kpe": "gôi-kpɔ́ɔi"
+    },
+    {
+      "en": "eddoes",
+      "kpe": "gbunɔ̂-ɓele"
+    },
+    {
+      "en": "potatoes",
+      "kpe": "kúyeŋ"
+    },
+    {
+      "en": "airplane",
+      "kpe": "koôŋ-keleŋ"
+    },
+    {
+      "en": "helicopter",
+      "kpe": "koôŋ-keleŋ"
+    },
+    {
+      "en": "chair",
+      "kpe": "see-sɛŋ"
+    },
+    {
+      "en": "tree",
+      "kpe": "wúru"
+    },
+    {
+      "en": "telephone",
+      "kpe": "tóli-ɓó-kɔli"
+    },
+    {
+      "en": "bottle",
+      "kpe": "sane"
+    },
+    {
+      "en": "car",
+      "kpe": "kéleŋ"
+    },
+    {
+      "en": "cup",
+      "kpe": "kɔ̂pu"
+    },
+    {
+      "en": "cup",
+      "kpe": "kpele-kɔɛ̂ɛ"
+    },
+    {
+      "en": "duck",
+      "kpe": "kwíi-tɛɛ"
+    },
+    {
+      "en": "bowl",
+      "kpe": "kawúlu"
+    },
+    {
+      "en": "raw rice",
+      "kpe": "mɔlɔŋ"
+    },
+    {
+      "en": "moses",
+      "kpe": "mose"
+    },
+    {
+      "en": "this",
+      "kpe": "ŋí"
+    },
+    {
+      "en": "that",
+      "kpe": "tí"
+    },
+    {
+      "en": "tomorrow",
+      "kpe": "tínaa"
+    },
+    {
+      "en": "today",
+      "kpe": "sâa"
+    },
+    {
+      "en": "yesterday",
+      "kpe": "wɛɛ"
+    },
+    {
+      "en": "read",
+      "kpe": "lôno"
+    },
+    {
+      "en": "talk",
+      "kpe": "lóno"
+    },
+    {
+      "en": "talked",
+      "kpe": "lòno"
+    },
+    {
+      "en": "read it",
+      "kpe": "ǹóno"
+    },
+    {
+      "en": "temple",
+      "kpe": "ɣâla-pɛrɛ kɛ́tɛ"
+    },
+    {
+      "en": "big",
+      "kpe": "kɛ́tɛ"
+    },
+    {
+      "en": "the temple",
+      "kpe": "ŋ̀âla-pɛrɛ kɛ́tɛi"
+    },
+    {
+      "en": "jesus",
+      "kpe": "zîsɛ"
+    },
+    {
+      "en": "god",
+      "kpe": "ɣâla"
+    },
+    {
+      "en": "the people",
+      "kpe": "ǹûai"
+    },
+    {
+      "en": "people",
+      "kpe": "núu-kpune"
+    },
+    {
+      "en": "human being",
+      "kpe": "núu"
+    },
+    {
+      "en": "said",
+      "kpe": "m̀o"
+    },
+    {
+      "en": "he said",
+      "kpe": "è m̀o"
+    },
+    {
+      "en": "she said",
+      "kpe": "è m̀o"
+    },
+    {
+      "en": "he",
+      "kpe": "è"
+    },
+    {
+      "en": "she",
+      "kpe": "è"
+    },
+    {
+      "en": "it",
+      "kpe": "è"
+    },
+    {
+      "en": "he",
+      "kpe": "é"
+    },
+    {
+      "en": "she",
+      "kpe": "é"
+    },
+    {
+      "en": "it",
+      "kpe": "é"
+    },
+    {
+      "en": "israel",
+      "kpe": "eezuɛ"
+    },
+    {
+      "en": "stranger",
+      "kpe": "ŋɔ̃ya"
+    },
+    {
+      "en": "time",
+      "kpe": "tãi"
+    },
+    {
+      "en": "voice",
+      "kpe": "woo"
+    },
+    {
+      "en": "word",
+      "kpe": "wóo"
+    },
+    {
+      "en": "word",
+      "kpe": "woo"
+    },
+    {
+      "en": "long",
+      "kpe": "kôyaa"
+    },
+    {
+      "en": "room",
+      "kpe": "loŋpo"
+    },
+    {
+      "en": "gift",
+      "kpe": "sama sɛŋ"
+    },
+    {
+      "en": "gifts",
+      "kpe": "sama sãa"
+    },
+    {
+      "en": "smell",
+      "kpe": "kúŋ"
+    },
+    {
+      "en": "sweet",
+      "kpe": "nɛ̃ɛ"
+    },
+    {
+      "en": "sun",
+      "kpe": "fólo"
+    },
+    {
+      "en": "moon",
+      "kpe": "ɣáloŋ"
+    },
+    {
+      "en": "wine",
+      "kpe": "ŋwã̂ai"
+    },
+    {
+      "en": "oil",
+      "kpe": "wúlɔ"
+    },
+    {
+      "en": "song",
+      "kpe": "wule"
+    },
+    {
+      "en": "the room",
+      "kpe": "lôŋpoi"
+    },
+    {
+      "en": "me",
+      "kpe": "ńyãa"
+    },
+    {
+      "en": "me",
+      "kpe": "ŋá"
+    },
+    {
+      "en": "me",
+      "kpe": "ŋa"
+    },
+    {
+      "en": "i",
+      "kpe": "ńyãa"
+    },
+    {
+      "en": "i",
+      "kpe": "ŋá"
+    },
+    {
+      "en": "i",
+      "kpe": "ŋa"
+    },
+    {
+      "en": "jerusalem",
+      "kpe": "zerusâlɛŋ"
+    },
+    {
+      "en": "few time",
+      "kpe": "tãi kpɛ́-kpɛɛ"
+    },
+    {
+      "en": "question",
+      "kpe": "marê-kɛɛ"
+    },
+    {
+      "en": "back",
+      "kpe": "pôlu"
+    },
+    {
+      "en": "back",
+      "kpe": "bôlu"
+    },
+    {
+      "en": "my heart",
+      "kpe": "ńii"
+    },
+    {
+      "en": "properties",
+      "kpe": "kɔ̃liŋ"
+    },
+    {
+      "en": "go back",
+      "kpe": "lene pôlu"
+    },
+    {
+      "en": "go back",
+      "kpe": "lí pôlu"
+    },
+    {
+      "en": "my back",
+      "kpe": "mbôlu"
+    },
+    {
+      "en": "agree",
+      "kpe": "fáa"
+    },
+    {
+      "en": "answer",
+      "kpe": "fáa"
+    },
+    {
+      "en": "send it back",
+      "kpe": "nene pôlu"
+    },
+    {
+      "en": "send it back",
+      "kpe": "dɛɛ pôlu"
+    },
+    {
+      "en": "farm",
+      "kpe": "kpâlaŋ"
+    },
+    {
+      "en": "they",
+      "kpe": "dí"
+    },
+    {
+      "en": "they",
+      "kpe": "dîa"
+    },
+    {
+      "en": "they",
+      "kpe": "diai"
+    },
+    {
+      "en": "my hand",
+      "kpe": "ńyee"
+    },
+    {
+      "en": "his child",
+      "kpe": "ǹóŋ"
+    },
+    {
+      "en": "her child",
+      "kpe": "ǹóŋ"
+    },
+    {
+      "en": "its child",
+      "kpe": "ǹóŋ"
+    },
+    {
+      "en": "my child",
+      "kpe": "nóŋ"
+    },
+    {
+      "en": "child",
+      "kpe": "loŋ"
+    },
+    {
+      "en": "their child",
+      "kpe": "díloŋ"
+    },
+    {
+      "en": "girl child",
+      "kpe": "nɛni-lo"
+    },
+    {
+      "en": "boy child",
+      "kpe": "surɔ̂ŋ-lo"
+    },
+    {
+      "en": "honest",
+      "kpe": "teniŋ ɓô"
+    },
+    {
+      "en": "will",
+      "kpe": "pâi"
+    },
+    {
+      "en": "work",
+      "kpe": "tíi"
+    },
+    {
+      "en": "see",
+      "kpe": "káa"
+    },
+    {
+      "en": "saw",
+      "kpe": "kàa"
+    },
+    {
+      "en": "rest",
+      "kpe": "fii-tɔɔ"
+    },
+    {
+      "en": "hunger",
+      "kpe": "puru"
+    },
+    {
+      "en": "resting day",
+      "kpe": "vii-tɔɔ-ɣelei"
+    },
+    {
+      "en": "spoil",
+      "kpe": "kara"
+    },
+    {
+      "en": "cry",
+      "kpe": "wɔ́lɔ"
+    },
+    {
+      "en": "cried",
+      "kpe": "wɔ̀lɔ"
+    },
+    {
+      "en": "crying",
+      "kpe": "wɔ́lɔ-kɛ́ɛ"
+    },
+    {
+      "en": "city",
+      "kpe": "taa-lee"
+    },
+    {
+      "en": "this one",
+      "kpe": "nyíŋi"
+    },
+    {
+      "en": "that one",
+      "kpe": "nyíti"
+    },
+    {
+      "en": "load",
+      "kpe": "kpîri"
+    },
+    {
+      "en": "goods",
+      "kpe": "pɔni"
+    },
+    {
+      "en": "there",
+      "kpe": "naa"
+    },
+    {
+      "en": "there",
+      "kpe": "ǹaa"
+    },
+    {
+      "en": "you guys",
+      "kpe": "kâa"
+    },
+    {
+      "en": "you all",
+      "kpe": "kâa"
+    },
+    {
+      "en": "oh",
+      "kpe": "óo"
+    },
+    {
+      "en": "my mind",
+      "kpe": "ŋ́gili"
+    },
+    {
+      "en": "i am",
+      "kpe": "ŋ́gaa"
+    },
+    {
+      "en": "i'm",
+      "kpe": "ŋ́gaa"
+    },
+    {
+      "en": "life",
+      "kpe": "fúlu-laa"
+    },
+    {
+      "en": "understanding",
+      "kpe": "mɛni ŋá káa"
+    },
+    {
+      "en": "understand",
+      "kpe": "ŋ̀á káa"
+    },
+    {
+      "en": "understood",
+      "kpe": "ŋ̀á kàa"
+    },
+    {
+      "en": "group of women",
+      "kpe": "nɛyaa"
+    },
+    {
+      "en": "group of men",
+      "kpe": "sinaa"
+    },
+    {
+      "en": "hebrew",
+      "kpe": "ibulu"
+    },
+    {
+      "en": "beat",
+      "kpe": "lókwa"
+    },
+    {
+      "en": "beating",
+      "kpe": "lókwa"
+    },
+    {
+      "en": "english",
+      "kpe": "yeŋkêsi"
+    },
+    {
+      "en": "english language",
+      "kpe": "kwíi-woo"
+    },
+    {
+      "en": "clay",
+      "kpe": "wée"
+    },
+    {
+      "en": "chalk",
+      "kpe": "wée"
+    },
+    {
+      "en": "jump",
+      "kpe": "pili"
+    },
+    {
+      "en": "loose",
+      "kpe": "fúloŋ"
+    },
+    {
+      "en": "come out",
+      "kpe": "kula"
+    },
+    {
+      "en": "split it",
+      "kpe": "m̀éla"
+    },
+    {
+      "en": "call",
+      "kpe": "tóli"
+    },
+    {
+      "en": "call him",
+      "kpe": "dóli"
+    },
+    {
+      "en": "call her",
+      "kpe": "dóli"
+    },
+    {
+      "en": "call it",
+      "kpe": "dóli"
+    },
+    {
+      "en": "kola nut",
+      "kpe": "tulê"
+    },
+    {
+      "en": "cook it",
+      "kpe": "ŋíli"
+    },
+    {
+      "en": "throw it",
+      "kpe": "bili"
+    },
+    {
+      "en": "the work",
+      "kpe": "díi"
+    },
+    {
+      "en": "say it",
+      "kpe": "m̀ó"
+    },
+    {
+      "en": "loosen it",
+      "kpe": "vúloŋ"
+    },
+    {
+      "en": "take it out",
+      "kpe": "gula"
+    },
+    {
+      "en": "drag it",
+      "kpe": "ŋala"
+    },
+    {
+      "en": "stay",
+      "kpe": "lɛɛ"
+    },
+    {
+      "en": "stay there",
+      "kpe": "lɛɛ naa"
+    },
+    {
+      "en": "rope",
+      "kpe": "ɣɛli"
+    },
+    {
+      "en": "kill it",
+      "kpe": "baa"
+    },
+    {
+      "en": "kemah",
+      "kpe": "kema"
+    },
+    {
+      "en": "kponto",
+      "kpe": "kpɔŋtoo"
+    },
+    {
+      "en": "box",
+      "kpe": "gãlai"
+    },
+    {
+      "en": "the men",
+      "kpe": "gbakolo-ŋai"
+    },
+    {
+      "en": "their ears",
+      "kpe": "díwoli"
+    },
+    {
+      "en": "gun",
+      "kpe": "gbana"
+    },
+    {
+      "en": "sit down",
+      "kpe": "see"
+    },
+    {
+      "en": "see",
+      "kpe": "pɔlɔ"
+    },
+    {
+      "en": "their children",
+      "kpe": "dílônii"
+    },
+    {
+      "en": "the children",
+      "kpe": "nĩa-pɛlɛɛi"
+    },
+    {
+      "en": "bush dog",
+      "kpe": "bàla"
+    },
+    {
+      "en": "very much",
+      "kpe": "basa"
+    },
+    {
+      "en": "ability",
+      "kpe": "pɔri-maa"
+    },
+    {
+      "en": "abandoned farm",
+      "kpe": "kpɔ̃̂ɔ"
+    },
+    {
+      "en": "ability to do something",
+      "kpe": "pɔ̂ri"
+    },
+    {
+      "en": "able",
+      "kpe": "pɔ̂ri"
+    },
+    {
+      "en": "abode of the dead",
+      "kpe": "saa taa"
+    },
+    {
+      "en": "abortion",
+      "kpe": "koo kara"
+    },
+    {
+      "en": "about",
+      "kpe": "é pîlaŋ ma"
+    },
+    {
+      "en": "above",
+      "kpe": "ɣelêi pere"
+    },
+    {
+      "en": "abroad",
+      "kpe": "kíi taa"
+    },
+    {
+      "en": "abruptly",
+      "kpe": "wéŋ"
+    },
+    {
+      "en": "abusive language",
+      "kpe": "larâŋ"
+    },
+    {
+      "en": "accumulate",
+      "kpe": "kpɔŋ"
+    },
+    {
+      "en": "accusation",
+      "kpe": "mâa-kulai"
+    },
+    {
+      "en": "accusation",
+      "kpe": "ma-kulai"
+    },
+    {
+      "en": "ache",
+      "kpe": "sóli"
+    },
+    {
+      "en": "aching bones",
+      "kpe": "kao soli"
+    },
+    {
+      "en": "aquatic creature",
+      "kpe": "yâi-sɛŋ"
+    },
+    {
+      "en": "acrobat",
+      "kpe": "kɔŋkpá tee-nuu"
+    },
+    {
+      "en": "acrobat performance",
+      "kpe": "kɔŋkpá teeɛ"
+    },
+    {
+      "en": "action",
+      "kpe": "kɛ́-mɛni"
+    },
+    {
+      "en": "action",
+      "kpe": "sɔŋ"
+    },
+    {
+      "en": "actions",
+      "kpe": "tûa-pere"
+    },
+    {
+      "en": "acts",
+      "kpe": "kɛ́ni"
+    },
+    {
+      "en": "adequacy",
+      "kpe": "gula-kɛɛ-ɓolaa"
+    },
+    {
+      "en": "adequate",
+      "kpe": "gula-kɛɛ-ɓoɔ"
+    },
+    {
+      "en": "adultery",
+      "kpe": "wuluwulu kɛ́ɛ"
+    },
+    {
+      "en": "adultery",
+      "kpe": "kule"
+    },
+    {
+      "en": "adult male",
+      "kpe": "kpakolo"
+    },
+    {
+      "en": "adversary",
+      "kpe": "tɔɔ-maa-nuu"
+    },
+    {
+      "en": "advice",
+      "kpe": "lia woo"
+    },
+    {
+      "en": "advise",
+      "kpe": "teniŋ-tɔɔ"
+    },
+    {
+      "en": "my ear",
+      "kpe": "ŋ́oli"
+    },
+    {
+      "en": "her ear",
+      "kpe": "ŋ̀óli"
+    },
+    {
+      "en": "his ear",
+      "kpe": "ŋ̀óli"
+    },
+    {
+      "en": "affront",
+      "kpe": "tɛ́-ŋɛi"
+    },
+    {
+      "en": "afraid",
+      "kpe": "nyɔ̀ɔ"
+    },
+    {
+      "en": "afraid",
+      "kpe": "yao"
+    },
+    {
+      "en": "afternoon",
+      "kpe": "fólomaaláa"
+    },
+    {
+      "en": "again",
+      "kpe": "ŋɔ́nɔ"
+    },
+    {
+      "en": "against",
+      "kpe": "tɔɔmaa"
+    },
+    {
+      "en": "against",
+      "kpe": "nyãma"
+    },
+    {
+      "en": "agitate",
+      "kpe": "yá ɣiliŋ"
+    },
+    {
+      "en": "agree",
+      "kpe": "wóo láa"
+    },
+    {
+      "en": "agree",
+      "kpe": "fáa"
+    },
+    {
+      "en": "aim",
+      "kpe": "téniŋ"
+    },
+    {
+      "en": "a little",
+      "kpe": "kuro"
+    },
+    {
+      "en": "alive",
+      "kpe": "fúlu"
+    },
+    {
+      "en": "already",
+      "kpe": "gbâa"
+    },
+    {
+      "en": "amen",
+      "kpe": "é kɛ́ tí"
+    },
+    {
+      "en": "antenna",
+      "kpe": "fili"
+    },
+    {
+      "en": "anteater",
+      "kpe": "sɔ̂ɔ"
+    },
+    {
+      "en": "anus",
+      "kpe": "wûlaŋ ŋá"
+    },
+    {
+      "en": "any longer",
+      "kpe": "lâa"
+    },
+    {
+      "en": "appall",
+      "kpe": "lɛ́"
+    },
+    {
+      "en": "appoint",
+      "kpe": "see kìli"
+    },
+    {
+      "en": "area",
+      "kpe": "kwaa ma"
+    },
+    {
+      "en": "under",
+      "kpe": "mù"
+    },
+    {
+      "en": "on",
+      "kpe": "ma"
+    },
+    {
+      "en": "in",
+      "kpe": "su"
+    },
+    {
+      "en": "we",
+      "kpe": "kú"
+    },
+    {
+      "en": "we",
+      "kpe": "kûa"
+    },
+    {
+      "en": "us",
+      "kpe": "kú"
+    },
+    {
+      "en": "us",
+      "kpe": "kûa"
+    },
+    {
+      "en": "mouth",
+      "kpe": "lá"
+    },
+    {
+      "en": "foot",
+      "kpe": "kɔ́ɔ"
+    },
+    {
+      "en": "head",
+      "kpe": "ŋûŋ"
+    },
+    {
+      "en": "yes",
+      "kpe": "ôoei"
+    },
+    {
+      "en": "no",
+      "kpe": "kpa"
+    },
+    {
+      "en": "lie",
+      "kpe": "lɛ́ɛ"
+    },
+    {
+      "en": "true",
+      "kpe": "tɔ̃yâ"
+    },
+    {
+      "en": "work",
+      "kpe": "tíi"
+    },
+    {
+      "en": "who?",
+      "kpe": "gbɛ̂ɛ?"
+    },
+    {
+      "en": "come",
+      "kpe": "pá"
+    },
+    {
+      "en": "called",
+      "kpe": "tòli"
+    },
+    {
+      "en": "what?",
+      "kpe": "lé?"
+    },
+    {
+      "en": "over",
+      "kpe": "mɛi"
+    },
+    {
+      "en": "above",
+      "kpe": "mɛi"
+    },
+    {
+      "en": "bought",
+      "kpe": "yà"
+    },
+    {
+      "en": "buy",
+      "kpe": "ya"
+    },
+    {
+      "en": "change",
+      "kpe": "péniŋ"
+    },
+    {
+      "en": "magic",
+      "kpe": "péniŋ"
+    },
+    {
+      "en": "line",
+      "kpe": "péniŋ"
+    },
+    {
+      "en": "see",
+      "kpe": "káa"
+    },
+    {
+      "en": "saw",
+      "kpe": "gàa"
+    },
+    {
+      "en": "song",
+      "kpe": "wule"
+    },
+    {
+      "en": "fine",
+      "kpe": "lɛ́lɛ"
+    },
+    {
+      "en": "gun",
+      "kpe": "gbâna"
+    },
+    {
+      "en": "shoot",
+      "kpe": "pɔra"
+    },
+    {
+      "en": "miss",
+      "kpe": "pɔra"
+    },
+    {
+      "en": "feast",
+      "kpe": "kúu"
+    },
+    {
+      "en": "the men",
+      "kpe": "zinâai"
+    },
+    {
+      "en": "the women",
+      "kpe": "nɛyâai"
+    },
+    {
+      "en": "lapper",
+      "kpe": "lâpa"
+    },
+    {
+      "en": "pan",
+      "kpe": "pâne"
+    },
+    {
+      "en": "one",
+      "kpe": "tɔn"
+    },
+    {
+      "en": "build",
+      "kpe": "tɔɔ"
+    },
+    {
+      "en": "stand",
+      "kpe": "tɔɔ"
+    },
+    {
+      "en": "heart",
+      "kpe": "líi"
+    },
+    {
+      "en": "table",
+      "kpe": "têɓele"
+    },
+    {
+      "en": "argument",
+      "kpe": "laa saa"
+    },
+    {
+      "en": "argument",
+      "kpe": "sîa too"
+    },
+    {
+      "en": "ark",
+      "kpe": "yá ŋá keleŋ"
+    },
+    {
+      "en": "arm",
+      "kpe": "yée"
+    },
+    {
+      "en": "arm",
+      "kpe": "ɓôoŋ"
+    },
+    {
+      "en": "waste",
+      "kpe": "pú"
+    },
+    {
+      "en": "run away",
+      "kpe": "pú"
+    },
+    {
+      "en": "armament",
+      "kpe": "kɔ́ kɔ-sɛŋ"
+    },
+    {
+      "en": "armor",
+      "kpe": "kɔli-kalaŋ"
+    },
+    {
+      "en": "armpit",
+      "kpe": "kpûmuŋ"
+    },
+    {
+      "en": "army",
+      "kpe": "kɔ́-kpɔŋ"
+    },
+    {
+      "en": "arrogant",
+      "kpe": "fúraŋ"
+    },
+    {
+      "en": "arrow",
+      "kpe": "tɔ̃a"
+    },
+    {
+      "en": "arrowhead",
+      "kpe": "sɔ̀la"
+    },
+    {
+      "en": "arrow poison",
+      "kpe": "mɛɛ"
+    },
+    {
+      "en": "art",
+      "kpe": "yɛrɛ"
+    },
+    {
+      "en": "as",
+      "kpe": "yɛ̂ɛ"
+    },
+    {
+      "en": "like",
+      "kpe": "yɛ̂ɛ"
+    },
+    {
+      "en": "ascend",
+      "kpe": "tɛ́"
+    },
+    {
+      "en": "climb",
+      "kpe": "tɛ́"
+    },
+    {
+      "en": "ashamed",
+      "kpe": "ŋumɛ"
+    },
+    {
+      "en": "ashes",
+      "kpe": "luu"
+    },
+    {
+      "en": "as if",
+      "kpe": "gɛ́ɛ yɛ̂ɛ"
+    },
+    {
+      "en": "ask",
+      "kpe": "fɛli"
+    },
+    {
+      "en": "ass",
+      "kpe": "wɛlɛ-soo"
+    },
+    {
+      "en": "asphalt",
+      "kpe": "kotâa"
+    },
+    {
+      "en": "assemble",
+      "kpe": "kpɔŋ"
+    },
+    {
+      "en": "assignment",
+      "kpe": "kɔlɔ-woo"
+    },
+    {
+      "en": "assistance",
+      "kpe": "kpɔŋ maa"
+    },
+    {
+      "en": "at all",
+      "kpe": "à bɛnɛ kpîŋ"
+    },
+    {
+      "en": "at all",
+      "kpe": "à dɔnɔ kpîŋ"
+    },
+    {
+      "en": "atlantic ocean",
+      "kpe": "yúo"
+    },
+    {
+      "en": "at noon",
+      "kpe": "fólo tɛ́ɛ ŋuŋ ma"
+    },
+    {
+      "en": "attack",
+      "kpe": "pɛ́lɛ máa"
+    },
+    {
+      "en": "attention",
+      "kpe": "ŋɛ́i-pɔɔ"
+    },
+    {
+      "en": "attic",
+      "kpe": "kêrei"
+    },
+    {
+      "en": "attractive",
+      "kpe": "ŋɛ́i tɔɔ"
+    },
+    {
+      "en": "august",
+      "kpe": "manâai"
+    },
+    {
+      "en": "aunt",
+      "kpe": "mɛ̃ɛ"
+    },
+    {
+      "en": "automobile",
+      "kpe": "môto"
+    },
+    {
+      "en": "award",
+      "kpe": "ɓâa"
+    },
+    {
+      "en": "award gift",
+      "kpe": "maa-pu"
+    },
+    {
+      "en": "awl",
+      "kpe": "seme"
+    },
+    {
+      "en": "baby",
+      "kpe": "kwâtara"
+    },
+    {
+      "en": "baby",
+      "kpe": "lôkuro"
+    },
+    {
+      "en": "bachelor",
+      "kpe": "gòyaŋ"
+    },
+    {
+      "en": "wash",
+      "kpe": "waa"
+    },
+    {
+      "en": "bath",
+      "kpe": "waa"
+    },
+    {
+      "en": "go in",
+      "kpe": "lɔ́"
+    },
+    {
+      "en": "hair",
+      "kpe": "lêɣa"
+    },
+    {
+      "en": "nose",
+      "kpe": "sũa"
+    },
+    {
+      "en": "tongue",
+      "kpe": "nɛ́ŋ"
+    },
+    {
+      "en": "toes",
+      "kpe": "kɔ́ɔ-gbua"
+    },
+    {
+      "en": "fingers",
+      "kpe": "yée-gbua"
+    },
+    {
+      "en": "bad odor",
+      "kpe": "fɛlu"
+    },
+    {
+      "en": "ugly",
+      "kpe": "nyɔ́ŋ"
+    },
+    {
+      "en": "bad",
+      "kpe": "nyɔ́ŋ"
+    },
+    {
+      "en": "bag",
+      "kpe": "ɓɔrɔ"
+    },
+    {
+      "en": "bail",
+      "kpe": "bɔ̂ŋ"
+    },
+    {
+      "en": "bake",
+      "kpe": "ɣelêŋ"
+    },
+    {
+      "en": "baking powder",
+      "kpe": "kpólo tɛ sɛŋ"
+    },
+    {
+      "en": "baking soda",
+      "kpe": "kpolo ŋwana"
+    },
+    {
+      "en": "banana head",
+      "kpe": "gôi ŋuŋ"
+    },
+    {
+      "en": "bank of river",
+      "kpe": "ya kaŋ"
+    },
+    {
+      "en": "barber",
+      "kpe": "ŋuŋ-ɓo-kɛ́-nuu"
+    },
+    {
+      "en": "bark",
+      "kpe": "kpéɣe"
+    },
+    {
+      "en": "barracks",
+      "kpe": "kúbi"
+    },
+    {
+      "en": "barren",
+      "kpe": "kpóma"
+    },
+    {
+      "en": "basket ball",
+      "kpe": "tuma-bɔɔ"
+    },
+    {
+      "en": "bead(s)",
+      "kpe": "kɔyɛ̂ŋ"
+    },
+    {
+      "en": "bead(s)",
+      "kpe": "kɔɛ̂ŋ"
+    },
+    {
+      "en": "do",
+      "kpe": "kɛ́"
+    },
+    {
+      "en": "doing",
+      "kpe": "kɛ̂i"
+    },
+    {
+      "en": "doing",
+      "kpe": "gɛ̂i"
+    },
+    {
+      "en": "chalk",
+      "kpe": "wée"
+    },
+    {
+      "en": "bear",
+      "kpe": "ditala"
+    },
+    {
+      "en": "beard",
+      "kpe": "lá leɣa"
+    },
+    {
+      "en": "beard",
+      "kpe": "nɛ̂ɣɛ̃ŋ mu leɣa"
+    },
+    {
+      "en": "cooked rice",
+      "kpe": "ɓá"
+    },
+    {
+      "en": "bear fruit",
+      "kpe": "ɓá"
+    },
+    {
+      "en": "bear a child",
+      "kpe": "lóŋ káa"
+    },
+    {
+      "en": "beg for rice",
+      "kpe": "zàkpa"
+    },
+    {
+      "en": "beggar",
+      "kpe": "lii kpɛ nuu"
+    },
+    {
+      "en": "begging child",
+      "kpe": "tɔɔ-lii"
+    },
+    {
+      "en": "behold",
+      "kpe": "mɛ̀nɛ kɛ̂ɛ"
+    },
+    {
+      "en": "behold",
+      "kpe": "à mɛnɛ kɛ̂ɛ"
+    },
+    {
+      "en": "belch",
+      "kpe": "kilɛ̂"
+    },
+    {
+      "en": "belief",
+      "kpe": "kili-kpanaŋ"
+    },
+    {
+      "en": "belief",
+      "kpe": "làala"
+    },
+    {
+      "en": "bell",
+      "kpe": "tániŋ"
+    },
+    {
+      "en": "belly harp",
+      "kpe": "kɔnîŋ"
+    },
+    {
+      "en": "belt",
+      "kpe": "bɛ̂ti"
+    },
+    {
+      "en": "bark",
+      "kpe": "kpéɣe"
+    },
+    {
+      "en": "bark of a tree",
+      "kpe": "wúru kalaŋ"
+    },
+    {
+      "en": "bark of a tree",
+      "kpe": "wúru kɔlɔ"
+    },
+    {
+      "en": "barren",
+      "kpe": "kpóma"
+    },
+    {
+      "en": "biggest",
+      "kpe": "gɛ́tɛ-ɣelei"
+    },
+    {
+      "en": "bile",
+      "kpe": "gbɛ̃ɛ"
+    },
+    {
+      "en": "bilharzia",
+      "kpe": "koleŋ kɔlɔ-fela"
+    },
+    {
+      "en": "big like bread",
+      "kpe": "fuŋkpaŋ"
+    },
+    {
+      "en": "big man",
+      "kpe": "láa maa nuu"
+    },
+    {
+      "en": "big river",
+      "kpe": "ya ɓɔ̂lɔ"
+    },
+    {
+      "en": "big river",
+      "kpe": "ya-lee"
+    },
+    {
+      "en": "billy-goat",
+      "kpe": "ɓoli-sirɛ"
+    },
+    {
+      "en": "bird's nest",
+      "kpe": "ŋɔni-taa"
+    },
+    {
+      "en": "bit",
+      "kpe": "kpua"
+    },
+    {
+      "en": "short",
+      "kpe": "kpua"
+    },
+    {
+      "en": "biting thing",
+      "kpe": "nyíŋ-sɛŋ"
+    },
+    {
+      "en": "bits of food",
+      "kpe": "pɛnɛ"
+    },
+    {
+      "en": "bitter",
+      "kpe": "ŋwána"
+    },
+    {
+      "en": "bitter",
+      "kpe": "ŋiɛ"
+    },
+    {
+      "en": "bitter ball",
+      "kpe": "kêtele"
+    },
+    {
+      "en": "bitter ball (vegetable)",
+      "kpe": "kɔ̀lɛɛ"
+    },
+    {
+      "en": "bitterly",
+      "kpe": "tálaŋtalaŋ"
+    },
+    {
+      "en": "bitter root",
+      "kpe": "láawɔ"
+    },
+    {
+      "en": "bitter",
+      "kpe": "kpona"
+    },
+    {
+      "en": "sour",
+      "kpe": "kpona"
+    },
+    {
+      "en": "bitter sweet",
+      "kpe": "ŋɛiŋɛi"
+    },
+    {
+      "en": "blessing",
+      "kpe": "lûa-woo"
+    },
+    {
+      "en": "blessing",
+      "kpe": "ya-luaŋ"
+    },
+    {
+      "en": "blessing",
+      "kpe": "lûa"
+    },
+    {
+      "en": "blind person",
+      "kpe": "ŋɛi-pu-nuu"
+    },
+    {
+      "en": "bitter tasting",
+      "kpe": "ŋwânai"
+    },
+    {
+      "en": "black",
+      "kpe": "tɛi"
+    },
+    {
+      "en": "black ant",
+      "kpe": "koâ"
+    },
+    {
+      "en": "black ant",
+      "kpe": "pumu"
+    },
+    {
+      "en": "black antelope",
+      "kpe": "wóloŋ"
+    },
+    {
+      "en": "black black antelope",
+      "kpe": "ɓɛ́ɛla"
+    },
+    {
+      "en": "black cobra",
+      "kpe": "gbɔ́ŋ wuruŋ"
+    },
+    {
+      "en": "black color dye",
+      "kpe": "póna"
+    },
+    {
+      "en": "black deer",
+      "kpe": "tɛɛ̂"
+    },
+    {
+      "en": "black pepper",
+      "kpe": "sɛ̃ɛya"
+    },
+    {
+      "en": "black sheep",
+      "kpe": "gɔ̃̀ɔ ɓala"
+    },
+    {
+      "en": "blacksmith",
+      "kpe": "kɔli ɣale-nuu"
+    },
+    {
+      "en": "blacksmith's anvil",
+      "kpe": "sumo"
+    },
+    {
+      "en": "blacksmith's bellow",
+      "kpe": "fulɛ"
+    },
+    {
+      "en": "blacksmith's hammer",
+      "kpe": "kpĩ́yɔŋ"
+    },
+    {
+      "en": "blacksmith's shop",
+      "kpe": "fulɛ kere"
+    },
+    {
+      "en": "blacksmith's pliers",
+      "kpe": "gbãyâ"
+    },
+    {
+      "en": "blacksmith's tool",
+      "kpe": "ɓáŋtalaŋ"
+    },
+    {
+      "en": "take",
+      "kpe": "siɣe"
+    },
+    {
+      "en": "took",
+      "kpe": "zìɣe"
+    },
+    {
+      "en": "flat rock",
+      "kpe": "fãya"
+    },
+    {
+      "en": "greens",
+      "kpe": "tuma-laa"
+    },
+    {
+      "en": "finish",
+      "kpe": "kpɛɛ"
+    },
+    {
+      "en": "finished",
+      "kpe": "kpɛ̀ɛ"
+    },
+    {
+      "en": "don't",
+      "kpe": "ífe"
+    },
+    {
+      "en": "await",
+      "kpe": "maa-kpɛŋ"
+    },
+    {
+      "en": "because",
+      "kpe": "kpɛ́ni fêi"
+    },
+    {
+      "en": "question",
+      "kpe": "marê-kɛɛ"
+    },
+    {
+      "en": "message",
+      "kpe": "worɛ̂ woo"
+    },
+    {
+      "en": "bone",
+      "kpe": "káo"
+    },
+    {
+      "en": "bone",
+      "kpe": "káu"
+    },
+    {
+      "en": "blood pressure",
+      "kpe": "lii kɛ̂lɛ"
+    },
+    {
+      "en": "blood vessel",
+      "kpe": "nãna"
+    },
+    {
+      "en": "bloody urine",
+      "kpe": "ŋãa-kãyaŋ"
+    },
+    {
+      "en": "bloody urine",
+      "kpe": "kãyaŋ"
+    },
+    {
+      "en": "blow",
+      "kpe": "fɛ́ɛ"
+    },
+    {
+      "en": "blow",
+      "kpe": "tua"
+    },
+    {
+      "en": "blue boil",
+      "kpe": "masa-gbala"
+    },
+    {
+      "en": "boa constrictor",
+      "kpe": "ɣíleŋ"
+    },
+    {
+      "en": "boast",
+      "kpe": "yòŋka"
+    },
+    {
+      "en": "boast",
+      "kpe": "naɣa-laa kula"
+    },
+    {
+      "en": "boaster",
+      "kpe": "ŋɛi-tɛ-nuu"
+    },
+    {
+      "en": "boat",
+      "kpe": "yaŋá-keleŋ"
+    },
+    {
+      "en": "bobbin",
+      "kpe": "lora"
+    },
+    {
+      "en": "body",
+      "kpe": "kpono"
+    },
+    {
+      "en": "bodyguard",
+      "kpe": "kɔpugâa"
+    },
+    {
+      "en": "body lice",
+      "kpe": "galakpá"
+    },
+    {
+      "en": "body part",
+      "kpe": "tɔɔ-saŋ"
+    },
+    {
+      "en": "bog",
+      "kpe": "pâra"
+    },
+    {
+      "en": "boil",
+      "kpe": "ɓɔlɔ-waa"
+    },
+    {
+      "en": "boil",
+      "kpe": "mõa"
+    },
+    {
+      "en": "boil",
+      "kpe": "mua"
+    },
+    {
+      "en": "boil",
+      "kpe": "ɣíli"
+    },
+    {
+      "en": "boil",
+      "kpe": "nɛ́ŋ"
+    },
+    {
+      "en": "bolder",
+      "kpe": "fɛ̃yɛ"
+    },
+    {
+      "en": "boldly",
+      "kpe": "séŋkeŋ"
+    },
+    {
+      "en": "bole of a tree",
+      "kpe": "kpanáŋ"
+    },
+    {
+      "en": "bolt lever",
+      "kpe": "ɓɛrɛ"
+    },
+    {
+      "en": "bolt of lightning",
+      "kpe": "ɣele-gbana-kao"
+    },
+    {
+      "en": "bond",
+      "kpe": "bɔ̂ŋ"
+    },
+    {
+      "en": "bond",
+      "kpe": "kpɔ̀ma"
+    },
+    {
+      "en": "bonus",
+      "kpe": "bɛlɛma"
+    },
+    {
+      "en": "bonus",
+      "kpe": "bɛlɛ-maa"
+    },
+    {
+      "en": "book box",
+      "kpe": "kɔlɔ kãla"
+    },
+    {
+      "en": "book cover",
+      "kpe": "kɔlɔ polu-laa"
+    },
+    {
+      "en": "book of psalms",
+      "kpe": "wule-woo-kɔlɔ"
+    },
+    {
+      "en": "booth",
+      "kpe": "ɓafa"
+    },
+    {
+      "en": "borrow",
+      "kpe": "síɣaŋ"
+    },
+    {
+      "en": "bosom",
+      "kpe": "kɔ̃́ɔŋ"
+    },
+    {
+      "en": "both",
+      "kpe": "pɛ́"
+    },
+    {
+      "en": "brown-bottle",
+      "kpe": "ɓaa-ɓɔrɔŋ"
+    },
+    {
+      "en": "bottle",
+      "kpe": "sane"
+    },
+    {
+      "en": "bottom",
+      "kpe": "ǹyéei kwára"
+    },
+    {
+      "en": "bottom",
+      "kpe": "kwára"
+    },
+    {
+      "en": "boundary",
+      "kpe": "kóyaŋ"
+    },
+    {
+      "en": "bow",
+      "kpe": "kerâŋ"
+    },
+    {
+      "en": "bow down",
+      "kpe": "pɛlɛ"
+    },
+    {
+      "en": "bow down",
+      "kpe": "maa pɛlɛ"
+    },
+    {
+      "en": "bowl",
+      "kpe": "bôo"
+    },
+    {
+      "en": "bowl",
+      "kpe": "ɓôli"
+    },
+    {
+      "en": "bowl",
+      "kpe": "gbôla"
+    },
+    {
+      "en": "box",
+      "kpe": "kãla"
+    },
+    {
+      "en": "boy",
+      "kpe": "ɓɔ̂i"
+    },
+    {
+      "en": "boy",
+      "kpe": "nêi"
+    },
+    {
+      "en": "boy",
+      "kpe": "surɔ̂ŋ"
+    },
+    {
+      "en": "thanks",
+      "kpe": "sɛɣɛ fee"
+    },
+    {
+      "en": "snail",
+      "kpe": "koleŋ"
+    },
+    {
+      "en": "blood",
+      "kpe": "ŋãa"
+    },
+    {
+      "en": "blood",
+      "kpe": "ŋãma"
+    },
+    {
+      "en": "blister",
+      "kpe": "nóra"
+    },
+    {
+      "en": "bitumen",
+      "kpe": "kotâa"
+    },
+    {
+      "en": "black snake",
+      "kpe": "vɔ̀lɔ"
+    },
+    {
+      "en": "bladder",
+      "kpe": "wolo-ya danaŋ"
+    },
+    {
+      "en": "blade",
+      "kpe": "mɛ́lɛŋ"
+    },
+    {
+      "en": "blame",
+      "kpe": "lá sɔŋ"
+    },
+    {
+      "en": "blame",
+      "kpe": "ɓâa ɓó"
+    },
+    {
+      "en": "blanket",
+      "kpe": "belaŋkîti"
+    },
+    {
+      "en": "praying to god",
+      "kpe": "ɣâla fɛliɛɛ"
+    },
+    {
+      "en": "protection",
+      "kpe": "maa kɔ̃ɔ"
+    },
+    {
+      "en": "david",
+      "kpe": "deeɓé"
+    },
+    {
+      "en": "listening",
+      "kpe": "woli-tɔɔ"
+    },
+    {
+      "en": "trouble",
+      "kpe": "mɛni kpɔ̂lu"
+    },
+    {
+      "en": "my life",
+      "kpe": "ŋáfulu-laai"
+    },
+    {
+      "en": "my enemies",
+      "kpe": "ŋ́gbɔara-ɓela"
+    },
+    {
+      "en": "hide",
+      "kpe": "loo"
+    },
+    {
+      "en": "fix",
+      "kpe": "kpɛtɛ"
+    },
+    {
+      "en": "fixed",
+      "kpe": "kpɛ̀tɛ"
+    },
+    {
+      "en": "their tongue",
+      "kpe": "dínɛŋ"
+    },
+    {
+      "en": "boneless part of meat",
+      "kpe": "kpûu"
+    },
+    {
+      "en": "bone marrow",
+      "kpe": "kpɔrɔ"
+    },
+    {
+      "en": "bone-setter",
+      "kpe": "dɔɔ ŋá-kɛ́-nuu"
+    },
+    {
+      "en": "bra",
+      "kpe": "sisi-ɓɔrɔ"
+    },
+    {
+      "en": "brace and bit tool",
+      "kpe": "fili"
+    },
+    {
+      "en": "bracelet",
+      "kpe": "yée-kwana-kɔli"
+    },
+    {
+      "en": "bracelet",
+      "kpe": "bâŋka"
+    },
+    {
+      "en": "brag",
+      "kpe": "yòŋka"
+    },
+    {
+      "en": "braid",
+      "kpe": "kpâi"
+    },
+    {
+      "en": "braid",
+      "kpe": "ŋuŋ lâa"
+    },
+    {
+      "en": "braiding",
+      "kpe": "boopôo"
+    },
+    {
+      "en": "brain",
+      "kpe": "ŋuŋ-kpɔrɔ"
+    },
+    {
+      "en": "branch of a tree",
+      "kpe": "woŋo"
+    },
+    {
+      "en": "branch of a tree",
+      "kpe": "wɔŋɔ"
+    },
+    {
+      "en": "branch of a tree",
+      "kpe": "wúru-woŋo"
+    },
+    {
+      "en": "branch of palm",
+      "kpe": "kpáleŋ"
+    },
+    {
+      "en": "branch pile",
+      "kpe": "wúru-kao kpaa"
+    },
+    {
+      "en": "brand new",
+      "kpe": "gɛ̃lɛgɛ̃lɛ"
+    },
+    {
+      "en": "brass",
+      "kpe": "ɓara"
+    },
+    {
+      "en": "brass kettle",
+      "kpe": "fási"
+    },
+    {
+      "en": "brass kettle",
+      "kpe": "taya"
+    },
+    {
+      "en": "brave fighter",
+      "kpe": "gbôlo"
+    },
+    {
+      "en": "bread",
+      "kpe": "kpólo"
+    },
+    {
+      "en": "breadfruit",
+      "kpe": "bilɛfûu"
+    },
+    {
+      "en": "breadfruit",
+      "kpe": "kwíi teya"
+    },
+    {
+      "en": "break",
+      "kpe": "wólo"
+    },
+    {
+      "en": "break",
+      "kpe": "yɔ́ɔŋ"
+    },
+    {
+      "en": "break",
+      "kpe": "ɣále"
+    },
+    {
+      "en": "break a law",
+      "kpe": "tɔ̂ŋ kara"
+    },
+    {
+      "en": "breakdown",
+      "kpe": "ŋá-kɔlɛ"
+    },
+    {
+      "en": "apart",
+      "kpe": "ŋá-kɔlɛ"
+    },
+    {
+      "en": "breast",
+      "kpe": "ŋíni"
+    },
+    {
+      "en": "breastplate",
+      "kpe": "kɔli-kalaŋ"
+    },
+    {
+      "en": "breathe",
+      "kpe": "lɛ̂wo"
+    },
+    {
+      "en": "bribe",
+      "kpe": "yee-pɛlɛ-na-sɛŋ"
+    },
+    {
+      "en": "bridegroom",
+      "kpe": "nɛnî-kula-nuu"
+    },
+    {
+      "en": "bride price",
+      "kpe": "nɛnî maa-sɛŋ (-kao)"
+    },
+    {
+      "en": "bride price",
+      "kpe": "ɓɔlɔ-pere"
+    },
+    {
+      "en": "bride price",
+      "kpe": "ɓɔlɔ-pere kolo"
+    },
+    {
+      "en": "bride price",
+      "kpe": "maa-sɛŋ kɔlɛɛ"
+    },
+    {
+      "en": "bridge",
+      "kpe": "kpáwɔ"
+    },
+    {
+      "en": "bridge type",
+      "kpe": "laa"
+    },
+    {
+      "en": "bright",
+      "kpe": "yɛrɛŋyɛrɛŋ"
+    },
+    {
+      "en": "brightness",
+      "kpe": "fólolaa"
+    },
+    {
+      "en": "bring it",
+      "kpe": "pála"
+    },
+    {
+      "en": "bring it",
+      "kpe": "tĩɛ"
+    },
+    {
+      "en": "bring down",
+      "kpe": "yeŋ"
+    },
+    {
+      "en": "bring up",
+      "kpe": "ŋá kɔ́ŋ"
+    },
+    {
+      "en": "broken pieces of wood",
+      "kpe": "kálaŋ"
+    },
+    {
+      "en": "broth",
+      "kpe": "láo"
+    },
+    {
+      "en": "brown color",
+      "kpe": "sôo"
+    },
+    {
+      "en": "brown color",
+      "kpe": "sûwo"
+    },
+    {
+      "en": "bruise",
+      "kpe": "kpimîliŋ"
+    },
+    {
+      "en": "bruise",
+      "kpe": "saa"
+    },
+    {
+      "en": "bruised area",
+      "kpe": "gbimîliŋ"
+    },
+    {
+      "en": "brush",
+      "kpe": "ɓó"
+    },
+    {
+      "en": "brush",
+      "kpe": "fála"
+    },
+    {
+      "en": "brushwood",
+      "kpe": "kpɔlɔ"
+    },
+    {
+      "en": "bud",
+      "kpe": "kpúlɔ"
+    },
+    {
+      "en": "bud",
+      "kpe": "tɛ́niŋ"
+    },
+    {
+      "en": "bug",
+      "kpe": "kolo"
+    },
+    {
+      "en": "bug-a-bug",
+      "kpe": "sina"
+    },
+    {
+      "en": "bulging",
+      "kpe": "kpúyɔɔ"
+    },
+    {
+      "en": "bulky",
+      "kpe": "bàyi"
+    },
+    {
+      "en": "bull",
+      "kpe": "niŋa-sirɛ"
+    },
+    {
+      "en": "bullfrog",
+      "kpe": "gɔ̃́ɔ"
+    },
+    {
+      "en": "bumble bee",
+      "kpe": "vɔ̃vɔ"
+    },
+    {
+      "en": "one bundle",
+      "kpe": "ɣili tɔnɔ"
+    },
+    {
+      "en": "bunds",
+      "kpe": "kâla"
+    },
+    {
+      "en": "burial feast",
+      "kpe": "fɛ̃̂ɛ kuu"
+    },
+    {
+      "en": "to burn a person or thing",
+      "kpe": "kéreŋ"
+    },
+    {
+      "en": "burning coal",
+      "kpe": "ŋɔŋ-teŋa"
+    },
+    {
+      "en": "burnt",
+      "kpe": "kpâne"
+    },
+    {
+      "en": "burnt oil",
+      "kpe": "wúlɔ kpane"
+    },
+    {
+      "en": "burp",
+      "kpe": "kilɛ̂"
+    },
+    {
+      "en": "burst",
+      "kpe": "ɓɔ́"
+    },
+    {
+      "en": "bury",
+      "kpe": "loo"
+    },
+    {
+      "en": "bury",
+      "kpe": "ŋɛ́i-sɛ̃lɛŋ"
+    },
+    {
+      "en": "bush",
+      "kpe": "lɔɔ"
+    },
+    {
+      "en": "bush baby",
+      "kpe": "kpṹɛŋ"
+    },
+    {
+      "en": "bush cow",
+      "kpe": "tou"
+    },
+    {
+      "en": "bush cow",
+      "kpe": "wóloŋ"
+    },
+    {
+      "en": "bush fowl",
+      "kpe": "kɔkwɛ̂ɛ"
+    },
+    {
+      "en": "bush near to town",
+      "kpe": "taa kpára"
+    },
+    {
+      "en": "bush not full grown",
+      "kpe": "vàla-kpau"
+    },
+    {
+      "en": "bush rope",
+      "kpe": "ɣɛli ɓɔlɔ"
+    },
+    {
+      "en": "bush species",
+      "kpe": "gbɛ̀ɣɛ"
+    },
+    {
+      "en": "bush vine",
+      "kpe": "samu ɣili-ɣɛli"
+    },
+    {
+      "en": "business",
+      "kpe": "kɛ́-tii"
+    },
+    {
+      "en": "business",
+      "kpe": "mɛni"
+    },
+    {
+      "en": "businessman",
+      "kpe": "pɔni-tɔɔ-nuu"
+    },
+    {
+      "en": "busy",
+      "kpe": "kpáaŋɔɔ"
+    },
+    {
+      "en": "but",
+      "kpe": "kɛ́ɛ"
+    },
+    {
+      "en": "but",
+      "kpe": "kɛ́lɛ"
+    },
+    {
+      "en": "but he",
+      "kpe": "ǹyaaŋ"
+    },
+    {
+      "en": "but i",
+      "kpe": "ńyaaŋ"
+    },
+    {
+      "en": "but it",
+      "kpe": "ǹyaaŋ"
+    },
+    {
+      "en": "but she",
+      "kpe": "ǹyaaŋ"
+    },
+    {
+      "en": "your ear",
+      "kpe": "íwoli"
+    },
+    {
+      "en": "my ear",
+      "kpe": "ŋóli"
+    },
+    {
+      "en": "knife",
+      "kpe": "ɓóa"
+    },
+    {
+      "en": "their voice(s)",
+      "kpe": "díwoo"
+    },
+    {
+      "en": "deep",
+      "kpe": "siŋɔɔ̂i"
+    },
+    {
+      "en": "fast",
+      "kpe": "maa-félaa"
+    },
+    {
+      "en": "i will",
+      "kpe": "ŋapâi"
+    },
+    {
+      "en": "he name",
+      "kpe": "ǹáa"
+    },
+    {
+      "en": "she name",
+      "kpe": "ǹáa"
+    },
+    {
+      "en": "it name",
+      "kpe": "ǹáa"
+    },
+    {
+      "en": "the things",
+      "kpe": "zãai"
+    },
+    {
+      "en": "things",
+      "kpe": "sãa"
+    },
+    {
+      "en": "our heads",
+      "kpe": "kúŋuŋ"
+    },
+    {
+      "en": "your strength",
+      "kpe": "íwala-wala-laai"
+    },
+    {
+      "en": "plants",
+      "kpe": "sí-sãa"
+    },
+    {
+      "en": "the plants",
+      "kpe": "zí-sãai"
+    },
+    {
+      "en": "this one",
+      "kpe": "nyíŋi"
+    },
+    {
+      "en": "butterfly",
+      "kpe": "gôigono"
+    },
+    {
+      "en": "butterfly",
+      "kpe": "gûnugunu"
+    },
+    {
+      "en": "butterfly",
+      "kpe": "gonógono"
+    },
+    {
+      "en": "butter pear",
+      "kpe": "bɔtɔ-pɛɛ"
+    },
+    {
+      "en": "buttocks",
+      "kpe": "wûlaŋ"
+    },
+    {
+      "en": "bottom",
+      "kpe": "kpára"
+    },
+    {
+      "en": "but you",
+      "kpe": "ɓíaŋ"
+    },
+    {
+      "en": "but you",
+      "kpe": "yáŋ"
+    },
+    {
+      "en": "buy",
+      "kpe": "yá"
+    },
+    {
+      "en": "by",
+      "kpe": "à"
+    },
+    {
+      "en": "by chance",
+      "kpe": "ɣele da"
+    },
+    {
+      "en": "by force",
+      "kpe": "à kpala ǹá"
+    },
+    {
+      "en": "by force",
+      "kpe": "gaikpóro ma"
+    },
+    {
+      "en": "by itself",
+      "kpe": "kpîŋkpiŋ"
+    },
+    {
+      "en": "by means of",
+      "kpe": "sârai"
+    },
+    {
+      "en": "by oneself",
+      "kpe": "ŋuŋ ma"
+    },
+    {
+      "en": "by standers",
+      "kpe": "see-kɔŋ-maŋa"
+    },
+    {
+      "en": "by themselves",
+      "kpe": "díkpîŋ yee ma"
+    },
+    {
+      "en": "by themselves",
+      "kpe": "dîa-téetee"
+    },
+    {
+      "en": "cabbage",
+      "kpe": "kîyaɓe"
+    },
+    {
+      "en": "butt",
+      "kpe": "ɓaɣa"
+    },
+    {
+      "en": "calabash",
+      "kpe": "gònoŋ"
+    },
+    {
+      "en": "calabash",
+      "kpe": "kpama-kwɛɛ"
+    },
+    {
+      "en": "calendar",
+      "kpe": "ɣáloŋ kɔlɔ"
+    },
+    {
+      "en": "calf",
+      "kpe": "niŋa-loŋ"
+    },
+    {
+      "en": "calm down",
+      "kpe": "íŋaa yéŋ"
+    },
+    {
+      "en": "camel",
+      "kpe": "soo-faleŋ"
+    },
+    {
+      "en": "camera",
+      "kpe": "pɔɔkɔ̂ɔŋ siɣe-kɔli"
+    },
+    {
+      "en": "camwood",
+      "kpe": "dólo"
+    },
+    {
+      "en": "can",
+      "kpe": "tîŋ"
+    },
+    {
+      "en": "candle",
+      "kpe": "kîanɔ"
+    },
+    {
+      "en": "candle",
+      "kpe": "kîyanɔ"
+    },
+    {
+      "en": "cane",
+      "kpe": "tṹaŋ"
+    },
+    {
+      "en": "cannon gun",
+      "kpe": "dùa"
+    },
+    {
+      "en": "canoe",
+      "kpe": "kéleŋ"
+    },
+    {
+      "en": "canopy",
+      "kpe": "dêle"
+    },
+    {
+      "en": "canyon",
+      "kpe": "yá-ɓoloɓoloŋ"
+    },
+    {
+      "en": "care for",
+      "kpe": "kpáaŋ"
+    },
+    {
+      "en": "careful",
+      "kpe": "ŋáa-maa"
+    },
+    {
+      "en": "cassava snake",
+      "kpe": "túmu"
+    },
+    {
+      "en": "cassava stem",
+      "kpe": "manaŋ-kpaa"
+    },
+    {
+      "en": "cat",
+      "kpe": "nyàle"
+    },
+    {
+      "en": "catch",
+      "kpe": "soŋ"
+    },
+    {
+      "en": "catch by hand",
+      "kpe": "kpâloŋ"
+    },
+    {
+      "en": "catch of fire",
+      "kpe": "léŋ"
+    },
+    {
+      "en": "catfish",
+      "kpe": "tɛ̃̂ɛ"
+    },
+    {
+      "en": "cause",
+      "kpe": "lá sɔŋ"
+    },
+    {
+      "en": "your face",
+      "kpe": "íŋɛi"
+    },
+    {
+      "en": "my face",
+      "kpe": "ŋɛ́i"
+    },
+    {
+      "en": "his face",
+      "kpe": "ŋ̀ɛ́i"
+    },
+    {
+      "en": "her face",
+      "kpe": "ŋ̀ɛ́i"
+    },
+    {
+      "en": "its face",
+      "kpe": "ŋ̀ɛ́i"
+    },
+    {
+      "en": "on the ground",
+      "kpe": "ǹɔii ma"
+    },
+    {
+      "en": "their heart",
+      "kpe": "dílii"
+    },
+    {
+      "en": "abraham",
+      "kpe": "eberaɣɛ̃ɛ"
+    },
+    {
+      "en": "isaac",
+      "kpe": "aise"
+    },
+    {
+      "en": "shake",
+      "kpe": "túmo"
+    },
+    {
+      "en": "shook",
+      "kpe": "tùmo"
+    },
+    {
+      "en": "star",
+      "kpe": "pɛmɛlɛŋ-kao"
+    },
+    {
+      "en": "the star",
+      "kpe": "bɛmɛlɛŋ-kaoi"
+    },
+    {
+      "en": "egypt",
+      "kpe": "ize"
+    },
+    {
+      "en": "joseph",
+      "kpe": "zosɛ"
+    },
+    {
+      "en": "jeremiah",
+      "kpe": "zɛlemaya"
+    },
+    {
+      "en": "sorrow",
+      "kpe": "maloŋ-too-maa"
+    },
+    {
+      "en": "seeing",
+      "kpe": "kwaa káa"
+    },
+    {
+      "en": "here",
+      "kpe": "ɓɛ́"
+    },
+    {
+      "en": "working",
+      "kpe": "tíi kɛ̂i"
+    },
+    {
+      "en": "walking",
+      "kpe": "sia kɛ̂i"
+    },
+    {
+      "en": "cooking",
+      "kpe": "ɣíliî"
+    },
+    {
+      "en": "sackie",
+      "kpe": "sâki"
+    },
+    {
+      "en": "hook",
+      "kpe": "kpawɔ"
+    },
+    {
+      "en": "the hook",
+      "kpe": "gbawɔi"
+    },
+    {
+      "en": "pulling",
+      "kpe": "ɣálai"
+    },
+    {
+      "en": "again",
+      "kpe": "ŋɔ́nɔ"
+    },
+    {
+      "en": "those",
+      "kpe": "diai"
+    },
+    {
+      "en": "to",
+      "kpe": "pɔ́"
+    },
+    {
+      "en": "to",
+      "kpe": "pɔ́naa"
+    },
+    {
+      "en": "to",
+      "kpe": "a gɛ́ɛ"
+    },
+    {
+      "en": "fight war",
+      "kpe": "kɔ́kɔ"
+    },
+    {
+      "en": "suffer",
+      "kpe": "mɔ̃lɛ"
+    },
+    {
+      "en": "suffering",
+      "kpe": "mɔ̃lɛ-laa"
+    },
+    {
+      "en": "put together",
+      "kpe": "púɔɔ gîe-ma"
+    },
+    {
+      "en": "dry it",
+      "kpe": "gbala"
+    },
+    {
+      "en": "fishing net",
+      "kpe": "tuma"
+    },
+    {
+      "en": "obedient",
+      "kpe": "woo mɛni"
+    },
+    {
+      "en": "gorpu",
+      "kpe": "gɔpu"
+    },
+    {
+      "en": "and",
+      "kpe": "ǹyaŋ"
+    },
+    {
+      "en": "and",
+      "kpe": "da"
+    },
+    {
+      "en": "help",
+      "kpe": "kpɔŋ maa"
+    },
+    {
+      "en": "shaking hands",
+      "kpe": "vã̂ai kɛ̂i"
+    },
+    {
+      "en": "sell",
+      "kpe": "kɔlɛ"
+    },
+    {
+      "en": "sell it",
+      "kpe": "gɔlɛ"
+    },
+    {
+      "en": "trying",
+      "kpe": "kɔ̂i"
+    },
+    {
+      "en": "look for",
+      "kpe": "kɔ́ri"
+    },
+    {
+      "en": "look for it",
+      "kpe": "gɔ́ri"
+    },
+    {
+      "en": "careless person",
+      "kpe": "ɓàlaɓala nuu"
+    },
+    {
+      "en": "cave",
+      "kpe": "kɔni-wolo"
+    },
+    {
+      "en": "cave",
+      "kpe": "pùŋ"
+    },
+    {
+      "en": "cause to weightless",
+      "kpe": "foɣâŋ"
+    },
+    {
+      "en": "ceiling mat",
+      "kpe": "gbàtala"
+    },
+    {
+      "en": "cement",
+      "kpe": "semêti"
+    },
+    {
+      "en": "cemetery",
+      "kpe": "ɓolôŋ-saŋ"
+    },
+    {
+      "en": "center area",
+      "kpe": "ɣéne"
+    },
+    {
+      "en": "chaff",
+      "kpe": "kala"
+    },
+    {
+      "en": "chair",
+      "kpe": "see-sɛŋ"
+    },
+    {
+      "en": "chain",
+      "kpe": "káso"
+    },
+    {
+      "en": "chain",
+      "kpe": "yɔlɛ"
+    },
+    {
+      "en": "challenge",
+      "kpe": "kili-kula"
+    },
+    {
+      "en": "champion",
+      "kpe": "kúluɓa"
+    },
+    {
+      "en": "chaos",
+      "kpe": "yóoyoo"
+    },
+    {
+      "en": "chap",
+      "kpe": "nêi"
+    },
+    {
+      "en": "charcoal",
+      "kpe": "tiɣi"
+    },
+    {
+      "en": "charm",
+      "kpe": "gbáŋkpa"
+    },
+    {
+      "en": "charm",
+      "kpe": "sɛ̂ɓɛ"
+    },
+    {
+      "en": "chase",
+      "kpe": "gbólo"
+    },
+    {
+      "en": "chase away",
+      "kpe": "kpɛ́"
+    },
+    {
+      "en": "cheat",
+      "kpe": "fili"
+    },
+    {
+      "en": "check",
+      "kpe": "kpɛ̃ɣɛŋ ɓó"
+    },
+    {
+      "en": "checkers game",
+      "kpe": "kîŋ"
+    },
+    {
+      "en": "checkers board",
+      "kpe": "kîŋ-kpoŋ"
+    },
+    {
+      "en": "cheek",
+      "kpe": "koma"
+    },
+    {
+      "en": "cheek",
+      "kpe": "kóma"
+    },
+    {
+      "en": "cheekbone",
+      "kpe": "kóma-kao"
+    },
+    {
+      "en": "cheekiness",
+      "kpe": "lóŋ-lɛŋ"
+    },
+    {
+      "en": "cheetah",
+      "kpe": "paníŋ"
+    },
+    {
+      "en": "chest",
+      "kpe": "keŋe lá"
+    },
+    {
+      "en": "his chest",
+      "kpe": "kèŋe lá"
+    },
+    {
+      "en": "her chest",
+      "kpe": "kèŋe lá"
+    },
+    {
+      "en": "its chest",
+      "kpe": "kèŋe lá"
+    },
+    {
+      "en": "chest bone",
+      "kpe": "sĩ́i-kao"
+    },
+    {
+      "en": "chest pain",
+      "kpe": "kèŋe kpéeŋ"
+    },
+    {
+      "en": "chew",
+      "kpe": "kɛ̃lɛ"
+    },
+    {
+      "en": "chew cud",
+      "kpe": "sûko"
+    },
+    {
+      "en": "chewing gun",
+      "kpe": "bɛ̃ɛ"
+    },
+    {
+      "en": "chicken basket",
+      "kpe": "tɛ́ɛ goraŋ"
+    },
+    {
+      "en": "chicken basket",
+      "kpe": "síaŋ"
+    },
+    {
+      "en": "chicken comb",
+      "kpe": "mɔ̃yɔŋ"
+    },
+    {
+      "en": "chicken crown",
+      "kpe": "tɛ́ɛ-mɔ̃yɔŋ"
+    },
+    {
+      "en": "chicken egg",
+      "kpe": "tɛ́ɛ-ɣaloŋ"
+    },
+    {
+      "en": "chicken gizzard",
+      "kpe": "gwɛ̂rɛ"
+    },
+    {
+      "en": "chicken hawk",
+      "kpe": "kpã́aŋ"
+    },
+    {
+      "en": "chicken pox sickness",
+      "kpe": "woloŋpoi"
+    },
+    {
+      "en": "chicklet",
+      "kpe": "bɛ̃ɛ"
+    },
+    {
+      "en": "chief",
+      "kpe": "kâloŋ"
+    },
+    {
+      "en": "chieftaincy",
+      "kpe": "kâloŋlaa"
+    },
+    {
+      "en": "chigger",
+      "kpe": "kolo"
+    },
+    {
+      "en": "children of a family",
+      "kpe": "zee-kɔŋ ma"
+    },
+    {
+      "en": "children of one mother",
+      "kpe": "lèekaa"
+    },
+    {
+      "en": "children play type",
+      "kpe": "lèe pele"
+    },
+    {
+      "en": "chimpanzee",
+      "kpe": "wolo"
+    },
+    {
+      "en": "conflict",
+      "kpe": "làa-saa"
+    },
+    {
+      "en": "respect",
+      "kpe": "ɓâa kɛ́-maa"
+    },
+    {
+      "en": "protect",
+      "kpe": "maa-kɔ̃ɔ"
+    },
+    {
+      "en": "protection",
+      "kpe": "maa-kɔ̃ɔ"
+    },
+    {
+      "en": "deny",
+      "kpe": "sîa toɔɔ"
+    },
+    {
+      "en": "promotion",
+      "kpe": "maa-tɛ̂"
+    },
+    {
+      "en": "writing",
+      "kpe": "kɔlɔ pɔ̃yɛɛ"
+    },
+    {
+      "en": "rabbit",
+      "kpe": "ŋêla"
+    },
+    {
+      "en": "spider",
+      "kpe": "sĩi"
+    },
+    {
+      "en": "closed",
+      "kpe": "nɛ̀ɣɛ"
+    },
+    {
+      "en": "sasa",
+      "kpe": "kɛɛ̂"
+    },
+    {
+      "en": "rainy-season",
+      "kpe": "sama"
+    },
+    {
+      "en": "forbidden bush",
+      "kpe": "lɔɔ ɓɔlɔ"
+    },
+    {
+      "en": "the forbidden",
+      "kpe": "ǹɔɔ ɓɔlɔi"
+    },
+    {
+      "en": "he did not",
+      "kpe": "vé"
+    },
+    {
+      "en": "she did not",
+      "kpe": "vé"
+    },
+    {
+      "en": "it did not",
+      "kpe": "vé"
+    },
+    {
+      "en": "i did not",
+      "kpe": "mvé"
+    },
+    {
+      "en": "suah",
+      "kpe": "sua"
+    },
+    {
+      "en": "travelers",
+      "kpe": "sia-ɓele"
+    },
+    {
+      "en": "the government",
+      "kpe": "gɔmɛnɛi"
+    },
+    {
+      "en": "government",
+      "kpe": "gɔmɛnɛ"
+    },
+    {
+      "en": "the spoiled children",
+      "kpe": "ǹoŋ karai"
+    },
+    {
+      "en": "lifting",
+      "kpe": "tɛ́-ɣelei"
+    },
+    {
+      "en": "then",
+      "kpe": "gɛ̀-ni"
+    },
+    {
+      "en": "heaven",
+      "kpe": "ɣâla-taa"
+    },
+    {
+      "en": "snow",
+      "kpe": "lúu"
+    },
+    {
+      "en": "give",
+      "kpe": "tɛɛ"
+    },
+    {
+      "en": "gave",
+      "kpe": "dɛ̀ɛ"
+    },
+    {
+      "en": "sent",
+      "kpe": "dɛ̀ɛ"
+    },
+    {
+      "en": "eternal life",
+      "kpe": "wɔ́lɔ-wɔlɔ fulu-laa"
+    },
+    {
+      "en": "sent",
+      "kpe": "tɛ̀ɛ"
+    },
+    {
+      "en": "chin and jaw",
+      "kpe": "nɛ̂ɣɛŋ"
+    },
+    {
+      "en": "chin bone",
+      "kpe": "nɛ̂ɣɛ̃ŋ-kpau"
+    },
+    {
+      "en": "chip",
+      "kpe": "kálaŋ"
+    },
+    {
+      "en": "choice",
+      "kpe": "ŋaa ɣɛɛ mɛni"
+    },
+    {
+      "en": "choke",
+      "kpe": "kpáaŋ"
+    },
+    {
+      "en": "choke",
+      "kpe": "fɔna"
+    },
+    {
+      "en": "cholera",
+      "kpe": "koi-pu"
+    },
+    {
+      "en": "choose",
+      "kpe": "ɣɛ́ɛ zu"
+    },
+    {
+      "en": "chop up",
+      "kpe": "téetee"
+    },
+    {
+      "en": "chorus",
+      "kpe": "faa-mu-ɓela"
+    },
+    {
+      "en": "christ",
+      "kpe": "kôrai"
+    },
+    {
+      "en": "christian",
+      "kpe": "kôrai-nuu"
+    },
+    {
+      "en": "christmas",
+      "kpe": "kélemɔsi"
+    },
+    {
+      "en": "chunk",
+      "kpe": "yolo"
+    },
+    {
+      "en": "church",
+      "kpe": "kôrai-toli-kpɔŋ"
+    },
+    {
+      "en": "church building",
+      "kpe": "ɣâla-pɛrɛ"
+    },
+    {
+      "en": "cigarette",
+      "kpe": "sikalêe"
+    },
+    {
+      "en": "cipher",
+      "kpe": "sɛŋ-lono-sɛŋ"
+    },
+    {
+      "en": "circle",
+      "kpe": "kɛ́rɛkɛrɛ"
+    },
+    {
+      "en": "circle dance",
+      "kpe": "gbài"
+    },
+    {
+      "en": "circumcise",
+      "kpe": "kpɛtɛ"
+    },
+    {
+      "en": "circumcision",
+      "kpe": "toko-tee"
+    },
+    {
+      "en": "cistern",
+      "kpe": "ya-toŋ"
+    },
+    {
+      "en": "citizen",
+      "kpe": "taa-see"
+    },
+    {
+      "en": "citizen of a town",
+      "kpe": "taa-tɔɔ"
+    },
+    {
+      "en": "civet cat",
+      "kpe": "baníŋ"
+    },
+    {
+      "en": "civilized",
+      "kpe": "ŋá-ɣɛɛ"
+    },
+    {
+      "en": "civilized",
+      "kpe": "kwíi"
+    },
+    {
+      "en": "civil war",
+      "kpe": "téetee kɔ́"
+    },
+    {
+      "en": "clan",
+      "kpe": "lɔii-ŋuŋ"
+    },
+    {
+      "en": "clan",
+      "kpe": "kelaŋ"
+    },
+    {
+      "en": "coldness",
+      "kpe": "kɔ́lɛ"
+    },
+    {
+      "en": "cold",
+      "kpe": "kɔ́lɛ"
+    },
+    {
+      "en": "cold water",
+      "kpe": "ya-laɣi"
+    },
+    {
+      "en": "color",
+      "kpe": "pɔ̃yɛ"
+    },
+    {
+      "en": "comb of children",
+      "kpe": "mɛ̃ɛŋ"
+    },
+    {
+      "en": "come out",
+      "kpe": "kula"
+    },
+    {
+      "en": "come to oneself",
+      "kpe": "kili-kɔlɔŋ"
+    },
+    {
+      "en": "command",
+      "kpe": "lolo-woo"
+    },
+    {
+      "en": "command",
+      "kpe": "lolô"
+    },
+    {
+      "en": "comment",
+      "kpe": "lá pɔɔ"
+    },
+    {
+      "en": "committee",
+      "kpe": "núu-kpulu"
+    },
+    {
+      "en": "companion",
+      "kpe": "ɓarâŋ-nuu"
+    },
+    {
+      "en": "companion",
+      "kpe": "ɓarâ"
+    },
+    {
+      "en": "companionship",
+      "kpe": "sia gîe pôlu"
+    },
+    {
+      "en": "compare",
+      "kpe": "máŋ"
+    },
+    {
+      "en": "compassion",
+      "kpe": "malôŋ"
+    },
+    {
+      "en": "complex",
+      "kpe": "ŋaŋŋáŋ"
+    },
+    {
+      "en": "complicate",
+      "kpe": "ŋaŋŋáŋ"
+    },
+    {
+      "en": "conceited",
+      "kpe": "yòŋkaai"
+    },
+    {
+      "en": "concern",
+      "kpe": "ŋɛ́i-mɛni"
+    },
+    {
+      "en": "concern",
+      "kpe": "kpáaŋ"
+    },
+    {
+      "en": "concerned",
+      "kpe": "kpáaŋɔɔ"
+    },
+    {
+      "en": "concerning",
+      "kpe": "é pîlaŋ ma"
+    },
+    {
+      "en": "concerning about",
+      "kpe": "pîlaŋɔi"
+    },
+    {
+      "en": "concerning me",
+      "kpe": "ḿaa"
+    },
+    {
+      "en": "concubine",
+      "kpe": "nɔmú-nuu"
+    },
+    {
+      "en": "condemnation",
+      "kpe": "maa-nɔ̃ɔ-laa"
+    },
+    {
+      "en": "confirmed person",
+      "kpe": "yée-soŋ-nuu"
+    },
+    {
+      "en": "confuse",
+      "kpe": "supû"
+    },
+    {
+      "en": "confuse",
+      "kpe": "ŋuŋ ŋa taa"
+    },
+    {
+      "en": "consent",
+      "kpe": "fáa"
+    },
+    {
+      "en": "constipation",
+      "kpe": "koi ɣiri"
+    },
+    {
+      "en": "contest",
+      "kpe": "kɔ̃ɔ"
+    },
+    {
+      "en": "continent",
+      "kpe": "lɔii-lee"
+    },
+    {
+      "en": "contract",
+      "kpe": "see-maa-woo"
+    },
+    {
+      "en": "conversation",
+      "kpe": "yɛ̀pɛ"
+    },
+    {
+      "en": "convince",
+      "kpe": "ŋɛi lɛ́lɛ"
+    },
+    {
+      "en": "convulsion",
+      "kpe": "fɛ̂lifɛli"
+    },
+    {
+      "en": "cook",
+      "kpe": "ɣíli"
+    },
+    {
+      "en": "co-operation",
+      "kpe": "kɛ́-gîe-pôlulaa"
+    },
+    {
+      "en": "copper",
+      "kpe": "kâpa"
+    },
+    {
+      "en": "copy",
+      "kpe": "pɔ́ɔ-kɔɔŋ"
+    },
+    {
+      "en": "copy",
+      "kpe": "pɔɔkɔ̂ɔŋ"
+    },
+    {
+      "en": "co-operative work",
+      "kpe": "kpɔŋmâa-tii"
+    },
+    {
+      "en": "copy someone",
+      "kpe": "máŋ"
+    },
+    {
+      "en": "core of a log",
+      "kpe": "kpanáŋ"
+    },
+    {
+      "en": "corkwood tree",
+      "kpe": "weyeŋ"
+    },
+    {
+      "en": "corkwood tree",
+      "kpe": "woyeŋ"
+    },
+    {
+      "en": "corn-cob",
+      "kpe": "gbai kɛ̃lɛ"
+    },
+    {
+      "en": "corner of a house",
+      "kpe": "sôŋo"
+    },
+    {
+      "en": "corner of a house",
+      "kpe": "sônoŋ"
+    },
+    {
+      "en": "corner of edge",
+      "kpe": "ɓeleɓeleŋ"
+    },
+    {
+      "en": "corner stone",
+      "kpe": "sôŋo-su-kɔni"
+    },
+    {
+      "en": "corner stone",
+      "kpe": "sônoŋ"
+    },
+    {
+      "en": "corn frog",
+      "kpe": "gbâigala"
+    },
+    {
+      "en": "corn frog",
+      "kpe": "gbai kála"
+    },
+    {
+      "en": "corn husk",
+      "kpe": "gbai kala"
+    },
+    {
+      "en": "corn kernels",
+      "kpe": "gbai kao"
+    },
+    {
+      "en": "corn stalk",
+      "kpe": "gbai kâŋ"
+    },
+    {
+      "en": "corpse",
+      "kpe": "puma"
+    },
+    {
+      "en": "corpse",
+      "kpe": "poma"
+    },
+    {
+      "en": "correct",
+      "kpe": "teniŋ-tɔɔ"
+    },
+    {
+      "en": "it is correct",
+      "kpe": "zã́ai"
+    },
+    {
+      "en": "cotton",
+      "kpe": "yee"
+    },
+    {
+      "en": "cotton ball",
+      "kpe": "yee-kpaku"
+    },
+    {
+      "en": "cotton",
+      "kpe": "yee-keraŋ"
+    },
+    {
+      "en": "cotton mill",
+      "kpe": "yee-pɔ̃lɔ kɔli"
+    },
+    {
+      "en": "cotton seeds",
+      "kpe": "yee-kao"
+    },
+    {
+      "en": "cotton spinner",
+      "kpe": "yee-kena"
+    },
+    {
+      "en": "cotton thread",
+      "kpe": "yee-kari"
+    },
+    {
+      "en": "cottonwood tree",
+      "kpe": "wíyɛ"
+    },
+    {
+      "en": "cough",
+      "kpe": "tɔ̃lɛ̂"
+    },
+    {
+      "en": "counselor",
+      "kpe": "lia woo ɓo kɛ́-nuu"
+    },
+    {
+      "en": "country",
+      "kpe": "kɔ̂ne"
+    },
+    {
+      "en": "country bag",
+      "kpe": "kolâ"
+    },
+    {
+      "en": "country chair",
+      "kpe": "kpéliŋ"
+    },
+    {
+      "en": "country cloth",
+      "kpe": "seɣe-wulɔ"
+    },
+    {
+      "en": "country cloth",
+      "kpe": "kpɛlɛɛ seɣe"
+    },
+    {
+      "en": "country drill",
+      "kpe": "ɓɔ́ɓɔ"
+    },
+    {
+      "en": "country drill",
+      "kpe": "kɔli-ŋuŋ ɓɔ"
+    },
+    {
+      "en": "country man",
+      "kpe": "kɔ̂ne nuu"
+    },
+    {
+      "en": "country medicine",
+      "kpe": "gbáŋkpa"
+    },
+    {
+      "en": "country of birth",
+      "kpe": "káa lɔii"
+    },
+    {
+      "en": "country rice bag",
+      "kpe": "kwalâ"
+    },
+    {
+      "en": "country soap",
+      "kpe": "saafûlɛ"
+    },
+    {
+      "en": "country soda",
+      "kpe": "kpolo ŋwana"
+    },
+    {
+      "en": "county",
+      "kpe": "lɔii-kpiniŋ"
+    },
+    {
+      "en": "courage",
+      "kpe": "líi lɔ"
+    },
+    {
+      "en": "court",
+      "kpe": "kôti"
+    },
+    {
+      "en": "court",
+      "kpe": "kâla"
+    },
+    {
+      "en": "court building",
+      "kpe": "mɛni-saa ɓó-kere"
+    },
+    {
+      "en": "court term",
+      "kpe": "íwɔ̂i fé lɛ́lɛ ní"
+    },
+    {
+      "en": "covenant",
+      "kpe": "kpanaŋ-woo"
+    },
+    {
+      "en": "cover",
+      "kpe": "bɛlɛ ǹá"
+    },
+    {
+      "en": "cover crop",
+      "kpe": "kɔɓa-kulɔ"
+    },
+    {
+      "en": "covet",
+      "kpe": "sɛŋ maa-lii tée"
+    },
+    {
+      "en": "cow bird",
+      "kpe": "niŋ pôlu lɛŋkpɛ"
+    },
+    {
+      "en": "cow grass species",
+      "kpe": "didi vɔvɔ"
+    },
+    {
+      "en": "cow milk",
+      "kpe": "niŋa-ŋini-ya"
+    },
+    {
+      "en": "cowrie shell",
+      "kpe": "kpɛyɛŋ"
+    },
+    {
+      "en": "cowrie shell",
+      "kpe": "kpɛɛŋ"
+    },
+    {
+      "en": "crack",
+      "kpe": "ɓéla"
+    },
+    {
+      "en": "crack",
+      "kpe": "kpôŋ wolo"
+    },
+    {
+      "en": "craft",
+      "kpe": "yɛrɛ"
+    },
+    {
+      "en": "craftsman",
+      "kpe": "yɛrɛ-kɛ-nuu"
+    },
+    {
+      "en": "cramp",
+      "kpe": "kparáŋ"
+    },
+    {
+      "en": "crawcraw",
+      "kpe": "lɔɔ̂"
+    },
+    {
+      "en": "crawfish",
+      "kpe": "kpaâ"
+    },
+    {
+      "en": "crawfish",
+      "kpe": "kpaɣâ"
+    },
+    {
+      "en": "crawl",
+      "kpe": "sɛ̃ɣîŋ"
+    },
+    {
+      "en": "crawl",
+      "kpe": "tɔara"
+    },
+    {
+      "en": "crawling thing",
+      "kpe": "tɔara-sɛŋ"
+    },
+    {
+      "en": "creator",
+      "kpe": "kpɛtɛ nuu"
+    },
+    {
+      "en": "credit",
+      "kpe": "kpa"
+    },
+    {
+      "en": "creek",
+      "kpe": "yá"
+    },
+    {
+      "en": "creeping thing",
+      "kpe": "ɣála sɛŋ"
+    },
+    {
+      "en": "crest",
+      "kpe": "tɛ́ɛ-mɔ̃yɔŋ"
+    },
+    {
+      "en": "crippled",
+      "kpe": "kɔ̃́liŋ"
+    },
+    {
+      "en": "crippled",
+      "kpe": "kɔ̃́liŋɔɔ"
+    },
+    {
+      "en": "crook",
+      "kpe": "mɛni pili-zu-nuu"
+    },
+    {
+      "en": "crook",
+      "kpe": "kaɓa"
+    },
+    {
+      "en": "sunday",
+      "kpe": "sɔ̂ne"
+    },
+    {
+      "en": "monday",
+      "kpe": "mɔne"
+    },
+    {
+      "en": "tuesday",
+      "kpe": "tuide"
+    },
+    {
+      "en": "wednesday",
+      "kpe": "wɛ̃ɛde"
+    },
+    {
+      "en": "thursday",
+      "kpe": "tɛɣɛide"
+    },
+    {
+      "en": "friday",
+      "kpe": "fêlaide"
+    },
+    {
+      "en": "saturday",
+      "kpe": "salade"
+    },
+    {
+      "en": "january",
+      "kpe": "gɔ́lɛ-ɣaloŋ-leei"
+    },
+    {
+      "en": "january",
+      "kpe": "lúu-ɣaloŋ-lee"
+    },
+    {
+      "en": "february",
+      "kpe": "nyéŋ-yeŋ"
+    },
+    {
+      "en": "march",
+      "kpe": "vûu-laɣii"
+    },
+    {
+      "en": "april",
+      "kpe": "dɛ́niŋ"
+    },
+    {
+      "en": "may",
+      "kpe": "gâli-kalai"
+    },
+    {
+      "en": "june",
+      "kpe": "niɣɛ-liɣɛi"
+    },
+    {
+      "en": "july",
+      "kpe": "gbɔɔyɔɔ̂i"
+    },
+    {
+      "en": "august",
+      "kpe": "manâai"
+    },
+    {
+      "en": "september",
+      "kpe": "danai"
+    },
+    {
+      "en": "october",
+      "kpe": "ŋweei"
+    },
+    {
+      "en": "november",
+      "kpe": "bɔ̂rɔŋ kpálai"
+    },
+    {
+      "en": "november",
+      "kpe": "gunɔŋ"
+    },
+    {
+      "en": "november",
+      "kpe": "kùmɔŋ"
+    },
+    {
+      "en": "december",
+      "kpe": "gɔ́lɛ-ɣaloŋ-loŋ"
+    },
+    {
+      "en": "peace",
+      "kpe": "lii-see"
+    },
+    {
+      "en": "love",
+      "kpe": "wɛli-kɛ-maa"
+    },
+    {
+      "en": "mother",
+      "kpe": "lee"
+    },
+    {
+      "en": "older person",
+      "kpe": "lîa"
+    },
+    {
+      "en": "younger person",
+      "kpe": "lêɣe"
+    },
+    {
+      "en": "son",
+      "kpe": "lóŋ-surɔ̂ŋ"
+    },
+    {
+      "en": "daughter",
+      "kpe": "lóŋ-nɛni"
+    },
+    {
+      "en": "niece",
+      "kpe": "mâleŋ"
+    },
+    {
+      "en": "nephew",
+      "kpe": "mâleŋ"
+    },
+    {
+      "en": "big aunty",
+      "kpe": "lee-kɛ́tɛ"
+    },
+    {
+      "en": "younger aunty",
+      "kpe": "lee-loŋ"
+    },
+    {
+      "en": "grandmother",
+      "kpe": "maa"
+    },
+    {
+      "en": "grandmother",
+      "kpe": "ḿãa"
+    },
+    {
+      "en": "grandmother",
+      "kpe": "nee ŋɔ-lee"
+    },
+    {
+      "en": "grandfather",
+      "kpe": "nâŋ ŋɔnâŋ"
+    },
+    {
+      "en": "son-in-law",
+      "kpe": "ƃɔ̂lɔ"
+    },
+    {
+      "en": "father-in-law",
+      "kpe": "ƃɔ̂lɔ"
+    },
+    {
+      "en": "brother-in-law",
+      "kpe": "ƃɔ̂lɔ"
+    },
+    {
+      "en": "mother-in-law",
+      "kpe": "yûara"
+    },
+    {
+      "en": "sister-in-law",
+      "kpe": "yûara"
+    },
+    {
+      "en": "uncle",
+      "kpe": "kêra"
+    },
+    {
+      "en": "grandchild",
+      "kpe": "ǹóŋ-ŋɔloŋ"
+    },
+    {
+      "en": "our senses",
+      "kpe": "kú táre"
+    },
+    {
+      "en": "our five senses are",
+      "kpe": "kú táre"
+    },
+    {
+      "en": "our five senses are",
+      "kpe": "kíli lɔ́ɔlui ɓai"
+    },
+    {
+      "en": "seeing",
+      "kpe": "kwaa-káa"
+    },
+    {
+      "en": "smelling",
+      "kpe": "sɛŋ kúŋ mɛniɛɛ"
+    },
+    {
+      "en": "hearing",
+      "kpe": "mɛni mɛniɛɛ"
+    },
+    {
+      "en": "tasting",
+      "kpe": "sɛŋ kɔ̂ɔŋɔɔ a núu nɛ́ŋ"
+    },
+    {
+      "en": "feeling",
+      "kpe": "sɛŋ kíli-kɔ́lɔŋɔɔ"
+    },
+    {
+      "en": "the house'",
+      "kpe": "bɛ́rɛi"
+    },
+    {
+      "en": "the town",
+      "kpe": "daai"
+    },
+    {
+      "en": "the car",
+      "kpe": "géleŋ"
+    },
+    {
+      "en": "the bridge'",
+      "kpe": "gbáwɔi"
+    },
+    {
+      "en": "the wind'",
+      "kpe": "vãai"
+    },
+    {
+      "en": "the sacrifice'",
+      "kpe": "zâlai"
+    },
+    {
+      "en": "the thatch'",
+      "kpe": "náai"
+    },
+    {
+      "en": "the dog",
+      "kpe": "ŋîlai"
+    },
+    {
+      "en": "the hill",
+      "kpe": "nyéei"
+    },
+    {
+      "en": "a matter",
+      "kpe": "mɛni"
+    },
+    {
+      "en": "the matter",
+      "kpe": "m̀ɛnii"
+    },
+    {
+      "en": "the woman",
+      "kpe": "ǹɛnîi"
+    },
+    {
+      "en": "a woman",
+      "kpe": "nɛni"
+    },
+    {
+      "en": "the bird",
+      "kpe": "ŋ̀ɔnii"
+    },
+    {
+      "en": "the cat",
+      "kpe": "ǹyàlei"
+    },
+    {
+      "en": "walk",
+      "kpe": "lí"
+    },
+    {
+      "en": "walk",
+      "kpe": "sia"
+    },
+    {
+      "en": "write",
+      "kpe": "pɔ̃yɛ"
+    },
+    {
+      "en": "eat",
+      "kpe": "mìi"
+    },
+    {
+      "en": "buy",
+      "kpe": "yà"
+    },
+    {
+      "en": "know",
+      "kpe": "kɔlɔŋ"
+    },
+    {
+      "en": "move",
+      "kpe": "siɣe"
+    },
+    {
+      "en": "take",
+      "kpe": "siɣe"
+    },
+    {
+      "en": "pass",
+      "kpe": "tɛɛ"
+    },
+    {
+      "en": "hear",
+      "kpe": "mɛni"
+    },
+    {
+      "en": "cook",
+      "kpe": "ɣili"
+    },
+    {
+      "en": "cut",
+      "kpe": "tée"
+    },
+    {
+      "en": "sleep",
+      "kpe": "nyii"
+    },
+    {
+      "en": "drink",
+      "kpe": "kpele"
+    },
+    {
+      "en": "cry",
+      "kpe": "wɔlɔ"
+    },
+    {
+      "en": "beat",
+      "kpe": "lokwa"
+    },
+    {
+      "en": "sell",
+      "kpe": "kɔlɛ"
+    },
+    {
+      "en": "climb",
+      "kpe": "tɛ́"
+    },
+    {
+      "en": "enter",
+      "kpe": "lɔ́"
+    },
+    {
+      "en": "stand",
+      "kpe": "tɔɔ"
+    },
+    {
+      "en": "fix",
+      "kpe": "kpɛtɛ"
+    },
+    {
+      "en": "laugh",
+      "kpe": "ɣɛlɛ"
+    },
+    {
+      "en": "plant",
+      "kpe": "sí"
+    },
+    {
+      "en": "run",
+      "kpe": "kîlɛ-siɣe"
+    },
+    {
+      "en": "do",
+      "kpe": "kɛ́"
+    },
+    {
+      "en": "sing",
+      "kpe": "wule-too"
+    },
+    {
+      "en": "love",
+      "kpe": "wɛli"
+    },
+    {
+      "en": "kill",
+      "kpe": "paa"
+    },
+    {
+      "en": "throw away",
+      "kpe": "pili"
+    },
+    {
+      "en": "burst",
+      "kpe": "wólo"
+    },
+    {
+      "en": "work",
+      "kpe": "tíi-kɛ"
+    },
+    {
+      "en": "call",
+      "kpe": "tóli"
+    },
+    {
+      "en": "lie",
+      "kpe": "lɛ́ɛ"
+    },
+    {
+      "en": "run away",
+      "kpe": "pú"
+    },
+    {
+      "en": "sound",
+      "kpe": "tíŋ"
+    },
+    {
+      "en": "tie",
+      "kpe": "ɣiri"
+    },
+    {
+      "en": "sin",
+      "kpe": "sɔŋ-nyɔ̂ŋ"
+    },
+    {
+      "en": "school building",
+      "kpe": "kɔlɔ-pɛ̂rɛ"
+    },
+    {
+      "en": "book",
+      "kpe": "kɔlɔ"
+    },
+    {
+      "en": "rice",
+      "kpe": "mɔlɔŋ"
+    },
+    {
+      "en": "meat",
+      "kpe": "sua"
+    },
+    {
+      "en": "soup",
+      "kpe": "láo"
+    },
+    {
+      "en": "onion",
+      "kpe": "yaɓa"
+    },
+    {
+      "en": "oil",
+      "kpe": "wulo"
+    },
+    {
+      "en": "kâo",
+      "kpe": "mɔlɔŋ"
+    },
+    {
+      "en": "banana",
+      "kpe": "gôi"
+    },
+    {
+      "en": "pepper",
+      "kpe": "kiyɛ̂ŋ"
+    },
+    {
+      "en": "cassava",
+      "kpe": "manaŋ"
+    },
+    {
+      "en": "corn",
+      "kpe": "gbai"
+    },
+    {
+      "en": "eddoes",
+      "kpe": "gbûnɔɓele"
+    },
+    {
+      "en": "okra",
+      "kpe": "kpɛ̃ɛŋ"
+    },
+    {
+      "en": "house",
+      "kpe": "pɛ́rɛ"
+    },
+    {
+      "en": "road",
+      "kpe": "pere"
+    },
+    {
+      "en": "spoon",
+      "kpe": "minâ"
+    },
+    {
+      "en": "pot",
+      "kpe": "leɣi"
+    },
+    {
+      "en": "pan",
+      "kpe": "pâne"
+    },
+    {
+      "en": "knife",
+      "kpe": "ɓóa"
+    },
+    {
+      "en": "tree",
+      "kpe": "wuru"
+    },
+    {
+      "en": "car",
+      "kpe": "kéleŋ"
+    },
+    {
+      "en": "kitchen",
+      "kpe": "kêre"
+    },
+    {
+      "en": "man",
+      "kpe": "surɔ̂ŋ"
+    },
+    {
+      "en": "man",
+      "kpe": "nɛnî"
+    },
+    {
+      "en": "town",
+      "kpe": "taa"
+    },
+    {
+      "en": "shirt",
+      "kpe": "yɛkɛ"
+    },
+    {
+      "en": "soap",
+      "kpe": "kpolo"
+    },
+    {
+      "en": "bread",
+      "kpe": "kpólo"
+    },
+    {
+      "en": "door",
+      "kpe": "kpôŋ"
+    },
+    {
+      "en": "fire",
+      "kpe": "ŋɔŋ"
+    },
+    {
+      "en": "chicken",
+      "kpe": "tɛ́ɛ"
+    },
+    {
+      "en": "goat",
+      "kpe": "ɓoli"
+    },
+    {
+      "en": "sheep",
+      "kpe": "ɓála"
+    },
+    {
+      "en": "snake",
+      "kpe": "kali"
+    },
+    {
+      "en": "plantain",
+      "kpe": "gôi"
+    },
+    {
+      "en": "salt",
+      "kpe": "kpolo"
+    },
+    {
+      "en": "skin",
+      "kpe": "kɔlɔ"
+    }
+]

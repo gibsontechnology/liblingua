@@ -1,0 +1,6074 @@
+[
+    {
+      "en": "come let's go",
+      "kpe": "pá kúli."
+    },
+    {
+      "en": "this is a leaf",
+      "kpe": "láa ká ŋí."
+    },
+    {
+      "en": "this is his mother",
+      "kpe": "nèe ká ŋí."
+    },
+    {
+      "en": "this is her mother",
+      "kpe": "nèe ká ŋí."
+    },
+    {
+      "en": "this is its mother",
+      "kpe": "nèe ká ŋí."
+    },
+    {
+      "en": "he came back",
+      "kpe": "è pà pôlu."
+    },
+    {
+      "en": "she came back",
+      "kpe": "è pà pôlu."
+    },
+    {
+      "en": "it came back",
+      "kpe": "è pà pôlu."
+    },
+    {
+      "en": "like how?",
+      "kpe": "yɛ̂ɛ leŋ?."
+    },
+    {
+      "en": "who are you?",
+      "kpe": "gbɛ̂ɛ ɓa yâ?."
+    },
+    {
+      "en": "this is a breeze",
+      "kpe": "fãa ká tí."
+    },
+    {
+      "en": "this is a wind",
+      "kpe": "fãa ká tí."
+    },
+    {
+      "en": "it will be on wednesday",
+      "kpe": "à pâi kɛ̂i a wɛ̃ɛde ɣele."
+    },
+    {
+      "en": "where are you going?",
+      "kpe": "yâ liî mí?."
+    },
+    {
+      "en": "i am going to work",
+      "kpe": "ŋa liî tíi kɛ̂i."
+    },
+    {
+      "en": "morning greetings",
+      "kpe": "ɣele wala làa timaa."
+    },
+    {
+      "en": "good morning",
+      "kpe": "ya ŋuŋ."
+    },
+    {
+      "en": "good morning",
+      "kpe": "ƃa ŋuŋ."
+    },
+    {
+      "en": "yes, good morning, my friend",
+      "kpe": "àa naoi, ya ŋuŋ."
+    },
+    {
+      "en": "yes, good morning, my friend",
+      "kpe": "àa naoi, ɓa ŋuŋ."
+    },
+    {
+      "en": "good morning to all",
+      "kpe": "ka ŋuŋ."
+    },
+    {
+      "en": "good morning, my friends",
+      "kpe": "àa naoi, ka ŋuŋ."
+    },
+    {
+      "en": "good morning, my friend",
+      "kpe": "àa naoi, ya ŋuŋ."
+    },
+    {
+      "en": "good morning, my friend",
+      "kpe": "àa naoi, ɓa ŋuŋ."
+    },
+    {
+      "en": "good evening",
+      "kpe": "ya tua."
+    },
+    {
+      "en": "good evening",
+      "kpe": "ƃa tua."
+    },
+    {
+      "en": "good afternoon",
+      "kpe": "ƃa tua."
+    },
+    {
+      "en": "good afternoon",
+      "kpe": "ya tua."
+    },
+    {
+      "en": "yes my friend, good evening.",
+      "kpe": "àa naoi, ya tua."
+    },
+    {
+      "en": "yes my friend, good evening.",
+      "kpe": "àa naoi, ɓa tua."
+    },
+    {
+      "en": "yes my friend, good afternoon.",
+      "kpe": "àa naoi, ya tua."
+    },
+    {
+      "en": "yes my friend, good afternoon.",
+      "kpe": "àa naoi, ɓa tua."
+    },
+    {
+      "en": "good afternoon to you all",
+      "kpe": "ka tua."
+    },
+    {
+      "en": "good evening to you all",
+      "kpe": "ka tua."
+    },
+    {
+      "en": "yes my friend, good evening",
+      "kpe": "àa naoi, ya tua."
+    },
+    {
+      "en": "yes my friend, good evening",
+      "kpe": "àa naoi, ɓa tua."
+    },
+    {
+      "en": "yes my friend, good afternoon",
+      "kpe": "àa naoi, ya tua."
+    },
+    {
+      "en": "yes my friend, good afternoon",
+      "kpe": "àa naoi, ɓa tua."
+    },
+    {
+      "en": "what's news?",
+      "kpe": "kú m̀ɛni zu?"
+    },
+    {
+      "en": "there is no bad news.",
+      "kpe": "kpao nyɔ́mɔɔ fé zu."
+    },
+    {
+      "en": "there is no bad news.",
+      "kpe": "mɛni nyɔ́mɔɔ fé zu."
+    },
+    {
+      "en": "thank god the grace of god",
+      "kpe": "ɣâla sarâi"
+    },
+    {
+      "en": "thank by the grace of god",
+      "kpe": "ɣâla sarâi"
+    },
+    {
+      "en": "i am sick",
+      "kpe": "ŋa kɔlɛi"
+    },
+    {
+      "en": "what is your name?",
+      "kpe": "ílaa ɓa gbɛ̂ɛ?"
+    },
+    {
+      "en": "my name is white fish",
+      "kpe": "náa ɓa nyɛ̃́ɛ kole"
+    },
+    {
+      "en": "and you too, what is your name?",
+      "kpe": "yá nyaŋ, ílaa ɓa gbɛ̂ɛ?"
+    },
+    {
+      "en": "and you too, what is your name?",
+      "kpe": "yáŋ nyaŋ, ílaa ɓa gbɛ̂ɛ?"
+    },
+    {
+      "en": "where did you come from?",
+      "kpe": "í kula mí ta?"
+    },
+    {
+      "en": "i came or come from liberia",
+      "kpe": "ŋá kula labia"
+    },
+    {
+      "en": "what is your mother name?",
+      "kpe": "ílee láa ɓa gbɛ̂ɛ?"
+    },
+    {
+      "en": "my mother name is garmai",
+      "kpe": "nee láa ɓa gáamai"
+    },
+    {
+      "en": "and you too, what is your mother's name?",
+      "kpe": "yá ǹyaŋ, ílee láa ɓa gbɛ̂ɛ?"
+    },
+    {
+      "en": "and you too, what is your mother's name?",
+      "kpe": "yáŋ ǹyaŋ, ílee láa ɓa gbɛ̂ɛ?"
+    },
+    {
+      "en": "my mother's name is thelma",
+      "kpe": "nee láa ɓa tɛma"
+    },
+    {
+      "en": "what is your father's name?",
+      "kpe": "í nâŋ láa ɓa gbɛ̂ɛ?"
+    },
+    {
+      "en": "my father name is folokula",
+      "kpe": "nâŋ láa ɓa fólo kula"
+    },
+    {
+      "en": "and you too, what is your father's name?)",
+      "kpe": "yáŋ ǹyaŋ, ínâŋ láa ɓa gbɛ̂ɛ?"
+    },
+    {
+      "en": "and you too, what is your father's name?)",
+      "kpe": "yá ǹyaŋ, ínâŋ láa ɓa gbɛ̂ɛ?"
+    },
+    {
+      "en": "my father's name is jallah",
+      "kpe": "nâŋ láa ɓa zala"
+    },
+    {
+      "en": "what news here?",
+      "kpe": "kú m̀ɛni ɓɛ́?"
+    },
+    {
+      "en": "there is no bad news here",
+      "kpe": "mɛni nyɔ́mɔɔ fé ɓɛ́"
+    },
+    {
+      "en": "unless for your side?",
+      "kpe": "fɛ̂ɛ nɔ́ ípɔ naa pere"
+    },
+    {
+      "en": "ah, no bad news on that side",
+      "kpe": "á, mɛni nyɔ́mɔɔ fé ǹaa pere"
+    },
+    {
+      "en": "okay, thank god.",
+      "kpe": "aâ, ɣâla sɛɣɛ̂i."
+    },
+    {
+      "en": "my friend, good morning or good day, my friend",
+      "kpe": "naoi, í ɣele wala."
+    },
+    {
+      "en": "okay my friend, thank you so much or plenty.",
+      "kpe": "ôoei naoi, í sɛɣɛ̂i kpɔ́ a dámaa"
+    },
+    {
+      "en": "my friend, good evening or good night my friend",
+      "kpe": "naoi, í ɣele wurii"
+    },
+    {
+      "en": "please say hi to everyone.",
+      "kpe": "ŋá fàa ǹúui kélee ma"
+    },
+    {
+      "en": "where are you going?",
+      "kpe": "ya liî mí?"
+    },
+    {
+      "en": "i am going to work",
+      "kpe": "ŋa liî tíi kɛ̂i"
+    },
+    {
+      "en": "i am going to school",
+      "kpe": "ŋa liî kɔlɔ-pɛrɛ mu"
+    },
+    {
+      "en": "i am going to the market",
+      "kpe": "ŋa liî ǹɔ́ɔi su."
+    },
+    {
+      "en": "what type of work are you doing?",
+      "kpe": "lé tii ɓé ya gɛ̂i?"
+    },
+    {
+      "en": "i am doing office work.",
+      "kpe": "ŋ́gaa kwíi-tii kɛ̂i"
+    },
+    {
+      "en": "are there many jobs?",
+      "kpe": "tíi támaa káa naa?"
+    },
+    {
+      "en": "are there many works?",
+      "kpe": "tíi támaa káa naa?"
+    },
+    {
+      "en": "yes, there are many jobs.",
+      "kpe": "ôoei, tíi támaa káa naa."
+    },
+    {
+      "en": "yes, there are many jobs.",
+      "kpe": "ôoei, tíi támaa káa naa."
+    },
+    {
+      "en": "do you want to work?",
+      "kpe": "ya ŋ̀wɛlii í tíi kɛ́?"
+    },
+    {
+      "en": "yes, i want to work.",
+      "kpe": "ôoei, ŋa ŋ̀wɛlii ŋá tíi kɛ́"
+    },
+    {
+      "en": "i heard it, i will tell our boss man",
+      "kpe": "ŋa m̀ɛni, ŋà pâi môi kú núu kɛ́tɛi ma"
+    },
+    {
+      "en": "i heard it, i will tell our boss lady",
+      "kpe": "ŋa m̀ɛni, ŋà pâi môi kú núu kɛ́tɛi ma"
+    },
+    {
+      "en": "yes, please do that for me.",
+      "kpe": "ôoei yo, ye gɛ̀ tí mí."
+    },
+    {
+      "en": "because it's not easy",
+      "kpe": "kpɛ́ni fêi vé péle ma"
+    },
+    {
+      "en": "i will do it, don't worry.",
+      "kpe": "ŋà pâi gɛ̂i, í líi fé sɛlɛŋ"
+    },
+    {
+      "en": "what news, my friend?",
+      "kpe": "naoi kú m̀ɛni?"
+    },
+    {
+      "en": "where are you coming from?",
+      "kpe": "ya kulâi mí ta?"
+    },
+    {
+      "en": "i am coming from work",
+      "kpe": "ŋà kulâi tíi kɛ̂i"
+    },
+    {
+      "en": "is food here?",
+      "kpe": "mii-sɛŋ káa ɓɛ́?"
+    },
+    {
+      "en": "yes, i cooked food here.",
+      "kpe": "ôoei, ŋá mii-sɛŋ ɣìli ɓɛ́"
+    },
+    {
+      "en": "which soup you cooked here today?",
+      "kpe": "lé lao ɓé í ŋìli ɓɛ́ sâai?"
+    },
+    {
+      "en": "i cooked cassava-leaf today.",
+      "kpe": "ŋá manaŋ-lâa ɣìli sâa"
+    },
+    {
+      "en": "yes! that's my favorite soup",
+      "kpe": "ôoei! nîa làoi ká tí."
+    },
+    {
+      "en": "thank you for cooking cassava-leaf today",
+      "kpe": "í sɛɣɛ̂i manaŋ-lâa ɣìlii sâa."
+    },
+    {
+      "en": "thank god.",
+      "kpe": "ɣâla sɛɣɛ̂i"
+    },
+    {
+      "en": "what is this?",
+      "kpe": "lé ɓé ŋí?"
+    },
+    {
+      "en": "this is a house.",
+      "kpe": "pɛ́rɛ ká ŋí"
+    },
+    {
+      "en": "this is a beautiful house.",
+      "kpe": "pɛ́rɛ lɛ́lɛɛ ká ŋí"
+    },
+    {
+      "en": "i have a house",
+      "kpe": "pɛ́rɛ tɔnɔ káa nyêei"
+    },
+    {
+      "en": "i have a beautiful house",
+      "kpe": "pɛ́rɛ lɛ́lɛɛ káa nyêei"
+    },
+    {
+      "en": "where is your house?",
+      "kpe": "ípɛrɛi kɔɔ mí?"
+    },
+    {
+      "en": "where is your house?",
+      "kpe": "ípɛrɛi káa mí?"
+    },
+    {
+      "en": "this is my house.",
+      "kpe": "ŋá pɛ́rɛi ká ŋí."
+    },
+    {
+      "en": "this is cassava.",
+      "kpe": "manaŋ ká ŋí."
+    },
+    {
+      "en": "i have a cassava farm.",
+      "kpe": "manaŋ kpâlaŋ káa nyêei"
+    },
+    {
+      "en": "i have a big cassava farm",
+      "kpe": "manaŋ kpâlaŋ kɛ́tɛ káa nyêei"
+    },
+    {
+      "en": "i planted plenty cassava.",
+      "kpe": "ŋá manaŋ támaa sì."
+    },
+    {
+      "en": "i eat cassava.",
+      "kpe": "ŋá manaŋ mii."
+    },
+    {
+      "en": "you are required to keenly listen to the sound of each vowel letter on this page.",
+      "kpe": "ye í wóli tɔ́ɔ kpɔ́ a ǹɛ̂lɛɛ ŋ̀óo ŋai ŋí láa ma tɛi-tɛi gɔlɔ-laai ŋí ma."
+    },
+    {
+      "en": "we will pronounce these letters twice.",
+      "kpe": "kwa pâi ŋ̀óo ŋai ŋí láa tóli gîe-mɛi"
+    },
+    {
+      "en": "this is the flesh of the letter",
+      "kpe": "ŋ̀óoi ǹûu ká ŋi"
+    },
+    {
+      "en": "this is the flesh of the word",
+      "kpe": "ŋ̀óoi ǹûu ká ŋi"
+    },
+    {
+      "en": "you are to follow the instruction to continue with the consonant letters.",
+      "kpe": "ye lɛɛ nɔ́ zɛŋ lɛ́ɛ tɔnɔi tí pôlu ɓɛ́ mɛi perei, a gɛ́ɛ í ŋ̀óo kao ŋai ŋí láa tóli."
+    },
+    {
+      "en": "this is the bone of the letters",
+      "kpe": "ŋ̀óoi gáo ká ŋí"
+    },
+    {
+      "en": "this is the full alphabet",
+      "kpe": "ŋ̀óoi gbonôi ká ŋí"
+    },
+    {
+      "en": "these are the vowels and tones of the kpelle language",
+      "kpe": "gbɛlɛɛ wooi sɛlɛŋ ɣɛlii da ŋ̀óo mɛi woo ŋai ká ŋí"
+    },
+    {
+      "en": "the tones and the examples",
+      "kpe": "ŋ̀óo mɛi woo ŋai da gɔ̀ɔŋ maa ŋai"
+    },
+    {
+      "en": "every where",
+      "kpe": "gwaai kélee ma"
+    },
+    {
+      "en": "k replaces c and itself",
+      "kpe": "k è c pɔ́ɔ ŋá sìɣe da k nya kpîŋ."
+    },
+    {
+      "en": "when b changes, it becomes p",
+      "kpe": "b maa a fàleŋ, a kɛ̀ a p"
+    },
+    {
+      "en": "is this a banana?",
+      "kpe": "gôi ɓe ŋí?"
+    },
+    {
+      "en": "yes, this is a banana.",
+      "kpe": "ôoei, gôi ká ŋí."
+    },
+    {
+      "en": "this is my banana.",
+      "kpe": "ŋá gôi ká ŋí"
+    },
+    {
+      "en": "this is a ripe banana",
+      "kpe": "gôi kpɔlu ká ŋí"
+    },
+    {
+      "en": "do you eat banana?",
+      "kpe": "yâ gôi mii?"
+    },
+    {
+      "en": "yes, i eat banana.",
+      "kpe": "ôoei, ŋa gôi mii"
+    },
+    {
+      "en": "is this a drinking cup?",
+      "kpe": "kpele-kɔ̂ɛɛ ɓe ŋí?"
+    },
+    {
+      "en": "yes, this is a drinking cup.",
+      "kpe": "ôoei, kpele-kɔ̂ɛɛ ká ŋí."
+    },
+    {
+      "en": "i bought a drinking cup",
+      "kpe": "ŋá kpele-kɔ̂ɛɛ yà"
+    },
+    {
+      "en": "i bought it for ten dollars.",
+      "kpe": "ŋá nyà a dâla puu."
+    },
+    {
+      "en": "this is a car.",
+      "kpe": "kéleŋ tɔnɔ ká ŋí."
+    },
+    {
+      "en": "plenty cars are here.",
+      "kpe": "kéleŋ támaa káa ɓɛ́"
+    },
+    {
+      "en": "i have a new car.",
+      "kpe": "kéleŋ nina káa ńyêei"
+    },
+    {
+      "en": "this car is fine.",
+      "kpe": "géleŋ ŋí lɛ́lɛɛi"
+    },
+    {
+      "en": "this is a fine car.",
+      "kpe": "kéleŋ lɛ́lɛɛ ká ŋí"
+    },
+    {
+      "en": "do you drive?",
+      "kpe": "yâ kéleŋ sîa?"
+    },
+    {
+      "en": "yes, i drive.",
+      "kpe": "ôoei, ŋa kéleŋ sîa"
+    },
+    {
+      "en": "this is a beautiful table.",
+      "kpe": "têɓele lɛ́lɛɛ ká ŋí"
+    },
+    {
+      "en": "this table is fine",
+      "kpe": "têɓelei ŋí lɛ́lɛɛ̂i."
+    },
+    {
+      "en": "this table is good",
+      "kpe": "têɓelei ŋí lɛ́lɛɛ̂i."
+    },
+    {
+      "en": "this is a big table.",
+      "kpe": "têɓele kɛ́tɛ ká ŋí."
+    },
+    {
+      "en": "i bought it for $30.00 dollars.",
+      "kpe": "ŋá nyà a dâla buu saaɓa."
+    },
+    {
+      "en": "do you have a table?",
+      "kpe": "têɓele káa íyêei?"
+    },
+    {
+      "en": "yes, i have a table.",
+      "kpe": "ôoei, têɓele káa ńyêei."
+    },
+    {
+      "en": "in the beginning, god created the heavens and the earth.",
+      "kpe": "gɔ́ɔ pîlanii ɣâla è ŋ̀elei kpɛ̂tɛ da ǹɔii"
+    },
+    {
+      "en": "the earth was without form and void, and darkness was over the face of the deep. and the spirit of god was hovering over the face of the waters.",
+      "kpe": "ǹɔii è kɛ̀ a vólo, sɛŋ da fé kɛ́ ní ma. zu è kɛ̀ a gbíniɛɛ, ɣâla ŋɔmɔlêŋ pɛlɛɛ ǹyái mɛi."
+    },
+    {
+      "en": "and god said, let there be light, and there was light.",
+      "kpe": "nya ƃe ɣâla è mò ǹyɛɛ, 'tɔɔ kwaa é pono.' ǹyaŋ kwaa è pòno"
+    },
+    {
+      "en": "come back",
+      "kpe": "pá pôlu"
+    },
+    {
+      "en": "that is a chicken",
+      "kpe": "tɛ́ɛ ká tí"
+    },
+    {
+      "en": "we saw a mushroom",
+      "kpe": "kú féna kàa"
+    },
+    {
+      "en": "two chickens",
+      "kpe": "tɛ́ɛ feerɛ"
+    },
+    {
+      "en": "we saw a car",
+      "kpe": "kú kéleŋ kàa"
+    },
+    {
+      "en": "that is a hill",
+      "kpe": "yée ká tí"
+    },
+    {
+      "en": "we saw a man",
+      "kpe": "kú kpakolo kàa."
+    },
+    {
+      "en": "we saw a man",
+      "kpe": "kú surɔ̂ŋ kàa."
+    },
+    {
+      "en": "two hills",
+      "kpe": "yée feerɛ"
+    },
+    {
+      "en": "we are going to school",
+      "kpe": "kwa liî kɔlɔ pɛrɛ mu"
+    },
+    {
+      "en": "that is a house",
+      "kpe": "pɛ́rɛ ká tí."
+    },
+    {
+      "en": "money is there",
+      "kpe": "kâpa káa naa."
+    },
+    {
+      "en": "money is there",
+      "kpe": "sɛŋ-kao káa naa."
+    },
+    {
+      "en": "two houses",
+      "kpe": "pɛ́rɛ feerɛ"
+    },
+    {
+      "en": "where is the chicken?",
+      "kpe": "dɛ́ɛi káa mí?"
+    },
+    {
+      "en": "that is an elephant",
+      "kpe": "séle ká tí"
+    },
+    {
+      "en": "where is esther?",
+      "kpe": "ɛtɛ kɔɔ?"
+    },
+    {
+      "en": "two elephants",
+      "kpe": "séle feerɛ"
+    },
+    {
+      "en": "i am going to bed",
+      "kpe": "ŋa kɛ́ liî laai."
+    },
+    {
+      "en": "thats i a car",
+      "kpe": "kéleŋ ká tí."
+    },
+    {
+      "en": "they are going",
+      "kpe": "dí káa kɛ́ liî."
+    },
+    {
+      "en": "they are going",
+      "kpe": "dâa kɛ́ liî."
+    },
+    {
+      "en": "two cars",
+      "kpe": "kéleŋ feerɛ"
+    },
+    {
+      "en": "we are going",
+      "kpe": "kwa kɛ́ liî"
+    },
+    {
+      "en": "what happened?",
+      "kpe": "lé ɓé kɛ?"
+    },
+    {
+      "en": "that is my father",
+      "kpe": "nâŋ ká tí"
+    },
+    {
+      "en": "that is mother",
+      "kpe": "nee ká tí"
+    },
+    {
+      "en": "i am not going there",
+      "kpe": "fí liî naa"
+    },
+    {
+      "en": "i did it",
+      "kpe": "ŋá gɛ̀"
+    },
+    {
+      "en": "the birth of jesus christ",
+      "kpe": "berei dí zîsɛ maa sɔlɔ ɓô lai"
+    },
+    {
+      "en": "now the birth of jesus christ was like this: after his mother, mary, was engaged to joseph, before they came together, she was found pregnant by the holy spirit",
+      "kpe": "ǹyaŋ berei ŋí ɓé dí zîsɛ kôrai maa sɔlɔ ɓôla. tãi zosɛ e zîsɛ ǹee mere kɔli-kao làa lai, dí lɛ́ɛ pâi kɛ̂i díkîe ma, m̀ɔlêŋ maa waai e gɛ̀ é koo síɣe."
+    },
+    {
+      "en": "now the birth of jesus christ was like this: after his mother, mary, was engaged to joseph, before they came together, she was found pregnant by the holy spirit",
+      "kpe": "nya ɓe ŋɔsurɔ̂ŋ zosɛ, nyii kɛ̀ a tɔ̃yâ-nuui, vé kɛ́ ní ŋ̀wɛ̂lii a gɛɛ e mere ŋumɛ. è gbɛ̀tɛ gíli ŋá a gɛɛ é mere lɛɛ loo-pere su"
+    },
+    {
+      "en": "i bought a horse on wednesday",
+      "kpe": "ŋá soo yà a wɛ̃ɛde ɣele"
+    },
+    {
+      "en": "i am going to work tomorrow",
+      "kpe": "ŋa tínaa liî tíi kɛ́i"
+    },
+    {
+      "en": "lorpu bought a perfume today",
+      "kpe": "lɔpuu è wúru-ya kúŋ nɛ̃ɛ yà sâa."
+    },
+    {
+      "en": "we will study today",
+      "kpe": "kwa pâi sɛŋ maa kɔ́ri sâa."
+    },
+    {
+      "en": "this is the mushroom",
+      "kpe": "vénai ká ŋí."
+    },
+    {
+      "en": "garmai will put the mushroom in the soup",
+      "kpe": "gáamai a pâi vénai pui ǹaoi su"
+    },
+    {
+      "en": "garmai will cook mushroom soup today",
+      "kpe": "gáamai a pâi féna lao ɣilii sâa"
+    },
+    {
+      "en": "i went to work on the car today",
+      "kpe": "ŋá lì tíi kɛ̂i géleŋ ma saâ"
+    },
+    {
+      "en": "that is the church",
+      "kpe": "ŋ̀âla-pɛrɛi ká tí"
+    },
+    {
+      "en": "i want to study today",
+      "kpe": "ŋa ŋ̀wɛ́lii ŋá sɛŋ maa kɔ́ri sâa"
+    },
+    {
+      "en": "i want to learn today",
+      "kpe": "ŋa ŋ̀wɛ́lii ŋá sɛŋ maa kɔ́ri sâa"
+    },
+    {
+      "en": "i want to learn how to ride a horse",
+      "kpe": "ŋa ŋ̀wɛlii ŋá soo sîaa maa kɔ́ri"
+    },
+    {
+      "en": "i'm learning how to ride a horse",
+      "kpe": "ŋá soo sîaa maa kɔ́ri."
+    },
+    {
+      "en": "what did you go to do in the town?",
+      "kpe": "lé ɓé í lì gɛ̂i daai sui?"
+    },
+    {
+      "en": "what happened?",
+      "kpe": "lé ɓé kɛ̀?"
+    },
+    {
+      "en": "i am going for water",
+      "kpe": "ŋa liî yá kanai"
+    },
+    {
+      "en": "bring it to the house",
+      "kpe": "pá la bɛ́rɛi lá."
+    },
+    {
+      "en": "he took or carried the load to that house",
+      "kpe": "è lì a gbîrii bɛ́rɛi tí la"
+    },
+    {
+      "en": "they fixed the bridge with sticks",
+      "kpe": "dí gbáwɔi kpɛ̀tɛ a wúru."
+    },
+    {
+      "en": "garmai, what are you doing?",
+      "kpe": "gáamai, lé ɓé íkaa gɛ̂i?"
+    },
+    {
+      "en": "i am working",
+      "kpe": "ŋ́gaa tíi kɛ̂i"
+    },
+    {
+      "en": "that is my friend",
+      "kpe": "naoi ká tí."
+    },
+    {
+      "en": "that is my friend",
+      "kpe": "marâŋ ká tí."
+    },
+    {
+      "en": "garmai and her child are in the house",
+      "kpe": "gáamai da ǹóŋ díkaa bɛ́rɛi mu"
+    },
+    {
+      "en": "learning is good",
+      "kpe": "sɛŋ kɔ́lɔŋɔɔ lɛ́lɛɛi"
+    },
+    {
+      "en": "i want to learn many languages for the sake of tomorrow or the future.",
+      "kpe": "ŋa ŋ̀wɛlii ŋá sii-woo támaa maa kɔ́ri tínaa tuɛ pere mɛ̀ni ma."
+    },
+    {
+      "en": "i will be graduating from school this year",
+      "kpe": "ŋa pâi kpɛɛi kɔlɔ ma góraŋ ŋí su"
+    },
+    {
+      "en": "this is a fine spoon",
+      "kpe": "mina lɛ́lɛɛ ká ŋí."
+    },
+    {
+      "en": "bring a spoon",
+      "kpe": "pá a mina."
+    },
+    {
+      "en": "bring my spoon",
+      "kpe": "pá a ŋá minai"
+    },
+    {
+      "en": "go and bring my spoon",
+      "kpe": "lí í pá a ŋá minai"
+    },
+    {
+      "en": "where is the spoon?",
+      "kpe": "m̀inai káa mí?"
+    },
+    {
+      "en": "the spoon is in the house",
+      "kpe": "m̀inai káa bɛ́rɛi mu"
+    },
+    {
+      "en": "i do not have an umbrella",
+      "kpe": "fólo-kpanâŋ fé ńyêei."
+    },
+    {
+      "en": "umbrella is here",
+      "kpe": "fólo-kpanâŋ káa ɓɛ́."
+    },
+    {
+      "en": "tt is raining",
+      "kpe": "tuna káa pûi"
+    },
+    {
+      "en": "umbrella is good",
+      "kpe": "fólo-kpanâŋ lɛ́lɛɛi"
+    },
+    {
+      "en": "i need an umbrella",
+      "kpe": "ŋa fólo-kpanâŋ wɛ́lîi"
+    },
+    {
+      "en": "no umbrella is here",
+      "kpe": "fólo-kpanâŋ fé ɓɛ́"
+    },
+    {
+      "en": "do you want umbrella?",
+      "kpe": "ya fólo-kpanâŋ wɛlîi?"
+    },
+    {
+      "en": "this is a girl",
+      "kpe": "nɛnî-lo ká ŋí."
+    },
+    {
+      "en": "she is a fine girl",
+      "kpe": "gáa a nɛnî-lo lɛ́lɛɛ."
+    },
+    {
+      "en": "she is my younger sister",
+      "kpe": "gáa a nêɣe-nɛni"
+    },
+    {
+      "en": "her name is fatu",
+      "kpe": "ǹáa ɓa fatu"
+    },
+    {
+      "en": "she is going to school",
+      "kpe": "gáa liî kɔlɔ-pɛrɛ mu"
+    },
+    {
+      "en": "this is a boy",
+      "kpe": "surɔ̂ŋ-lo ká ŋí."
+    },
+    {
+      "en": "this boy is playing",
+      "kpe": "zurɔ̂ŋ-loi ŋí káa pêle kɛ̂i"
+    },
+    {
+      "en": "he is playing ball",
+      "kpe": "gáa bɔ̂ɔ kɔ̂i"
+    },
+    {
+      "en": "he goes to school",
+      "kpe": "a li kɔlɔ-pɛrɛ mu"
+    },
+    {
+      "en": "this boy is strong",
+      "kpe": "zurɔ̂ŋ-loi ŋí wála-walai"
+    },
+    {
+      "en": "this is a foot wear",
+      "kpe": "kɔ́ɔ-ŋá kɔlɔ ká ŋí."
+    },
+    {
+      "en": "i have a foot wear",
+      "kpe": "kɔ́ɔ-ŋá kɔlɔ káa nýêei."
+    },
+    {
+      "en": "this is a black shoe",
+      "kpe": "kɔlɔ tɛ̂i ká ŋí."
+    },
+    {
+      "en": "i love black shoe",
+      "kpe": "kɔlɔ tɛ̂i wɛ́li káa mâ."
+    },
+    {
+      "en": "i bought a fine shoe",
+      "kpe": "ŋá kɔlɔ lɛ́lɛɛ yà"
+    },
+    {
+      "en": "i bought it for fifty dollars",
+      "kpe": "ŋá ǹya a dâla buu náaŋ."
+    },
+    {
+      "en": "grass is around my house",
+      "kpe": "kala káa ŋápɛrɛi kɔlɛ ma"
+    },
+    {
+      "en": "i will brush it",
+      "kpe": "ŋa pâi válâi."
+    },
+    {
+      "en": "i will brush grass",
+      "kpe": "ŋa pâi kala fálai"
+    },
+    {
+      "en": "i will brush grass today",
+      "kpe": "ŋa pâi kala fálai sâa."
+    },
+    {
+      "en": "i eat cassava",
+      "kpe": "ŋa manaŋ mii"
+    },
+    {
+      "en": "cassava is sweet",
+      "kpe": "manaŋ nɛ̃ɛi"
+    },
+    {
+      "en": "cassava is a food",
+      "kpe": "manaŋ káa a mii-sɛŋ."
+    },
+    {
+      "en": "eat some",
+      "kpe": "da mii."
+    },
+    {
+      "en": "do you eat cassava?",
+      "kpe": "ya manaŋ mii?"
+    },
+    {
+      "en": "do you eat banana?—",
+      "kpe": "ya gôi mii?"
+    },
+    {
+      "en": "yes, i eat banana",
+      "kpe": "ôoei, ŋa gôi mii"
+    },
+    {
+      "en": "are you selling banana?",
+      "kpe": "ya gôi kɔlɛ̂i?"
+    },
+    {
+      "en": "yes, i am selling banana",
+      "kpe": "ôoei, ŋa gôi kɔlɛ̂i"
+    },
+    {
+      "en": "i want to buy some",
+      "kpe": "ŋa ŋ̀wɛ̂lii ŋá da yá"
+    },
+    {
+      "en": "it is three for one dollar",
+      "kpe": "gáa a zaaɓa dâla tɔnɔ."
+    },
+    {
+      "en": "the boy has a shoe",
+      "kpe": "kɔ́ɔ ŋá kɔlɔ káa zurɔ̂ŋ-loi yêei."
+    },
+    {
+      "en": "he bought a fine pair of shoes yesterday",
+      "kpe": "e wɛ́ɛ kɔlɔ lɛ́lɛɛ-ŋa yà"
+    },
+    {
+      "en": "greetings and conversation",
+      "kpe": "laa-tímaa da yɛ̀pɛ púɔ"
+    },
+    {
+      "en": "i am a girl",
+      "kpe": "ŋ́gaa a nɛnî-lo"
+    },
+    {
+      "en": "i am ten years old",
+      "kpe": "ŋ́gaa a kóraŋ puu"
+    },
+    {
+      "en": "how old are you too?",
+      "kpe": "yáŋ íkaa kóraŋ ɣɛlu?"
+    },
+    {
+      "en": "i am fifteen years old",
+      "kpe": "ŋ́gaa a kóraŋ puu káo lɔ́ɔlu."
+    },
+    {
+      "en": "i live with my father and mother in gbonnoi",
+      "kpe": "ŋ́gaa nee da nâŋ pɔ́naa gbôŋ-nɔi."
+    },
+    {
+      "en": "do you go to school?",
+      "kpe": "ya lî kɔlɔ-pɛrɛ mu?"
+    },
+    {
+      "en": "yes, i go to school",
+      "kpe": "ôoei, ŋa lî kɔlɔ-pɛrɛ mu"
+    },
+    {
+      "en": "do you go to school too?",
+      "kpe": "yáŋ, ya lî kɔlɔ-pɛrɛ mu?"
+    },
+    {
+      "en": "what grade are you in?",
+      "kpe": "íkaa kɔlɔ ɣɛlu su?"
+    },
+    {
+      "en": "i am in the third grade",
+      "kpe": "ŋ́gaa kɔlɔ saaɓa su."
+    },
+    {
+      "en": "my father is here",
+      "kpe": "nâŋ káa ɓɛ́"
+    },
+    {
+      "en": "my mother is here",
+      "kpe": "nee káa ɓɛ́"
+    },
+    {
+      "en": "my parents are here",
+      "kpe": "ŋánûai díkaa ɓɛ́."
+    },
+    {
+      "en": "i'm seeing my father",
+      "kpe": "ŋ́gaa nâŋ kaâi."
+    },
+    {
+      "en": "my father is working",
+      "kpe": "nâŋ káa tíi kɛ̂i"
+    },
+    {
+      "en": "my younger brother is playing football",
+      "kpe": "nêɣe-surɔ̂ŋ káa bɔ̂ɔ kɔ̂i."
+    },
+    {
+      "en": "my younger sister is cooking",
+      "kpe": "nêɣe-nɛnîi káa leɣi ɣíliî."
+    },
+    {
+      "en": "this is high tone",
+      "kpe": "woo tɛ ɣelei ká ŋí"
+    },
+    {
+      "en": "this is low tone",
+      "kpe": "woo yeŋ ká ŋí."
+    },
+    {
+      "en": "this is heavy tone",
+      "kpe": "woo wiyɛ ká ŋí"
+    },
+    {
+      "en": "this is nasal",
+      "kpe": "sũai kéleŋ ká ŋí"
+    },
+    {
+      "en": "my head is hurting",
+      "kpe": "ŋuŋ káa sólii"
+    },
+    {
+      "en": "my hand is hurting",
+      "kpe": "ńyee káa sólii."
+    },
+    {
+      "en": "my foot is hurting",
+      "kpe": "ŋgɔ́ɔ káa sólii."
+    },
+    {
+      "en": "my teeth are hurting",
+      "kpe": "nyíŋ káa sólii"
+    },
+    {
+      "en": "i'm not seeing you",
+      "kpe": "fé í káai."
+    },
+    {
+      "en": "i never did it",
+      "kpe": "fé gɛ̀ ní"
+    },
+    {
+      "en": "he had done it",
+      "kpe": "aâa gɛ̀"
+    },
+    {
+      "en": "she had done it",
+      "kpe": "aâa gɛ̀"
+    },
+    {
+      "en": "it had done it",
+      "kpe": "aâa gɛ̀"
+    },
+    {
+      "en": "i carried it",
+      "kpe": "ŋá lì la."
+    },
+    {
+      "en": "don't carry it",
+      "kpe": "ífe li la."
+    },
+    {
+      "en": "they carried it",
+      "kpe": "dí lì la."
+    },
+    {
+      "en": "they sent it",
+      "kpe": "dí dɛ̀ɛ"
+    },
+    {
+      "en": "they washed it",
+      "kpe": "dí ŋ̀waa"
+    },
+    {
+      "en": "i washed it",
+      "kpe": "ŋá ŋ̀waa"
+    },
+    {
+      "en": "i beat him",
+      "kpe": "ŋá nòkwa"
+    },
+    {
+      "en": "i beat her",
+      "kpe": "ŋá nòkwa"
+    },
+    {
+      "en": "he beat it",
+      "kpe": "è nòkwa"
+    },
+    {
+      "en": "tell me your name",
+      "kpe": "ílaa lɛ́ ma"
+    },
+    {
+      "en": "i will tell you my name",
+      "kpe": "ŋa pâi náa lɛ̂i ya"
+    },
+    {
+      "en": "i don't know your name",
+      "kpe": "fé ílaa kɔ́lɔŋ"
+    },
+    {
+      "en": "you will know my name",
+      "kpe": "ya pâi náa kɔ́lɔŋ-ni"
+    },
+    {
+      "en": "at what time?",
+      "kpe": "à mí tãi?"
+    },
+    {
+      "en": "when the time comes",
+      "kpe": "maa tãi a pâ"
+    },
+    {
+      "en": "you will know",
+      "kpe": "ya pâi gɔ́lɔŋ-ni."
+    },
+    {
+      "en": "i know",
+      "kpe": "ŋá gɔ́lɔŋ"
+    },
+    {
+      "en": "for what?",
+      "kpe": "lé mɛni ma?"
+    },
+    {
+      "en": "i don't know",
+      "kpe": "fé gɔ́lɔŋ"
+    },
+    {
+      "en": "go to bed",
+      "kpe": "lí í laa."
+    },
+    {
+      "en": "i'm going to bed",
+      "kpe": "ŋà kɛ́ liî laai"
+    },
+    {
+      "en": "it's not time to sleep",
+      "kpe": "nyii tãi fé niî seri ni"
+    },
+    {
+      "en": "go and bring me water",
+      "kpe": "lí í pá mí a yá"
+    },
+    {
+      "en": "there is no water",
+      "kpe": "yá fé naa"
+    },
+    {
+      "en": "you lie",
+      "kpe": "í lɛ́ɛi"
+    },
+    {
+      "en": "i'm not lying",
+      "kpe": "fé lɛ́ɛ kɛ̂i"
+    },
+    {
+      "en": "you don't want to do it",
+      "kpe": "ífe ŋ̀wɛ́lii í gɛ"
+    },
+    {
+      "en": "i will give you water",
+      "kpe": "ŋa pâi yá tɛɛ̂i ípɔ"
+    },
+    {
+      "en": "do you want to bathe?",
+      "kpe": "ya ŋ̀wɛ́lii í íwaa?"
+    },
+    {
+      "en": "yes, i want to bathe",
+      "kpe": "ôoei, ŋa ŋ̀wɛ́lii ŋá ŋ́waa."
+    },
+    {
+      "en": "i brought water today",
+      "kpe": "ŋá pà a yá sâa."
+    },
+    {
+      "en": "water is in the bucket",
+      "kpe": "yá káa bɔ̂kii su"
+    },
+    {
+      "en": "water is in the bucket",
+      "kpe": "yá káa tâyai su"
+    },
+    {
+      "en": "i never saw it",
+      "kpe": "fé gáa ni."
+    },
+    {
+      "en": "you never look for it",
+      "kpe": "ífe gɔ́ri ni."
+    },
+    {
+      "en": "here is it",
+      "kpe": "ǹya ká ŋí"
+    },
+    {
+      "en": "where was it?",
+      "kpe": "è kɛ̀ mí ta?"
+    },
+    {
+      "en": "behind the door",
+      "kpe": "gbôŋ-pôlu"
+    },
+    {
+      "en": "why did you set it behind the door?",
+      "kpe": "í zèe gbôŋ-pôlu lé mɛni mâ?"
+    },
+    {
+      "en": "i was hiding it",
+      "kpe": "ŋá kɛ̀ ǹóoi"
+    },
+    {
+      "en": "if somebody was going to take it?",
+      "kpe": "èì kɛ̀ núu da è zîei?"
+    },
+    {
+      "en": "what were you going to do?",
+      "kpe": "lé ɓé í kɛ pâi gɛ̂i?"
+    },
+    {
+      "en": "i couldn't do anything",
+      "kpe": "fêi pâi mɛni da kɛ̂i"
+    },
+    {
+      "en": "do not do it next time",
+      "kpe": "ífe ŋɔ́nɔ da kɛ̂."
+    },
+    {
+      "en": "yes, i will never do it again",
+      "kpe": "ôoei, fé pâi ŋɔ́nɔ da kɛ̂i"
+    },
+    {
+      "en": "you know that this place is not good",
+      "kpe": "í gɔ́lɔŋ a gɛ́ɛ ɓɛ́ fé lɛ́lɛ ní"
+    },
+    {
+      "en": "i am sorry",
+      "kpe": "ye kpera yɛ̂"
+    },
+    {
+      "en": "i beg",
+      "kpe": "ípiɛi."
+    },
+    {
+      "en": "you are welcome",
+      "kpe": "ńyee káa mu."
+    },
+    {
+      "en": "you have to be careful",
+      "kpe": "fɛ̂ɛ í ímɛi káa"
+    },
+    {
+      "en": "i will be careful",
+      "kpe": "ŋa pâi mɛi káai"
+    },
+    {
+      "en": "we have lots of bad people",
+      "kpe": "núu nyɔ́mɔɔ támaai nâa."
+    },
+    {
+      "en": "that is true",
+      "kpe": "tɔ̃yâ ká tí"
+    },
+    {
+      "en": "where is your mother?",
+      "kpe": "ílee kɔɔ?"
+    },
+    {
+      "en": "she went for water",
+      "kpe": "è lì yá kanai"
+    },
+    {
+      "en": "when?",
+      "kpe": "mí tãi?"
+    },
+    {
+      "en": "not too long",
+      "kpe": "zu fé niî kôya ni"
+    },
+    {
+      "en": "where is my food?",
+      "kpe": "ŋá mii-sɛŋ kɔɔ?"
+    },
+    {
+      "en": "your food is in the house",
+      "kpe": "í mii-sɛŋ káa bɛ́rɛi mu"
+    },
+    {
+      "en": "bring it for me",
+      "kpe": "pá mí la"
+    },
+    {
+      "en": "how was your day?",
+      "kpe": "í tùa léŋ?"
+    },
+    {
+      "en": "my day was good",
+      "kpe": "ŋá tùa a ǹɛ́lɛɛ"
+    },
+    {
+      "en": "how was the school?",
+      "kpe": "gɔlɔ-pɛrɛi è kɛ̀ léŋ?"
+    },
+    {
+      "en": "the school was fine today",
+      "kpe": "gɔlɔ-pɛrɛi è kɛ̀ a ǹɛ́lɛɛ sâa"
+    },
+    {
+      "en": "thank god for that",
+      "kpe": "ɣâla sɛɣɛ̂i nyíŋ tí mɛni ma"
+    },
+    {
+      "en": "they gave us test today",
+      "kpe": "dí sukɔ̂ɔŋ tɛ̀ɛ kú pɔ́ sâa"
+    },
+    {
+      "en": "did you do the test?",
+      "kpe": "í zu kɔ̂ɔŋ sìɣe?"
+    },
+    {
+      "en": "thank you so much",
+      "kpe": "í sɛɣɛ̂i kpɔ́ a dámaa"
+    },
+    {
+      "en": "two best friends",
+      "kpe": "laoi-ɓela feerɛ"
+    },
+    {
+      "en": "fermer and karhn are friends",
+      "kpe": "fɛ́mɛ da kâŋ díkaa nɛ̃ɛ-laa su"
+    },
+    {
+      "en": "did you go to the market?",
+      "kpe": "í lì ǹɔ́ɔi su?"
+    },
+    {
+      "en": "yes, i went to the market",
+      "kpe": "ôoei, ŋá lì ǹɔ́ɔi su?"
+    },
+    {
+      "en": "how was the market?",
+      "kpe": "ǹɔ́ɔi è kɛ̀ léŋ?"
+    },
+    {
+      "en": "the market was fine",
+      "kpe": "ǹɔ́ɔi è kɛ a nɛ́lɛɛ."
+    },
+    {
+      "en": "the market was good",
+      "kpe": "ǹɔ́ɔi è kɛ a nɛ́lɛɛ."
+    },
+    {
+      "en": "what did you buy?",
+      "kpe": "lé ɓé í nyài?"
+    },
+    {
+      "en": "i bought a lot of things",
+      "kpe": "ŋá sɛŋ támaa yà"
+    },
+    {
+      "en": "where are they?",
+      "kpe": "dîa kɔɔ?"
+    },
+    {
+      "en": "i am seeing",
+      "kpe": "ŋ́gaa kwaa káai"
+    },
+    {
+      "en": "i am smelling something",
+      "kpe": "ŋ́gaa sɛŋ da kúŋ mɛnii"
+    },
+    {
+      "en": "i can not hear",
+      "kpe": "fa mɛni mɛ́ni"
+    },
+    {
+      "en": "let me taste the soup",
+      "kpe": "nɛ̀ɛ ŋá ǹaoi kɔ̂ɔŋ"
+    },
+    {
+      "en": "though it",
+      "kpe": "lɛɣɛ mâ"
+    },
+    {
+      "en": "once there was a boogie man",
+      "kpe": "káa-sɛŋ tɔnɔ è wɔ́lɔ kɛ̀ naa"
+    },
+    {
+      "en": "the boogie man changed into a man",
+      "kpe": "gáa-sɛŋ a kaa maa pèniŋ a kpakolo."
+    },
+    {
+      "en": "the boogie man is hunting for children in the town",
+      "kpe": "gáa-sɛŋ a kaa pà nîa-pɛlɛɛi maa sɛliŋ-ni daai su."
+    },
+    {
+      "en": "the boogie man sang a beautiful song",
+      "kpe": "gáa-sɛŋ a kaa wule lɛ́lɛ-lɛ́lɛɛ tòo."
+    },
+    {
+      "en": "the children followed the boogie man",
+      "kpe": "nîa-pɛlɛɛi da kaa pìlaŋ gáa-sɛŋ pôlu."
+    },
+    {
+      "en": "the hunter shot the boogie man",
+      "kpe": "gbâna-pili-nuui è gáa-sɛŋ pɔ̀ara"
+    },
+    {
+      "en": "the boogie man disappeared",
+      "kpe": "gáa-sɛŋ è làŋ díŋɛi"
+    },
+    {
+      "en": "the children are running to their houses",
+      "kpe": "nîa-pɛlɛɛi dí lì pôlu a kirɛ dípɛrɛ ŋai lá."
+    },
+    {
+      "en": "kpannah builds a house",
+      "kpe": "kpana à pɛ́rɛ tɔɔ"
+    },
+    {
+      "en": "kpannah is cutting a house sticks",
+      "kpe": "kpana a pɛ́rɛ-wuru kao teêi"
+    },
+    {
+      "en": "kpannah is gathering sticks to build a house",
+      "kpe": "kpana a ŋ̀uru kaoi tĩyâi daai su."
+    },
+    {
+      "en": "kpannah is planting the house sticks",
+      "kpe": "kpana a bɛ́rɛi pilânii"
+    },
+    {
+      "en": "kpannah works so hard",
+      "kpe": "kpana a tíi kɛ̂ a ŋánaa."
+    },
+    {
+      "en": "can you help her?",
+      "kpe": "yâ pɔ̂ri kpɔnii mâ?"
+    },
+    {
+      "en": "yes, i can help her",
+      "kpe": "ôoei, ŋa pɔ̂ri kpɔnii mâ"
+    },
+    {
+      "en": "this work is hard",
+      "kpe": "díi ŋí kpanaŋɔɔi"
+    },
+    {
+      "en": "can you do some?",
+      "kpe": "ya pɔ̂ri da kɛ̂i?"
+    },
+    {
+      "en": "yes, i can do some",
+      "kpe": "ôoei, ŋa pɔ̂ri da kɛ̂i"
+    },
+    {
+      "en": "come tomorrow",
+      "kpe": "pá tínaa"
+    },
+    {
+      "en": "i will come",
+      "kpe": "ŋa pâi pâi"
+    },
+    {
+      "en": "how many persons are coming?",
+      "kpe": "núu ɣɛɛlu ɓé pâi?"
+    },
+    {
+      "en": "ten persons will be coming",
+      "kpe": "núu puu ɓé pâi pâi."
+    },
+    {
+      "en": "this work needs more people",
+      "kpe": "díi ŋí maa nɛ̃ɛi a núu támaa"
+    },
+    {
+      "en": "they will be many",
+      "kpe": "da pâi kɛ̂i a dítamaa"
+    },
+    {
+      "en": "then, i will come",
+      "kpe": "gɛ̀ ní, ŋa pâi pâi"
+    },
+    {
+      "en": "kpannah is roofing the house",
+      "kpe": "kpana a bɛ́rɛi piliî ɣelêi"
+    },
+    {
+      "en": "kpannah and friends are dubbing the house",
+      "kpe": "kpana da marâi da bɛ́rɛi sɔɔ̂i."
+    },
+    {
+      "en": "kpannah and her family are moving to the new house",
+      "kpe": "kpannah da ŋɔnûai da liî dípɛrɛ ninai lá."
+    },
+    {
+      "en": "will you come to the house?",
+      "kpe": "yâ pâi pâi bɛ́rɛi lá?"
+    },
+    {
+      "en": "i don't know the place",
+      "kpe": "fé ǹaa kɔ́lɔŋ"
+    },
+    {
+      "en": "i will show you the place",
+      "kpe": "ŋa pâi ǹaa lɛ́i ya"
+    },
+    {
+      "en": "who will carry me there?",
+      "kpe": "gbɛ̂ɛ ɓé pâi liî a ńyãa naai?"
+    },
+    {
+      "en": "i will send the children",
+      "kpe": "ŋa pâi nîa-pɛlɛɛi tɛɛi."
+    },
+    {
+      "en": "send them",
+      "kpe": "dí tɛ́ɛ"
+    },
+    {
+      "en": "what can we do tomorrow?—",
+      "kpe": "lé ɓé kwa pɔ̂ri gɛ̂i tínaai?"
+    },
+    {
+      "en": "we will do many things",
+      "kpe": "kwa pâi mɛni támaa kɛ̂i."
+    },
+    {
+      "en": "what are some?",
+      "kpe": "da ni ɓa lé?"
+    },
+    {
+      "en": "to brush grass",
+      "kpe": "kú kala fála"
+    },
+    {
+      "en": "to cook",
+      "kpe": "kú leɣi-ɣíli."
+    },
+    {
+      "en": "to fetch water",
+      "kpe": "kú yá kɔɔ̂"
+    },
+    {
+      "en": "to play",
+      "kpe": "kú péle-kɛ́."
+    },
+    {
+      "en": "to sing",
+      "kpe": "kú wule tóo"
+    },
+    {
+      "en": "to eat",
+      "kpe": "kú mii-sɛŋ mii"
+    },
+    {
+      "en": "when we finish",
+      "kpe": "kwa kpɛɛ"
+    },
+    {
+      "en": "you go i stay",
+      "kpe": "íli ŋá lɛɛ"
+    },
+    {
+      "en": "kane can cook",
+      "kpe": "káne a leɣi ɣili."
+    },
+    {
+      "en": "kane is cooking palm butter soup",
+      "kpe": "káne a tóu-kpɔrɔ lao ɣiliî."
+    },
+    {
+      "en": "kane is sharing the food",
+      "kpe": "káne a mii-sɛŋ ŋákɔlɛ̂i"
+    },
+    {
+      "en": "kane's mother and father are eating",
+      "kpe": "káne nèe da nâŋ da dílaa miî."
+    },
+    {
+      "en": "kane and her sister are eating too",
+      "kpe": "káne da nêɣe-nɛniî da dílaa miî máŋ."
+    },
+    {
+      "en": "who cooked the food?",
+      "kpe": "gbɛ̂ɛ ɓé mii-sɛŋ ɣìlii?"
+    },
+    {
+      "en": "that is my younger sister",
+      "kpe": "nêɣe-nɛniî ɓe"
+    },
+    {
+      "en": "she cooked this food well",
+      "kpe": "è mii-sɛŋ ŋí ɣìli a nɛ́lɛɛ"
+    },
+    {
+      "en": "you have eaten some?",
+      "kpe": "yâa da miî?"
+    },
+    {
+      "en": "no, i have not eaten yet",
+      "kpe": "kpao, fé niî mii-sɛŋ mii ní"
+    },
+    {
+      "en": "what are you waiting for?",
+      "kpe": "lé ɓé ya maa kpɛ́ŋ-nii?"
+    },
+    {
+      "en": "i am not waiting for any one",
+      "kpe": "fé núu da maa kpɛ́ŋ-ni."
+    },
+    {
+      "en": "i am eating mine",
+      "kpe": "ŋa ŋwɔ̂i miî"
+    },
+    {
+      "en": "yes, eat yours",
+      "kpe": "ôoei, í wɔ̂i mii"
+    },
+    {
+      "en": "i am not hungry for now",
+      "kpe": "puru fé ma lônii ma."
+    },
+    {
+      "en": "i will help you when you are eating",
+      "kpe": "ŋa pâi kpɔŋ-ni yâ ya kɛ ílaa miî."
+    },
+    {
+      "en": "no, my food is not plenty",
+      "kpe": "kpa, ŋá mii-sɛŋ fé táma ní."
+    },
+    {
+      "en": "no, my food is not enough",
+      "kpe": "kpa, ŋá mii-sɛŋ fé táma ní."
+    },
+    {
+      "en": "you are just greedy",
+      "kpe": "ímii-sɛŋ wɛ̀liɛi nɔ́"
+    },
+    {
+      "en": "i will give you tomorrow",
+      "kpe": "ŋa pâi íkɔ̂i tínaa"
+    },
+    {
+      "en": "i agree",
+      "kpe": "ŋa fáa"
+    },
+    {
+      "en": "my business is not hard",
+      "kpe": "ŋá mɛni fé kpanaŋ-ni"
+    },
+    {
+      "en": "don't just lie to me",
+      "kpe": "ífe lɛ́ɛ kɛ́ nɔ́ me"
+    },
+    {
+      "en": "i will not lie to you",
+      "kpe": "fé pâi lɛ́ɛ kɛ̂i ya"
+    },
+    {
+      "en": "i know, you can't do that",
+      "kpe": "ŋá gɔ́lɔŋ, ífa pɔ̂ri nyíti kɛ̂i"
+    },
+    {
+      "en": "is here your niece here?",
+      "kpe": "í malêŋ káa ɓɛ́?"
+    },
+    {
+      "en": "is here your nephew here?",
+      "kpe": "í malêŋ káa ɓɛ́?"
+    },
+    {
+      "en": "no, he is not here",
+      "kpe": "kpa, vé ɓɛ́"
+    },
+    {
+      "en": "he has gone to work",
+      "kpe": "à lí tíi kɛ̂i."
+    },
+    {
+      "en": "will he come back today?",
+      "kpe": "à pâi pôlu sâa?"
+    },
+    {
+      "en": "yes, he is coming back today",
+      "kpe": "ôoei, a pâi pôlu sâa."
+    },
+    {
+      "en": "can i wait for him?",
+      "kpe": "ŋa pɔ̂ri m̀aa kpɛ́ŋ-ni?"
+    },
+    {
+      "en": "i do not think so",
+      "kpe": "fé laa ní la."
+    },
+    {
+      "en": "it is because he is not coming soon",
+      "kpe": "kpɛ́ni fêi vé pâi lônii ma"
+    },
+    {
+      "en": "he has lots of works to do there",
+      "kpe": "tíi támaa káa mâ a gɛ́ɛ é gɛ̂ naa."
+    },
+    {
+      "en": "you will have to go back",
+      "kpe": "fɛ̂ɛ í lí pôlu."
+    },
+    {
+      "en": "when he comes, i will tell him",
+      "kpe": "à pà, ŋa pâi môi mâ"
+    },
+    {
+      "en": "this is my number",
+      "kpe": "ŋá nɔ̂ŋbai ká ŋí."
+    },
+    {
+      "en": "this is my number",
+      "kpe": "ŋá kɔnii ká ŋí."
+    },
+    {
+      "en": "give it to him when he comes",
+      "kpe": "dɛ̀ɛ bɔ́ a pà."
+    },
+    {
+      "en": "i will not be here when he comes",
+      "kpe": "fé pâi kɛ̂i ɓɛ́ a pà"
+    },
+    {
+      "en": "you do not just want to do it",
+      "kpe": "ífe ŋwɛlii nɔ́ í gɛ̀"
+    },
+    {
+      "en": "do not give me a hard time",
+      "kpe": "ífe ŋgɔ̂ɔi kɔ̀li."
+    },
+    {
+      "en": "let me go back",
+      "kpe": "nɛ̀ɛ ŋá lí pôlu"
+    },
+    {
+      "en": "where is your uncle?",
+      "kpe": "í kêra kɔɔ?"
+    },
+    {
+      "en": "my uncle is not here",
+      "kpe": "ŋêra fé ɓɛ́"
+    },
+    {
+      "en": "what happened?",
+      "kpe": "lé ɓé kɛ̀?"
+    },
+    {
+      "en": "i want to see him",
+      "kpe": "ŋa wɛ́lii ŋá gáa"
+    },
+    {
+      "en": "you can't see him now",
+      "kpe": "ífa pɔ̂ri gáai lônii ma"
+    },
+    {
+      "en": "he is busy",
+      "kpe": "gbáaŋɔɔi"
+    },
+    {
+      "en": "call him for me",
+      "kpe": "dóli mí"
+    },
+    {
+      "en": "for what?",
+      "kpe": "lé mɛni ma?"
+    },
+    {
+      "en": "i want to talk to him",
+      "kpe": "ŋa wɛ́lii ŋá lóno bɔ́"
+    },
+    {
+      "en": "you can't talk to him right now",
+      "kpe": "ífa pɔ̂ri lónoi bɔ́ lônii ma."
+    },
+    {
+      "en": "no problem, i am going back",
+      "kpe": "vé nyɔ̂ŋ ni, ŋa kɛ́ liî pôlu"
+    },
+    {
+      "en": "flomo is a farmer",
+      "kpe": "fulomo káa a kpalâŋ-ŋá tii kɛ́ nuu"
+    },
+    {
+      "en": "flomo is clearing his farm",
+      "kpe": "fulomo káa ŋɔ kwaai ɓôi"
+    },
+    {
+      "en": "flomo and his family are planting",
+      "kpe": "fulomo da ŋɔnûai da kwaa siî."
+    },
+    {
+      "en": "flomo and his family are harvesting rice",
+      "kpe": "fulomo da ŋɔnûai da mɔlɔŋ teêi."
+    },
+    {
+      "en": "flomo is carrying the rice to town",
+      "kpe": "fulomo káa mɔlɔŋ tĩyai daai su."
+    },
+    {
+      "en": "fulomo and his family are celebrating",
+      "kpe": "fulomo da ŋɔ káayɔɔ-ni da lii-nɛ̃ɛ kulai."
+    },
+    {
+      "en": "flomo is what tribe?",
+      "kpe": "fulomo káa a lé sîi-nuu?"
+    },
+    {
+      "en": "flomo is a kpelle man",
+      "kpe": "fulomo káa a kpɛlɛɛ-nuu."
+    },
+    {
+      "en": "and what tribe are you?",
+      "kpe": "yáŋ íkaa a lé sîi-nuu?"
+    },
+    {
+      "en": "i am a gio man",
+      "kpe": "ŋ́gaa a gîo-nuu"
+    },
+    {
+      "en": "what are you looking for flomo?",
+      "kpe": "ya fulomo kɔ́rii lé mɛni ma?"
+    },
+    {
+      "en": "i want him to carry me somewhere",
+      "kpe": "ŋa ŋ̀wɛlii é lí a ńyãa kwaa  da ma."
+    },
+    {
+      "en": "he's not going there",
+      "kpe": "vé liî naa"
+    },
+    {
+      "en": "i'm waiting for him",
+      "kpe": "ŋa m̀aa kpɛ́ŋ-ni"
+    },
+    {
+      "en": "you will stay long here",
+      "kpe": "ya pâi námui ɓɛ́"
+    },
+    {
+      "en": "the people gathered together",
+      "kpe": "nûai dí díŋa tɛ̀ ma"
+    },
+    {
+      "en": "to do what?",
+      "kpe": "à gɛ́ɛ dí lé kɛ́?"
+    },
+    {
+      "en": "to work together",
+      "kpe": "à gɛ́ɛ dí tíi kɛ́ gîe-mâ"
+    },
+    {
+      "en": "where are they coming from?",
+      "kpe": "da kulâi mí ta?"
+    },
+    {
+      "en": "they are coming from their various town",
+      "kpe": "da kulâi dí taa-ŋai su"
+    },
+    {
+      "en": "their words are one",
+      "kpe": "dí wóo káa zu tɔnɔ"
+    },
+    {
+      "en": "so they work together",
+      "kpe": "m̀ɛni ma da tíi kɛ́ gîe-mâ"
+    },
+    {
+      "en": "our words are together",
+      "kpe": "kú wóo káa zu tɔnɔ"
+    },
+    {
+      "en": "my father is here",
+      "kpe": "nâŋ káa ɓɛ́"
+    },
+    {
+      "en": "my mother is here",
+      "kpe": "nee káa ɓɛ́"
+    },
+    {
+      "en": "my older brother is here",
+      "kpe": "nîa-surɔ̂ŋ káa ɓɛ́"
+    },
+    {
+      "en": "my younger brother is sick",
+      "kpe": "nêɣe surɔ̂ŋ káa kɔlɛi"
+    },
+    {
+      "en": "my older sister is not working",
+      "kpe": "nîa-nɛniî fé tíi kɛ̂i"
+    },
+    {
+      "en": "tokpah doesn't want to work",
+      "kpe": "tokpa—fé ŋ̀wɛlii é tíi kɛ́"
+    },
+    {
+      "en": "he will not eat here today",
+      "kpe": "vé pâi mii-sɛŋ miî ɓɛ́ sâa"
+    },
+    {
+      "en": "tell him to come here",
+      "kpe": "mó ma é pá ɓɛ́"
+    },
+    {
+      "en": "tell her to come here",
+      "kpe": "mó ma é pá ɓɛ́"
+    },
+    {
+      "en": "tell it to come here",
+      "kpe": "mó ma é pá ɓɛ́"
+    },
+    {
+      "en": "he said he is not coming",
+      "kpe": "ǹyɛɛ vé pâi"
+    },
+    {
+      "en": "today is market day in sanoyea",
+      "kpe": "sâa ɓa sanɔ̂yee lɔɔ-ɣele"
+    },
+    {
+      "en": "tina and her friends are going to the market",
+      "kpe": "tina da marai da liî ǹɔ́ɔi su."
+    },
+    {
+      "en": "tina is selling cassava",
+      "kpe": "tina a manaŋ kɔlɛ̂i"
+    },
+    {
+      "en": "nyepu is selling banana also",
+      "kpe": "nyɛpu a gôi kɔlɛ̂i máŋ"
+    },
+    {
+      "en": "tina is buying shoes",
+      "kpe": "tina a kɔ́ɔ-ŋá kɔlɔ yâi"
+    },
+    {
+      "en": "tina and her friends are going home",
+      "kpe": "tina da marai da liî dípɔ gólii."
+    },
+    {
+      "en": "where they came from?",
+      "kpe": "mí ɓé dí kùla naai?"
+    },
+    {
+      "en": "they came from the market",
+      "kpe": "dí kùla ǹɔ́ɔi su"
+    },
+    {
+      "en": "what they went to do there?",
+      "kpe": "lé ɓé dí lì gɛ̂i naai?"
+    },
+    {
+      "en": "they went to buy things",
+      "kpe": "dí lì sãa yâi"
+    },
+    {
+      "en": "they were how many?",
+      "kpe": "díkɛ ɣɛɛlu?"
+    },
+    {
+      "en": "they were many",
+      "kpe": "díkɛ a dítamaa"
+    },
+    {
+      "en": "what have they brought?",
+      "kpe": "lé ɓé dí pà lai?"
+    },
+    {
+      "en": "they brought many things",
+      "kpe": "dí pà a sãa támaa"
+    },
+    {
+      "en": "they walked to go?",
+      "kpe": "dí sìa díkɛɛ liî?"
+    },
+    {
+      "en": "they walked",
+      "kpe": "dí sìa"
+    },
+    {
+      "en": "nowai is a good person",
+      "kpe": "nowai káa a núu lɛ́lɛɛ"
+    },
+    {
+      "en": "she loves people",
+      "kpe": "núu wɛ́li káa mâ"
+    },
+    {
+      "en": "that's a good behavior",
+      "kpe": "tûa-pere lɛ́lɛɛ ká tí"
+    },
+    {
+      "en": "that's how it should be",
+      "kpe": "bere ɓé maa nɛ̃ɛi é kɛ́ lai"
+    },
+    {
+      "en": "she is very good",
+      "kpe": "zɔŋ lɛ́lɛɛ̂i kpɔ́ a ŋánaa"
+    },
+    {
+      "en": "that is a human being",
+      "kpe": "gáa a núu"
+    },
+    {
+      "en": "that's how people should behave",
+      "kpe": "bere ɓé maa nɛ̃ɛi núu tûa pere é kɛ́ la."
+    },
+    {
+      "en": "forkpah is a hunter",
+      "kpe": "fɔ́kpa káa a gbâna-pili-nuu"
+    },
+    {
+      "en": "he hunts every night",
+      "kpe": "à gbâna pili a kpíni kélee"
+    },
+    {
+      "en": "he kills many animals",
+      "kpe": "à sua támaa pâa"
+    },
+    {
+      "en": "he sells some",
+      "kpe": "à da kɔlɛ"
+    },
+    {
+      "en": "they eat some",
+      "kpe": "dí da mii"
+    },
+    {
+      "en": "can you hunt?",
+      "kpe": "yâ gbâna pili?"
+    },
+    {
+      "en": "yes, i can hunt",
+      "kpe": "ôoei, ŋa gbâna pili"
+    },
+    {
+      "en": "you can kill an animal?",
+      "kpe": "yâ sua pâa?"
+    },
+    {
+      "en": "yes, i can kill an animal",
+      "kpe": "ôoei, ŋa sua pâa"
+    },
+    {
+      "en": "can you sell some?",
+      "kpe": "yâ da kɔlɛ?"
+    },
+    {
+      "en": "yes, i can sell some",
+      "kpe": "ôoei, ŋa da kɔlɛ"
+    },
+    {
+      "en": "will you go to school tomorrow?",
+      "kpe": "yâ pâi tínaa liî kɔlɔ-pɛrɛ mu?"
+    },
+    {
+      "en": "i will go to school next week",
+      "kpe": "ŋa pâi liî kɔlɔ-pɛrɛ mu nɔ̂ku ninai"
+    },
+    {
+      "en": "what are you doing this week?",
+      "kpe": "lé ɓé ya gɛ̂i nɔ̂kui ŋí sui?"
+    },
+    {
+      "en": "i'm working this week",
+      "kpe": "ŋ́gaa tíi kɛ̂i nɔ̂kui ŋí su"
+    },
+    {
+      "en": "for me, i'm going today",
+      "kpe": "ŋwɔ̂i, ŋa liî sâa"
+    },
+    {
+      "en": "you can go",
+      "kpe": "ya pɔ̂ri liî"
+    },
+    {
+      "en": "but me, i'm not going",
+      "kpe": "kɛ́lɛ ŋwɔ̂i, fé liî."
+    },
+    {
+      "en": "i will be back soon",
+      "kpe": "ŋaa ɓâa pà pôlu lônii ma"
+    },
+    {
+      "en": "please tell my teacher",
+      "kpe": "kpera yɛ mó mí ŋá sɛŋ lɛ́-nuui ma."
+    },
+    {
+      "en": "will tell him",
+      "kpe": "ŋ pâi moi ma"
+    },
+    {
+      "en": "don't forget",
+      "kpe": "ífe nîa"
+    },
+    {
+      "en": "i will not forget",
+      "kpe": "fé pâi nîai"
+    },
+    {
+      "en": "i will pass here",
+      "kpe": "ŋa pâi tɛɛi ɓɛ́."
+    },
+    {
+      "en": "will you be here?",
+      "kpe": "ya pâi kɛ̂i ɓɛ́?"
+    },
+    {
+      "en": "just go",
+      "kpe": "lí nɔ́."
+    },
+    {
+      "en": "don't ask me",
+      "kpe": "ífe mare kɛ̀"
+    },
+    {
+      "en": "not you and i",
+      "kpe": "kwa yá fêi"
+    },
+    {
+      "en": "you are on your own",
+      "kpe": "íkaa íkpɔɔi yee ma"
+    },
+    {
+      "en": "we never planned this",
+      "kpe": "kúfe nyíŋ kpɛ̀tɛ ni"
+    },
+    {
+      "en": "you did it on your own",
+      "kpe": "ígɛ̀ í kpɔ́ɔi yee ma"
+    },
+    {
+      "en": "what are you telling me?",
+      "kpe": "lé ɓé ya mói mai?"
+    },
+    {
+      "en": "you got me clearly",
+      "kpe": "í ŋóo mɛ̀ni a maa waa"
+    },
+    {
+      "en": "please don't insult me",
+      "kpe": "kpera yɛ ífe nalâŋ"
+    },
+    {
+      "en": "i'm not insulting you",
+      "kpe": "mvé í lalâŋ-ni"
+    },
+    {
+      "en": "it's better be",
+      "kpe": "é kɛ́ kpɛ́ni tí"
+    },
+    {
+      "en": "family tree can bind, but it can't break",
+      "kpe": "káa-laa wuru maa a pɛlɛ nɔ́, kɛ́lɛ va ɣale."
+    },
+    {
+      "en": "this one will break",
+      "kpe": "nyíŋi a pâi ɣálei"
+    },
+    {
+      "en": "because the blood line is very strong",
+      "kpe": "kpɛ́ni fêi ŋ̀ãa ɣɛlii kpanaŋɔɔi kpɔ́ a ŋánaa."
+    },
+    {
+      "en": "that's the only thing that will bless you",
+      "kpe": "m̀ɛnii nɔ́ ká tí pâi kpɔŋ maa tɛɛ̂i ípɔi."
+    },
+    {
+      "en": "let me go home and leave from here",
+      "kpe": "ǹɛɛ ŋá lí ŋ́gɛi ŋá kúla ɓɛ́"
+    },
+    {
+      "en": "you can go home, no problem",
+      "kpe": "yâ pɔ̂ri liî íkɛi, mɛni da fêi"
+    },
+    {
+      "en": "peace and love",
+      "kpe": "lii-see da wɛli-kɛ-maa"
+    },
+    {
+      "en": "in the beginning, god created the heavens and the earth",
+      "kpe": "gɔ́ɔ pîlanii ɣâla è ŋ̀elei kpɛ̂tɛ da ǹɔii"
+    },
+    {
+      "en": "the earth was without form and void, and darkness was over the face of the deep. and the spirit of god was hovering over the face of the waters.",
+      "kpe": "ǹɔii è kɛ̀ a vólo, sɛŋ da fé kɛ́ ní ma. zu è kɛ̀ a gbíniɛɛ, ɣâla ŋɔmɔlêŋ pɛlɛɛ ǹyái mɛi."
+    },
+    {
+      "en": "and god said, let there be light, and there was light",
+      "kpe": "nya ƃe ɣâla è mò ǹyɛɛ, 'tɔɔ kwaa é pono.' ǹyaŋ kwaa è pòno"
+    },
+    {
+      "en": "kpelle language",
+      "kpe": "kpɛlɛɛ-woo"
+    },
+    {
+      "en": "dog and chicken meet",
+      "kpe": "ɣîla da tɛ́ɛ dí koyâŋ"
+    },
+    {
+      "en": "chicken did not have a house",
+      "kpe": "pɛ́rɛ fé tɛ́ɛ yêei"
+    },
+    {
+      "en": "dog did not have a house",
+      "kpe": "pɛ́rɛ fé ɣîla yêei"
+    },
+    {
+      "en": "chicken built a house",
+      "kpe": "tɛ́ɛ è pɛ́rɛ tɔ̀ɔ"
+    },
+    {
+      "en": "dog saw chicken's house",
+      "kpe": "ɣîla è tɛ́ɛ ŋɔpɛ́rɛi kàa"
+    },
+    {
+      "en": "chicken called dog to live in his house",
+      "kpe": "tɛ́ɛ è ɣîla tòli a gɛ́ɛ díkɛ ŋɔpɛ́rɛi mu"
+    },
+    {
+      "en": "i saw a dove",
+      "kpe": "ŋá tòloŋ kàa"
+    },
+    {
+      "en": "bird is in the bush",
+      "kpe": "ŋɔni káa nɔii su"
+    },
+    {
+      "en": "i have a car",
+      "kpe": "kéleŋ káa nyêei"
+    },
+    {
+      "en": "i have a house also",
+      "kpe": "pɛ́rɛ káa nyêei máŋ"
+    },
+    {
+      "en": "i will build a school tomorrow",
+      "kpe": "ŋa pâi kɔlɔ-pɛrɛ tɔɔi tínaa"
+    },
+    {
+      "en": "but when he thought about these things, behold an angel of the lord appeared to him in a dream, saying, joseph, son of david, don't be afraid to yourself mary as your wife, for that which is conceived in her is of the holy spirit",
+      "kpe": "kɛ́lɛ, tãi è kɛ̀ gíli ŋá siâi la é pîlaŋ m̀ɛni-ŋai ŋí diai, kúnuu-namui ŋɔkélai dɔnɔ è pà bɔ́ nyiî-pere, ǹyɛɛ mai, 'deeɓé ǹóŋ zosɛ, ífe yào mere siɣe mɛ̂ni ma, nyii gáa a ínɛnîi, kpɛ́ni fêi, gooi gáa mai, m̀ɔlêŋ maa waai ɓé gɛ̀ é kɛ́ mà"
+    },
+    {
+      "en": "she shall give birth to a son. you shall name him jesus, for it is he who shall save his people from their sins",
+      "kpe": "ǹyaŋ a pâi lóŋ-surɔŋ maa sɔlɔ ɓôi, nyii ya pâi ǹáa seêi a zîsɛ, kpɛ́ni fêi, a pâi ŋɔnûai ɓâloi dísɔnyɔ̂ŋ yêei."
+    },
+    {
+      "en": "the birth of jesus christ",
+      "kpe": "berei dí zîsɛ maa sɔlɔ ɓô lai"
+    },
+    {
+      "en": "now the birth of jesus christ was like this: after his mother, mary, was engaged to joseph, before they came together, she was found pregnant by the holy spirit.",
+      "kpe": "ǹyaŋ berei ŋí ɓé dí zîsɛ kôrai maa sɔlɔ ɓô la. tãi zosɛ e zîsɛ ǹee mere kɔli-kao làa lai, dí lɛ́ɛ pâi kɛ̂i díkîe ma, m̀ɔlêŋ maa waai e gɛ̀ é koo síɣe"
+    },
+    {
+      "en": "joseph, her husband, being a righteous man, and not willing to make her a public example, intended to put her away secretly.",
+      "kpe": "nya ɓe ŋɔsurɔ̂ŋ zosɛ, nyii kɛ̀ a tɔ̃yâ-nuui, vé kɛ́ ní ŋ̀wɛ̂lii a gɛɛ e mere ŋumɛ. è gbɛ̀tɛ gíli ŋá a gɛɛ é mere lɛɛ loo-pere su"
+    },
+    {
+      "en": "blessed are the poor in spirit, for theirs is the kingdom of heaven",
+      "kpe": "lûwa káa diai dîa díkoloɔ̂i dímɔ̃leŋ sui, kpɛ́ni fêi, ŋ̀âla-taa kâloŋ-laai káa a dípɔɔ"
+    },
+    {
+      "en": "blessed are those who mourn, for they shall be comforted",
+      "kpe": "lûwa káa diai dîa da wɔ́lɔ̂i, kpɛ́ni fêi, da pâi díŋa nɛnɛ̂i"
+    },
+    {
+      "en": "blessed are the gentle, for they shall inherit the earth",
+      "kpe": "lûwa káa diai dîa dílii maa yeŋɔɔ̂i, kpɛ́ni fêi, dîa ɓe dípɔɔ ɓa ǹɔii"
+    },
+    {
+      "en": "blessed are those who hunger and thirst for righteousness, for they shall be filled.",
+      "kpe": "lûwa káa diai dîa puru a díkɛ da kpele-wɛli tɔ̃yâ-laa mɛni mai, kpɛ́ni fêi, da pâi pelâi."
+    },
+    {
+      "en": "early morning, kona and his father went to the creek",
+      "kpe": "kona da ǹaŋ da somui ńyai la"
+    },
+    {
+      "en": "the men are taking cutlasses, knives and pans along.",
+      "kpe": "zinâai da liî a gbêya ŋa, ɓóa-ŋa da pâne-ŋa"
+    },
+    {
+      "en": "the boys are carrying fire and pots",
+      "kpe": "zina-nɛyaai da liî a ŋɔŋ da leɣi-ŋa"
+    },
+    {
+      "en": "they are killing goats and chickens",
+      "kpe": "da ɓoli-ŋa da tɛ́ɛ-ŋa pàai"
+    },
+    {
+      "en": "the men are cooking the soup",
+      "kpe": "zinâai da naoi ɣilii"
+    },
+    {
+      "en": "they are eating",
+      "kpe": "da dílaa miî"
+    },
+    {
+      "en": "the ancestors are accepting the sacrifice",
+      "kpe": "ŋamũa-ŋai da díyee see zâlai mu"
+    },
+    {
+      "en": "greetings",
+      "kpe": "naa ti̍-maai ka ŋi"
+    },
+    {
+      "en": "hello",
+      "kpe": "kaa-tûa"
+    },
+    {
+      "en": "we have come to learn kpelle is a book which teaches you how to spell proper kpelle.",
+      "kpe": "kwaa pá kpeelee-woo maa kori kaa kɔlɔi, nyii a kpɛlɛɛ-woo su waa mo pere lɛ yâ."
+    },
+    {
+      "en": "one",
+      "kpe": "taaŋ"
+    },
+    {
+      "en": "two",
+      "kpe": "veerɛ"
+    },
+    {
+      "en": "three",
+      "kpe": "zaaɓa"
+    },
+    {
+      "en": "four",
+      "kpe": "naaŋ"
+    },
+    {
+      "en": "five",
+      "kpe": "nɔɔlu"
+    },
+    {
+      "en": "six",
+      "kpe": "mɛida"
+    },
+    {
+      "en": "seven",
+      "kpe": "mɛi-feerɛ"
+    },
+    {
+      "en": "eight",
+      "kpe": "mɛi-saaɓa"
+    },
+    {
+      "en": "nine",
+      "kpe": "mei-naaŋ"
+    },
+    {
+      "en": "ten",
+      "kpe": "puu"
+    },
+    {
+      "en": "eleven",
+      "kpe": "pu kao-tɔnɔ"
+    },
+    {
+      "en": "twelve",
+      "kpe": "puu kao-feerɛ"
+    },
+    {
+      "en": "thirteen",
+      "kpe": "puu kao-saaɓa"
+    },
+    {
+      "en": "fourteen",
+      "kpe": "puu kao-naaŋ"
+    },
+    {
+      "en": "fifteen",
+      "kpe": "puu kao-lɔɔlu"
+    },
+    {
+      "en": "sixteen",
+      "kpe": "puu kao-lɔɔlu-mɛida"
+    },
+    {
+      "en": "seventeen",
+      "kpe": "puu kao-lɔɔu-mɛi-feerɛ"
+    },
+    {
+      "en": "eighteen",
+      "kpe": "puu kao-lɔɔlu-mɛi-saaɓa"
+    },
+    {
+      "en": "nineteen",
+      "kpe": "puu kao-lɔɔlu-mɛi-naaŋ"
+    },
+    {
+      "en": "twenty",
+      "kpe": "buu feerɛ"
+    },
+    {
+      "en": "thirty",
+      "kpe": "buu saaɓa"
+    },
+    {
+      "en": "forty",
+      "kpe": "buu naaŋ"
+    },
+    {
+      "en": "fifty",
+      "kpe": "buu lɔɔlu"
+    },
+    {
+      "en": "sixty",
+      "kpe": "buu lɔɔlu mɛida"
+    },
+    {
+      "en": "seventy",
+      "kpe": "buu lɔɔlu mɛi-feeɣɛ"
+    },
+    {
+      "en": "eighty",
+      "kpe": "buu lɔɔlu mɛi-saaɓa"
+    },
+    {
+      "en": "ninety",
+      "kpe": "buu lɔɔlu mɛi-naaŋ"
+    },
+    {
+      "en": "hundred",
+      "kpe": "ŋuŋ tɔnɔ"
+    },
+    {
+      "en": "two hundred",
+      "kpe": "ŋuŋ feerɛ"
+    },
+    {
+      "en": "three hundred",
+      "kpe": "ŋuŋ saaɓa"
+    },
+    {
+      "en": "four hundred",
+      "kpe": "ŋuŋ naaŋ"
+    },
+    {
+      "en": "five hundred",
+      "kpe": "ŋuŋ lɔɔlu"
+    },
+    {
+      "en": "six hundred",
+      "kpe": "ŋuŋ lɔɔlu mɛida"
+    },
+    {
+      "en": "seven hundred",
+      "kpe": "ŋuŋ lɔɔlu mɛi-feerɛ"
+    },
+    {
+      "en": "eight hundred",
+      "kpe": "ŋuŋ lɔɔlu mɛi-saaɓa"
+    },
+    {
+      "en": "nine hundred",
+      "kpe": "ŋuŋ lɔɔlu mɛi-naaŋ"
+    },
+    {
+      "en": "thousand",
+      "kpe": "wala tɔnɔ"
+    },
+    {
+      "en": "if you go to someone and he is in his house, you knock at the door, knock, knock.",
+      "kpe": "yâ kúla nuu ta ma, nuui tí a kɛ́ ŋɔpɛrɛi mu, ya ŋɔgbɔŋ tûa, kpɔ, kpɔ."
+    },
+    {
+      "en": "he will ask, who is that?",
+      "kpe": "a pai imare kɛi, gbɛɛ ɓe ti?"
+    },
+    {
+      "en": "you may answer him, i am the one or it is (name), i.e korto",
+      "kpe": "yé ŋwoo su tóo, ńyea kɔto ɓé."
+    },
+    {
+      "en": "if it is in the morning, say good morning.",
+      "kpe": "a kɛ a ɣele-wala, kɛ́ ma, ya-ŋuŋ."
+    },
+    {
+      "en": "but if it is in the afternoon, you may say good afternoon.",
+      "kpe": "kɛɛ a kɛ́ a fólo-ŋa, kɛ ma, ya-tûa."
+    },
+    {
+      "en": "if it is more than one person, say, hello very one.",
+      "kpe": "nuu tɛɛ nuu tɔnɔ ma, ya kɛ́, ká-ŋuŋ́, kpaa ká-tûa."
+    },
+    {
+      "en": "if he asks you, what is the news?",
+      "kpe": "a imare ke, ku meni naa?"
+    },
+    {
+      "en": "you may say no bad news. no blame on god",
+      "kpe": "kɛ́ ma, meni nyɔɔ da fé naa. ikɔlɔi ponoi? kɛ ma, woei, kai fe ƴâla ma."
+    },
+    {
+      "en": "if you are leaving, tell him or her good night or goodbye or have a good day.",
+      "kpe": "ya kɛ liî, mó ma, ŋá kɛ liî. a kɛ ti mó ma, iɣele-wulii,kpaa iɣele-walala."
+    },
+    {
+      "en": "again, you may tell him, keep your eye on yourself, and you may greet everyone for me.",
+      "kpe": "mó nɔɔ ma, iŋɛi, kɛ ya-ee. ŋa faa nûai dia-ee."
+    },
+    {
+      "en": "if a person greets you and don't know his name, you may call him, my friend.",
+      "kpe": "nuu a naa-ti yá. ya wala ke a'naa kɔlɔŋɔ, dóli a náoi."
+    },
+    {
+      "en": "they built a house in the town",
+      "kpe": "di pɛrɛ tɔ́ɔ daai su."
+    },
+    {
+      "en": "i bought a book",
+      "kpe": "ŋá kɔlɔ yà."
+    },
+    {
+      "en": "one man is coming.",
+      "kpe": "nalôŋ tɔnɔ ka paii."
+    },
+    {
+      "en": "give me a cup",
+      "kpe": "kɔpu tɛi mbɔ."
+    },
+    {
+      "en": "do you have a woman.",
+      "kpe": "nɛni ká iyéei?"
+    },
+    {
+      "en": "they are selling bread.",
+      "kpe": "da kpólo kɔlɛî."
+    },
+    {
+      "en": "ripe banana is sweet.",
+      "kpe": "goi kpɔlu nɛɛ̃i."
+    },
+    {
+      "en": "they are bring meat.",
+      "kpe": "da paî a sua"
+    },
+    {
+      "en": "do you want peanut?",
+      "kpe": "yá télâŋ wɛliî?"
+    },
+    {
+      "en": "the man brought cassava yesterday.",
+      "kpe": "nalôŋ è wɛɛ pà a manaŋ."
+    },
+    {
+      "en": "there is a tall tree in the forest.",
+      "kpe": "wulu kóya ka ti tɔɔi ŋolâi su."
+    },
+    {
+      "en": "i am going to eat.",
+      "kpe": "ŋá lii ńaa mii."
+    },
+    {
+      "en": "he called you.",
+      "kpe": "e itóli."
+    },
+    {
+      "en": "they built me a house.",
+      "kpe": "di pɛrɛ tɔ̀ɔ mî."
+    },
+    {
+      "en": "where are you going?",
+      "kpe": "yá lii mi"
+    },
+    {
+      "en": "we are coming to work at his house.",
+      "kpe": "kwa pai tii kɛí bɛrɛi la."
+    },
+    {
+      "en": "come let us go.",
+      "kpe": "yé pa kú li."
+    },
+    {
+      "en": "my mother sent me rice",
+      "kpe": "ǹée e mɔlɔŋ-kao tɛ̀ɛ mî."
+    },
+    {
+      "en": "their mother sent rice for them.",
+      "kpe": "dinée é ɓa tɛ̀ɛ dîɛ."
+    },
+    {
+      "en": "they are the people coming here.",
+      "kpe": "dia ɓé paî ɓɛ."
+    },
+    {
+      "en": "don't laugh at me.",
+      "kpe": "i fé ɣɛ̀lɛ ma."
+    },
+    {
+      "en": "bring it.",
+      "kpe": "pá la."
+    },
+    {
+      "en": "they teach us book.",
+      "kpe": "da kɔlɔ lɛ́ kûa."
+    },
+    {
+      "en": "you all come here.",
+      "kpe": "ka pá ɓɛ."
+    },
+    {
+      "en": "where is he going?",
+      "kpe": "a liî mi ta?"
+    },
+    {
+      "en": "send it to him.",
+      "kpe": "dɛ́ɛ m̀î."
+    },
+    {
+      "en": "my mother and tokpa came today.",
+      "kpe": "ńee da tokpá di pà saa."
+    },
+    {
+      "en": "the man brought meat and cassava.",
+      "kpe": "nalôŋ e pà sua ɓɛlɛ manaŋ ma."
+    },
+    {
+      "en": "he bought cloth and shoes.",
+      "kpe": "é seɣe yà da ko-ŋa-kɔlɔ."
+    },
+    {
+      "en": "oh!, what happened?",
+      "kpe": "oó-oo!, lé ɓe kɛ́?"
+    },
+    {
+      "en": "why are you laughing about?",
+      "kpe": "aá! lé ɓe ya ɣɛ́lɛî lai?"
+    },
+    {
+      "en": "wait!, don't go there.",
+      "kpe": "tɔɔ́-kpɔ́! i fé ki naa."
+    },
+    {
+      "en": "come to school today.",
+      "kpe": "pá saa kɔlɔ-pɔrɔŋ."
+    },
+    {
+      "en": "are you going with me?",
+      "kpe": "yâ pai kú lí?"
+    },
+    {
+      "en": "speak to me!",
+      "kpe": "yé lóno ḿbɔ!"
+    },
+    {
+      "en": "he is able to write a letter.",
+      "kpe": "a poriî kɔlɔ pɔ̃yɛ."
+    },
+    {
+      "en": "come sit down here.",
+      "kpe": "pá sée ɓɛ."
+    },
+    {
+      "en": "i am coming to lie down and sleep.",
+      "kpe": "ŋá pai laai ŋa nyii."
+    },
+    {
+      "en": "where may i lay your book?",
+      "kpe": "ŋá ikɔlɔl láa mí da?"
+    },
+    {
+      "en": "come let's eat the rice.",
+      "kpe": "pá kú mai mii."
+    },
+    {
+      "en": "the woman cooks fine food.",
+      "kpe": "nɛnii a leɣi ɣirir a nɛlɛɛ."
+    },
+    {
+      "en": "they will beat you.",
+      "kpe": "da pai ilokwai."
+    },
+    {
+      "en": "i want to drink water.",
+      "kpe": "ŋá ŋweliî ŋá ya kpéle."
+    },
+    {
+      "en": "don't enter here.",
+      "kpe": "i fé lɔ́ bɛ!"
+    },
+    {
+      "en": "come and see here.",
+      "kpe": "pá ɓɛ káa."
+    },
+    {
+      "en": "the woman washes her clothes.",
+      "kpe": "nènii a ŋɔ̀ɔ seɣei wáa."
+    },
+    {
+      "en": "the child can't walk.",
+      "kpe": "nolóŋ fá sia."
+    },
+    {
+      "en": "come and fix my clothes.",
+      "kpe": "pá ŋáyɛkɛi kpɛ́tɛ."
+    },
+    {
+      "en": "this is a black chicken.",
+      "kpe": "tɛ́ɛ tɛi ka ŋí."
+    },
+    {
+      "en": "this is a big house.",
+      "kpe": "pɛrɛ kɛ́tɛ ka ŋí."
+    },
+    {
+      "en": "this is a small child.",
+      "kpe": "nolóŋ kɛ́tɛ ka ŋí."
+    },
+    {
+      "en": "the town is not large",
+      "kpe": "daai fé kɛtɛ ni."
+    },
+    {
+      "en": "this is a sour orange.",
+      "kpe": "gamɛne kpóna ka ŋí."
+    },
+    {
+      "en": "this is sweet bread",
+      "kpe": "kpólo nɛ̃ɛ ka ŋí."
+    },
+    {
+      "en": "he slept for a short time.",
+      "kpe": "è nỳii a tãi gbûa."
+    },
+    {
+      "en": "there is bitter cassava on their farm.",
+      "kpe": "manaŋ wãna ka dikpálaŋ ŋa."
+    },
+    {
+      "en": "you bathe with hot water.",
+      "kpe": "i wáa a ya faã."
+    },
+    {
+      "en": "the cup is white.",
+      "kpe": "kɔpui a kóle."
+    },
+    {
+      "en": "the house is not tall.",
+      "kpe": "berei fé kóya ni."
+    },
+    {
+      "en": "the water is cold.",
+      "kpe": "nyá ŋi laɣeɛi."
+    },
+    {
+      "en": "it is so much sweet.",
+      "kpe": "nɛ̃ɛ kpɔ kpûŋ."
+    },
+    {
+      "en": "it is shining brightly.",
+      "kpe": "a foloi a ŋaná."
+    },
+    {
+      "en": "he walks slowly.",
+      "kpe": "á sia nyɔ́-nyɔ́."
+    },
+    {
+      "en": "he talks senselessly.",
+      "kpe": "a lóno- pú-tu, pú-tu."
+    },
+    {
+      "en": "dry it very lightly.",
+      "kpe": "yé gbála yéi-yêi."
+    },
+    {
+      "en": "it is very sweet",
+      "kpe": "nîɣeŋɔi ními-nimí."
+    },
+    {
+      "en": "oil is on the clothe.",
+      "kpe": "wúlɔ ka zeɣei ma."
+    },
+    {
+      "en": "your book is on the table.",
+      "kpe": "ikɔlɔ ka tebli ŋa."
+    },
+    {
+      "en": "he put water in the bucket.",
+      "kpe": "e ya pù bɔkii su."
+    },
+    {
+      "en": "the pot is sitting under the table.",
+      "kpe": "neɣrei ka seéí tébeli mu."
+    },
+    {
+      "en": "charcoal is on the cup bottom.",
+      "kpe": "tiɣi ka kɔpui kpɔ̂ŋ-ŋa."
+    },
+    {
+      "en": "liimu cooks delicious food.",
+      "kpe": "liimu a ɓa nɛ̃ɛ ɣìri."
+    },
+    {
+      "en": "go wash my clothes.",
+      "kpe": "lí ŋaseɣei waa."
+    },
+    {
+      "en": "what is your name?",
+      "kpe": "ilaa ɓa gbɛɛ?"
+    },
+    {
+      "en": "oo! you come for me!",
+      "kpe": "ka pá níi-óo!"
+    },
+    {
+      "en": "kpelle culture.",
+      "kpe": "kpɛlɛɛ tûa pere."
+    },
+    {
+      "en": "marrying a kpelle woman.",
+      "kpe": "kpɛlɛ nɛyaa kula."
+    },
+    {
+      "en": "the kpelles marry their women in four ways.",
+      "kpe": "kpɛlɛɛ-ŋa di nɛyaa kula kaa a pere sii-naaŋ"
+    },
+    {
+      "en": "they marry some women by working for the parents.",
+      "kpe": "dâ da kula a ɓɔlɔ-perei kolo-ɓoɔ, a tii kɛɛ̂."
+    },
+    {
+      "en": "they pay dowry for some of them.",
+      "kpe": "dĩ da ni ma-sɛŋ kpɛɛ a sɛŋ-kao."
+    },
+    {
+      "en": "if not, they offer her to them as a wife.",
+      "kpe": "ve kɛ ni, di nɛni kɛ́ dĩɛ a nĩa."
+    },
+    {
+      "en": "or they have some marriages by loving.",
+      "kpe": "a wala kɛ ti, gɛ diyeei wɛli-pere su."
+    },
+    {
+      "en": "korto saw garmei and she approached her for her brother, kolee-lon's lobe for her.",
+      "kpe": "kɔ́to e garmɛ́i kaa a weli-meni ɓò ma zaa ɓɔlɔ kolɛɛ-loŋ meni ma."
+    },
+    {
+      "en": "garmei agreed to it.",
+      "kpe": "garmɛi e fàa ma."
+    },
+    {
+      "en": "korto went and told her father toeko-lon and her mother yanka.",
+      "kpe": "kɔ́to e li e mò'nâŋ tôkɔ-lɔŋ da'nee yanka dia."
+    },
+    {
+      "en": "so garmei received the engagement item from korto.",
+      "kpe": "nya ɓe garmɛi e wɛli-sɛŋ sɔlɔɓò kɔ́rto nyéei."
+    },
+    {
+      "en": "they accepted it.",
+      "kpe": "di dinyee see mu."
+    },
+    {
+      "en": "but they said they wanted a man to work for garmei.",
+      "kpe": "kɛlɛ di mò da ɓɔlɔ-nuu wɛlii kɛi garmɛi mɛni ma."
+    },
+    {
+      "en": "when korto went to gamei's parents about the engagement, garmei's father betii and her mother towan, told her that it is still in place and still standing.",
+      "kpe": "gɛɛ kɔ́to a li pôlu gamɛi ni pɔ naa a gɛɛ é gɔli-kaoi naa-mare kɛ, gamɛi nâŋ bɛ-tii da nee towâŋ, di mò ma, a gɛɛ gɔli-kaoi kaa a vulu."
+    },
+    {
+      "en": "again, korto went back and told her parents.",
+      "kpe": "kɔ́to e ŋ̍ɔŋɔ li pôlu e mò ŋ̍ɔnûa dia."
+    },
+    {
+      "en": "so korto and her parents made arrangements to carry kollah-lom and present him.",
+      "kpe": "nyan ɓe kɔ́to da ŋɔŋùa di gbɛtɛ a gɛɛ di li a kolɛɛ-loŋ di dɛ́ɛ mɔlɔ-perei su."
+    },
+    {
+      "en": "the people accepted kollah-lon.",
+      "kpe": "nûa di diyeei seè kolɛɛ-loŋ mi."
+    },
+    {
+      "en": "kolla-lon's parents turned around and presented his brother sulonteh as kollah-lon's father for the marriage and their sister as his mother.",
+      "kpe": "kolɛɛ-loŋ ŋɔnûa di t̀inàŋ di ǹia suloŋ-tei lɛ̀ a nɛnii kɔri-nâŋ, a kɛ ti kɔ́to kɛ a nɛnii kɔri-nee."
+    },
+    {
+      "en": "thus how the work is going to be done: kollah-lon going to be making rice farm, cutting palmnuts, hunting for animals, getting wood, including all the works that is supposed to be done at home.",
+      "kpe": "mɔlɔ-pere kolo kɛɛî ka ŋi, kolɛɛ-loŋ a pai kɛi ɓa-tii kɛi, gɛ tou tee, gɛ fɛnɛ-sɛŋ kɔri, gɛ kɔi siƴeɛ pɛlɛ la nuu-kɛi kolo-kɛɛ, kélee ma."
+    },
+    {
+      "en": "it is now marriage between kollah-lon and garmei until they get old.",
+      "kpe": "kolɛɛ-loŋ da gamɛi, a kɛ́ di lokwai a tûa-laa e lɛ́ɛ́ la zu di pɔlɔ."
+    },
+    {
+      "en": "only death will separate them.",
+      "kpe": "saa nɔ ɓe pai di kulai di gɛi-ma."
+    },
+    {
+      "en": "thank you",
+      "kpe": "i sɛɣɛ̂"
+    },
+    {
+      "en": "please & thank you",
+      "kpe": "kpera yɛ̂ & i sɛɣɛ̂"
+    },
+    {
+      "en": "hello",
+      "kpe": "ya tûa"
+    },
+    {
+      "en": "hello",
+      "kpe": "ɓa tûa"
+    },
+    {
+      "en": "goodbye",
+      "kpe": "ku nyii a nɛ́lɛɛ"
+    },
+    {
+      "en": "excuse me",
+      "kpe": "i ka fâle"
+    },
+    {
+      "en": "i'm sorry",
+      "kpe": "kpera yɛ̂"
+    },
+    {
+      "en": "how much does it cost?",
+      "kpe": "gáa a ɣɛɛlu?"
+    },
+    {
+      "en": "can you show me the bathroom?",
+      "kpe": "ɓa pɔ̂ri ŋwaa kôraŋ lɛi mâ?"
+    },
+    {
+      "en": "where can i find the bathroom?",
+      "kpe": "mí ɓe ŋa pɔ̂ri ŋwaa koraŋ kâi naai?"
+    },
+    {
+      "en": "yes",
+      "kpe": "ooei"
+    },
+    {
+      "en": "no",
+      "kpe": "kpa"
+    },
+    {
+      "en": "sorry, i don't speak kpelle",
+      "kpe": "kpera yɛ̂, fa kpɛlɛɛ woo ɓo"
+    },
+    {
+      "en": "i don't speak your language well",
+      "kpe": "fa pɔ̂ri i sîi wooi ɓôi a nɛ́lɛɛ."
+    },
+    {
+      "en": "my name is james konneh. what's yours?",
+      "kpe": "náa ɓa james konneh, yaŋ i wɔ̂ɔ laai?"
+    },
+    {
+      "en": "my name is hawa mulbah. what's yours?",
+      "kpe": "náa ɓa hawa mulbah, yaŋ i wɔ̂ɔ laai?"
+    },
+    {
+      "en": "i need help",
+      "kpe": "ŋa kpɔŋ mâ wɛli kɛ̂i."
+    },
+    {
+      "en": "can you please repeat that?",
+      "kpe": "ya pɔ̂ri môi pôlu,i kpera yɛ̂?"
+    },
+    {
+      "en": "call the ambulance.",
+      "kpe": "gɔlɔ fêla kêlelŋ toli"
+    },
+    {
+      "en": "call the police.",
+      "kpe": "gɔlɔ fêla kɔpu gâa ."
+    },
+    {
+      "en": "call the ambulance",
+      "kpe": "gɔlɔ fêla kêlelŋ toli gâa."
+    },
+    {
+      "en": "call the police",
+      "kpe": "gɔlɔ fêla kêlelŋ kɔpu gâa."
+    },
+    {
+      "en": "where is the restroom?",
+      "kpe": "nì a pere pɛ̂rɛi kaa mɨ́ konaŋ?"
+    },
+    {
+      "en": "where is the bathroom?",
+      "kpe": "nì a pere pɛ̂rɛi kaa ŋwaa konaŋ?"
+    },
+    {
+      "en": "where is the restroom?",
+      "kpe": "nì a pere pɛ̂rɛi kaa mɨ́?"
+    },
+    {
+      "en": "where is the bathroom?",
+      "kpe": "nì a pere pɛ̂rɛi ŋwaa konaŋ?"
+    },
+    {
+      "en": "how much does this cost?",
+      "kpe": "nyíŋi kaa a ɣɛɛlu?"
+    },
+    {
+      "en": "numbers 1-100",
+      "kpe": "e kula tɔnɔɔ ma ě too ŋuŋ tɔ̂nɔ ma"
+    },
+    {
+      "en": "do you speak english?",
+      "kpe": "ya kwii-wôo ɓo?"
+    },
+    {
+      "en": "how are you?",
+      "kpe": "i kɔlɔ̂i kaa leŋ?"
+    },
+    {
+      "en": "can i book a table, please?",
+      "kpe": "ŋa pɔ̂ri teɓele siɣêi, i kpera yɛ̂?"
+    },
+    {
+      "en": "can we have table for 1, please?",
+      "kpe": "kwa pɔ̂ri teɓele sɔlɔ ɓôi 1 mɛni ma i kpera yɛ̂?"
+    },
+    {
+      "en": "can we have table for 2, please?",
+      "kpe": "kwa pɔ̂ri teɓele sɔlɔ ɓôi 2 mɛni ma i kpera yɛ̂?"
+    },
+    {
+      "en": "can we have table for 3, please?",
+      "kpe": "kwa pɔ̂ri teɓele sɔlɔ ɓôi 3 mɛni ma i kpera yɛ̂?"
+    },
+    {
+      "en": "can we have table for 4, please?",
+      "kpe": "kwa pɔ̂ri teɓele sɔlɔ ɓôi 4 mɛni ma i kpera yɛ̂?"
+    },
+    {
+      "en": "can we have table for one, please?",
+      "kpe": "kwa pɔ̂ri teɓele sɔlɔ ɓôi taaŋ mɛni ma i kpera yɛ̂?"
+    },
+    {
+      "en": "can we have table for two, please?",
+      "kpe": "kwa pɔ̂ri teɓele sɔlɔ ɓôi veerɛ mɛni ma i kpera yɛ̂?"
+    },
+    {
+      "en": "can we have table for three, please?",
+      "kpe": "kwa pɔ̂ri teɓele sɔlɔ ɓôi zaaɓa mɛni ma i kpera yɛ̂?"
+    },
+    {
+      "en": "can we have table for four, please?",
+      "kpe": "kwa pɔ̂ri teɓele sɔlɔ ɓôi naaŋ mɛni ma i kpera yɛ̂?"
+    },
+    {
+      "en": "can we have the menu, please?",
+      "kpe": "kwa pɔ̂ri mii-sɛ̂ŋ laa pɛ̃ɣɛ kɔlɔi sɔlɔ ɓôi, i kpera yɛ̂?"
+    },
+    {
+      "en": "can we have a few more minutes, please?",
+      "kpe": "ya pɔ̂ri folo yêe ŋa-leŋ loŋ tɛɛ̂i ku pɔ,i kpera yɛ̂?"
+    },
+    {
+      "en": "what do you recommend?",
+      "kpe": "le ɓe ya pɔ̂ri môi?"
+    },
+    {
+      "en": "can we share the plate",
+      "kpe": "kwa pɔ̂ri mäi ŋaa kɔlɛ̂i?"
+    },
+    {
+      "en": "excuse me, can we order more food, please?",
+      "kpe": "ka fâle. kwa pɔ̂ri mii sɛ̂ŋ tama sɔlɔ ɓôi, i kpera yɛ̀?"
+    },
+    {
+      "en": "excuse me, can we order more drinks, please?",
+      "kpe": "ka fâle. kwa pɔ̂ri mii sɛ̂ŋ tama kpele sɛ̂ŋ, i kpera yɛ̀?"
+    },
+    {
+      "en": "have you got any ketchup and mustard?",
+      "kpe": "mii sɛ̂ŋ maa kpɛtɛ sɛ̂ŋ da kaa iyêi?"
+    },
+    {
+      "en": "can i have some salt and pepper, please?",
+      "kpe": "ŋa pɔ̂ri mii kpôlo da kiyɛ̂ŋ sɔlɔ ɓôi, i kpera yɛ̂?"
+    },
+    {
+      "en": "can i just have a plain burger, please?",
+      "kpe": "ŋa pɔ̂ri kpólo kpɛni kpɛni sɔlɔ ɓôi?"
+    },
+    {
+      "en": "sorry, this is not what i asked for!",
+      "kpe": "kpera yɛ̂, nyiŋi fe ŋa maa mare kɛ̂ɛ kɛ̈!"
+    },
+    {
+      "en": "do you know where bensonville is?",
+      "kpe": "i ɓɛi kɔlɔŋ bensonville kaa naai?"
+    },
+    {
+      "en": "how far is it from monrovia to kakata?",
+      "kpe": "ě kula duukɔ̂ɔ e li kâka-taa, naa kaa lëŋ?"
+    },
+    {
+      "en": "is it walkable from here?",
+      "kpe": "naa kaa a sia kwâa ma ë kula ɓɛ?"
+    },
+    {
+      "en": "could you recommend a decent restaurant round here?",
+      "kpe": "ya pɔ̂ri mii-sɛ̂ŋ mii kwâ ma lɛ̌lɛɛ lɛ̂i mâ ɓɛ kɔlɛ mâ?"
+    },
+    {
+      "en": "could you recommend a decent bar round here?",
+      "kpe": "ya pɔ̂ri mii-sɛ̂ŋ mii kwâ ma lɛ̌lɛɛ lɛ̂i mâ ɓɛ kɔlɛ mâ?"
+    },
+    {
+      "en": "can i drink tap water?",
+      "kpe": "ŋa pɔ̂ri nyai mɛi père kpelêi?"
+    },
+    {
+      "en": "toilet or trash can?",
+      "kpe": "li a pere pɛ̂rɛ /kala pu sɛŋ?"
+    },
+    {
+      "en": "i lost my key",
+      "kpe": "ŋa ŋ̈ä kîi laŋ"
+    },
+    {
+      "en": "are you open?",
+      "kpe": "ï ŋɛi ponôɔi?"
+    },
+    {
+      "en": "where's the closest restaurant?",
+      "kpe": "mii sɛ̂ŋ kwaa ma kpuai kɔ̂ɔ?"
+    },
+    {
+      "en": "check, please?",
+      "kpe": "naa kaa, kperɛ yɛ̂?"
+    },
+    {
+      "en": "do you take credit cards?",
+      "kpe": "ya pɔ̂ri kpa soŋ kɔ̂lɔ siɣêi?"
+    },
+    {
+      "en": "what is the total?",
+      "kpe": "zɔ̃ɔ kaa a ɣɛɛlu?"
+    },
+    {
+      "en": "is it spicy?",
+      "kpe": "nɛɛ lɛ̂lɛi?"
+    },
+    {
+      "en": "is the tip included?",
+      "kpe": "zɛŋ lôŋ ti  kaa zu?"
+    },
+    {
+      "en": "cheers!",
+      "kpe": "nîa mɛni!"
+    },
+    {
+      "en": "too expensive",
+      "kpe": "zɔ̃ɔ kɛ́tɛ̂ɛi"
+    },
+    {
+      "en": "i'm not interested",
+      "kpe": "ńyée fë zu"
+    },
+    {
+      "en": "no, thank you",
+      "kpe": "kpa, i sɛɣɛ̂"
+    },
+    {
+      "en": "is there a discount?",
+      "kpe": "zɔ̃ɔ da a pɔ̂ri kulâi ma?"
+    },
+    {
+      "en": "where is the bank?",
+      "kpe": "zɛŋ kâo lâai kɛ̈ pɛrɛi kaa mï?"
+    },
+    {
+      "en": "do you have change?",
+      "kpe": "kâpa kpua-kpua kaa i yêi?"
+    },
+    {
+      "en": "when do you close?",
+      "kpe": "mi tãi b̀ë ya ɓɛ laa tɛ̂ lai?"
+    },
+    {
+      "en": "when do you open?",
+      "kpe": "mï tɛ̃i ɓe ya ɓɛ laa ɓo lai?"
+    },
+    {
+      "en": "can i try?",
+      "kpe": "ŋa pɔ̂ri zu kɔ̂ɔŋ nii?"
+    },
+    {
+      "en": "slowly, please.",
+      "kpe": "gɛ̌ sii-sii ï kpera yɛ̂"
+    },
+    {
+      "en": "nice to meet you!",
+      "kpe": "nɛlɛ̂i, ŋa i kaa!"
+    },
+    {
+      "en": "what is your name?",
+      "kpe": "ílaa ɓa gbɛ̂ɛ?"
+    },
+    {
+      "en": "i don't understand",
+      "kpe": "fa mɛni ŋa kâa"
+    },
+    {
+      "en": "do you have a phone charger",
+      "kpe": "tóli ɓo kɔli ŋɔ ŋɔŋ ɣɛ̂li kaa i yêi?"
+    },
+    {
+      "en": "me too!",
+      "kpe": "nyɛ̃ɛ maŋ"
+    },
+    {
+      "en": "call the police",
+      "kpe": "kɔpu gâa toil"
+    },
+    {
+      "en": "i need a hospital.",
+      "kpe": "ŋa wɔ̂lîi a sale pɛrɛ."
+    },
+    {
+      "en": "i need a doctor.",
+      "kpe": "ŋa wɔ̂lîi a sale tɛɛ nûu."
+    },
+    {
+      "en": "my address is 41 damu street.",
+      "kpe": "ɓɛi ŋaa naai, naa ɓa 41 damu street."
+    },
+    {
+      "en": "call the ambulance",
+      "kpe": "gɔlɔ fêla keleŋ toil."
+    },
+    {
+      "en": "can i use your phone?",
+      "kpe": "ŋa pɔ̂ri tïi kɛ̂i a i toil ɓo kɔli?"
+    },
+    {
+      "en": "i'm having difficulty breathing.",
+      "kpe": "ŋa mɛni kpânaŋ sɔlɔɓôi lɛwôi."
+    },
+    {
+      "en": "i am hurt",
+      "kpe": "nǐi a solî."
+    },
+    {
+      "en": "help me",
+      "kpe": "kpɔŋ-mâa tɛɛ mbɔ"
+    },
+    {
+      "en": "i am on street",
+      "kpe": "ŋäa pele mâ"
+    },
+    {
+      "en": "help!",
+      "kpe": "kpɔŋ-mâa"
+    },
+    {
+      "en": "which entrance has an elevator?",
+      "kpe": "mi pere ɓe nǔu tɛ́ɛ bɛrɛi ŋelêi sɛn kaa naai?"
+    },
+    {
+      "en": "is there someone here who speaks english?",
+      "kpe": "nuu da kaa ɓɛ nyii a kwii-wôo ɓo?"
+    },
+    {
+      "en": "look out!",
+      "kpe": "naa kaa."
+    },
+    {
+      "en": "good morning.",
+      "kpe": "ya ŋuŋ"
+    },
+    {
+      "en": "good evening",
+      "kpe": "ya tûa"
+    },
+    {
+      "en": "good night",
+      "kpe": "ku nyii a nɛlɛɛ"
+    },
+    {
+      "en": "leave me alone.",
+      "kpe": "tee mbôlu"
+    },
+    {
+      "en": "don't touch me!",
+      "kpe": "ífe lɛɣɛ mâ"
+    },
+    {
+      "en": "i'll call the police.",
+      "kpe": "ŋa pâi kɔpu-gâa ŋai tôlii"
+    },
+    {
+      "en": "police!",
+      "kpe": "kɔpu-gâa!"
+    },
+    {
+      "en": "stop! thief!",
+      "kpe": "tee ma ŋuma nûu"
+    },
+    {
+      "en": "i need your help.",
+      "kpe": "ŋa i kpɔŋ-mâa wɔ̂lii"
+    },
+    {
+      "en": "it's an emergency.",
+      "kpe": "gaa a mɛni fãa"
+    },
+    {
+      "en": "i'm lost.",
+      "kpe": "ŋa laŋ"
+    },
+    {
+      "en": "i lost my bag.",
+      "kpe": "ŋa ŋa bɛ̂bɛi laŋ"
+    },
+    {
+      "en": "i lost my wallet.",
+      "kpe": "ŋa ŋá sɛŋ kâu lâai kɛ sɛŋ lȧŋ."
+    },
+    {
+      "en": "i'm sick.",
+      "kpe": "ŋa kɔ̂lɛi"
+    },
+    {
+      "en": "i've been injured.",
+      "kpe": "ŋaâ sɛŋ soli mâ"
+    },
+    {
+      "en": "i need a doctor.",
+      "kpe": "ŋa kwii zoo wɔ̂lii"
+    },
+    {
+      "en": "can i use your phone?",
+      "kpe": "ŋa pɔ̂ri tïi kɛ̂i a i toil ɓo kɔli?"
+    },
+    {
+      "en": "what time is it?",
+      "kpe": "tãi lekɛɛ ɓe ŋi?"
+    },
+    {
+      "en": "where does this train go?",
+      "kpe": "mɨ́ ɓe geleŋ ŋi a lî naai?"
+    },
+    {
+      "en": "where does this bus go?",
+      "kpe": "mɨ́ ɓe geleŋ ŋi a lî naai?"
+    },
+    {
+      "en": "can you show me on the map?",
+      "kpe": "ya pɔ̂ri nɛ̂i ɓɛi ŋaa naa nɔi ŋaa kɔlɛ kɔlɔi mȧ?"
+    },
+    {
+      "en": "how much is a room for one person?",
+      "kpe": "lûmu tɔnɔ kaa a ɣɛɛlu nuu tɔnɔ mɛni ma?"
+    },
+    {
+      "en": "how much is a room for two people?",
+      "kpe": "lûmu tɔnɔ kaa a ɣɛɛlu nuu feerɛ?"
+    },
+    {
+      "en": "does the room come with bedsheets?",
+      "kpe": "lûmu a pɔ̂ri pâi a gbiŋ seɣe ŋaa?"
+    },
+    {
+      "en": "does the room come with a bathroom?",
+      "kpe": "lûmu tɔnɔ a pɔ̂ri pâi a waa kpaki?"
+    },
+    {
+      "en": "does the room come with a bathroom?",
+      "kpe": "lûmu tɔnɔ a pɔ̂ri pâi a waa kûnaŋ?"
+    },
+    {
+      "en": "does the room come with a telephone?",
+      "kpe": "lûmu tɔnɔ a pɔ̂ri pâi a toil ɓo kɔ̂li?"
+    },
+    {
+      "en": "does the room come with a tv?",
+      "kpe": "lûmu tɔnɔ a pɔ̂ri pâi a foo-tôo lɛ kɔ̂li?"
+    },
+    {
+      "en": "may i see the room first?",
+      "kpe": "ŋa pɔ̂ri lûmui kaâi a maa-ŋuŋ?"
+    },
+    {
+      "en": "do you have anything quieter?",
+      "kpe": "sɛŋ da mɛi-saa sɛ̂ŋ kaa iyêi?"
+    },
+    {
+      "en": "do you have anything bigger?",
+      "kpe": "sɛŋ kɛtɛ da kaa iyêi?"
+    },
+    {
+      "en": "do you have anything cleaner?",
+      "kpe": "sɛŋ maa-waa lɛlɛɛ kaa iyêi?"
+    },
+    {
+      "en": "do you have anything cheaper?",
+      "kpe": "sɛŋ sɔ̃ɔ toɔɔ mu da kaa iyêi?"
+    },
+    {
+      "en": "ok, i'll take it.",
+      "kpe": "ooei, ŋa pâi ziɣêi"
+    },
+    {
+      "en": "can you suggest another hotel?",
+      "kpe": "ya pɔ̂ri ŋwɛ̃ɛ laa pɛ̂rɛ da kpɛni lèi mâ?"
+    },
+    {
+      "en": "do you have a safe?",
+      "kpe": "sɛŋ laài-kɛ kwaa ma kaa iyêi?"
+    },
+    {
+      "en": "is breakfast included?",
+      "kpe": "ɣele-wâla mii-sɛŋ kaa zu."
+    },
+    {
+      "en": "is supper included?",
+      "kpe": "ɣele-wûlii mii-sɛŋ kaa zu."
+    },
+    {
+      "en": "what time is breakfast?",
+      "kpe": "ɣele-wâla mii-sɛŋ ŋɔ tãi ɓa le?"
+    },
+    {
+      "en": "what time is supper?",
+      "kpe": "ɣele-wûlii mii-sɛŋ ŋɔ tãi ɓa le?"
+    },
+    {
+      "en": "please clean my room.",
+      "kpe": "ŋä lûmui sû kpɛtɛ"
+    },
+    {
+      "en": "i want to check out.",
+      "kpe": "ŋa ŋɔlî ŋɑ̈ naa kaa."
+    },
+    {
+      "en": "do you accept american/australian/canadian dollars?",
+      "kpe": "ya pɔ̂ri yóo-ŋa ɓelai/ ɔsôlia ŋai/ kanada ŋai di kapai soŋ-nîi?"
+    },
+    {
+      "en": "do you accept american dollars?",
+      "kpe": "ya pɔ̂ri yóo-ŋa ɓelai di kapai soŋ-nîi?"
+    },
+    {
+      "en": "do you accept australian dollars?",
+      "kpe": "ya pɔ̂ri yóo ɔsôlia ŋai di kapai soŋ-nîi?"
+    },
+    {
+      "en": "do you accept canadian dollars?",
+      "kpe": "ya pɔ̂ri yóo kanada ŋai di kapai soŋ-nîi?"
+    },
+    {
+      "en": "do you accept british pounds?",
+      "kpe": "ya pɔ̂ri biletêi sɛŋ kaui soŋ-nîi?"
+    },
+    {
+      "en": "can you change money for me?",
+      "kpe": "ya pɔ̂ri ŋa kâpai maa faleŋ-nîi mî?"
+    },
+    {
+      "en": "where can i get money changed?",
+      "kpe": "mi ɓe ŋa pɔ̂ri kâpai maa faleŋ-nîi naai?"
+    },
+    {
+      "en": "can you change a traveler's cheque for me?",
+      "kpe": "ya pɔ̂ri sia sɛ̂ŋ kau kɔlɔ maa faleŋ-nîi mîii?"
+    },
+    {
+      "en": "where can i get a traveler's cheque changed?",
+      "kpe": "mí ɓé ŋa pɔ̂ri sia sɛ̀ŋ kau kɔlɔ maa faleŋ-nîi naai?"
+    },
+    {
+      "en": "what is the exchange rate?",
+      "kpe": "ɣɛɛlu ɓe da zɛŋ kâui maa fâleŋ lai?"
+    },
+    {
+      "en": "where is an atm?",
+      "kpe": "mï ɓe kapa kula kɔ̂li kaa naai?"
+    },
+    {
+      "en": "a table for one person or two people, please.",
+      "kpe": "têɓele tɔnɔ, nuu tɔnɔ kpaa maŋ nuu feerɛ mɛni ma i kpera yɛ̂."
+    },
+    {
+      "en": "can i look at the menu, please?",
+      "kpe": "ŋa pɔ̂ri mii-sɛŋ lɛ kɔlɔi kâai, ikpera yɛ̂?"
+    },
+    {
+      "en": "can i look in the kitchen?",
+      "kpe": "ŋa pɔ̂ri gerei mû?"
+    },
+    {
+      "en": "can i look in the kitchen?",
+      "kpe": "mǎ yili kwaai mâ kâi?"
+    },
+    {
+      "en": "is there a house specialty?",
+      "kpe": "pɛrɛ mû tii kaa ɓɛ nyii i  gɔlɔŋ?"
+    },
+    {
+      "en": "is there a local specialty?",
+      "kpe": "kwaa mâ loŋ kaa naa tii mɛni ma?"
+    },
+    {
+      "en": "i'm a vegetarian.",
+      "kpe": "ŋaa a tumalâa da wuru ɓâ mii nûu."
+    },
+    {
+      "en": "i don't eat pork.",
+      "kpe": "fa sua mîi."
+    },
+    {
+      "en": "i only eat kosher food.",
+      "kpe": "mii-sɛ̂ŋ lɛ́lɛɛ nɔ ɓe ŋa mii."
+    },
+    {
+      "en": "excuse me, waiter?",
+      "kpe": "ka fâle, mii-sɛ̂ŋ tɛɛ nʋ̂ʋ,"
+    },
+    {
+      "en": "i'm finished.",
+      "kpe": "ŋaâ kpɛɛ."
+    },
+    {
+      "en": "it was delicious.",
+      "kpe": "e̍ kɛ kpɔ a nɛ̌lɛɛ."
+    },
+    {
+      "en": "please clear the plates.",
+      "kpe": "piletii su ɓo."
+    },
+    {
+      "en": "the check, please.",
+      "kpe": "gâpa kɔlɔi, ikpera yɛ̂."
+    },
+    {
+      "en": "do you serve alcohol?",
+      "kpe": "ya kpele sɛ̂ŋ kɔlɛ?"
+    },
+    {
+      "en": "is there table service?",
+      "kpe": "a pɔ̂li pûi têɓele ma?"
+    },
+    {
+      "en": "a beer, please.",
+      "kpe": "sane tɔnɔ, kpera yɛ̂ɛ"
+    },
+    {
+      "en": "two beers, please.",
+      "kpe": "sane feerɛ, kpera yɛ̂ɛ"
+    },
+    {
+      "en": "a glass of red wine, please.",
+      "kpe": "kɔ̂pu tɔno kôle kpɔ̂lu su, kpera yɛ̂."
+    },
+    {
+      "en": "a glass of red wine, please.",
+      "kpe": "kɔ̂pu lɔɔ kôle kpɔ̂lu su, kpera yɛ̂."
+    },
+    {
+      "en": "a glass of white wine, please.",
+      "kpe": "kɔ̂pu lɔɔ lɔɔ kpɔ̂lu su, kpera yɛ̂."
+    },
+    {
+      "en": "a glass of white wine, please.",
+      "kpe": "kɔ̂pu tɔno kôle kpɔ̂lu su, kpera yɛ̂."
+    },
+    {
+      "en": "a pint, please.",
+      "kpe": "kwii pɛ̂rɛ sia wulɔ, ikpera yɛ̂."
+    },
+    {
+      "en": "a bottle, please.",
+      "kpe": "sane tɔ̂nɔ, kpera yɛ̂."
+    },
+    {
+      "en": "do you have any bar snacks?",
+      "kpe": "mii-sɛ̂ŋ loŋ kaa iyêi?"
+    },
+    {
+      "en": "one more, please.",
+      "kpe": "pa a dɔnɔ, kpera yɛ̂"
+    },
+    {
+      "en": "another round, please.",
+      "kpe": "pa ŋɔ̂nɔ a da, kpera yɛ̂."
+    },
+    {
+      "en": "when is closing time?",
+      "kpe": "ɓɛ laa tɛ tãi ɓa le?"
+    },
+    {
+      "en": "do you have this in my size?",
+      "kpe": "nyiŋi da kaa naa a pɔ̂ri ŋɔɔ ŋa?"
+    },
+    {
+      "en": "how much is this?",
+      "kpe": "nyiŋi kaa a ɣ̀ɛɛ lu?"
+    },
+    {
+      "en": "that's too expensive.",
+      "kpe": "nyiti sɔ̃ɔ kɛtɛ̂ɛi."
+    },
+    {
+      "en": "i can't afford it.",
+      "kpe": "fa pɔ̂li zɔ̃ɔ mû."
+    },
+    {
+      "en": "i don't want it.",
+      "kpe": "fe ŋɔ̂lii."
+    },
+    {
+      "en": "you're cheating me.",
+      "kpe": "ikaa ŋôyai."
+    },
+    {
+      "en": "i'm not interested.",
+      "kpe": "nyěe fe zu."
+    },
+    {
+      "en": "ok, i'll take it.",
+      "kpe": "ooei, ŋa pâi ziɣêi."
+    },
+    {
+      "en": "i need toothpaste.",
+      "kpe": "ŋa wɔ̂lii a laa-wâa kpolo."
+    },
+    {
+      "en": "i need a toothbrush.",
+      "kpe": "ŋa wɔ̂lii a laa-wâa."
+    },
+    {
+      "en": "i need tampons.",
+      "kpe": "ŋa wɛ̂lii a nuu ŋãa soŋ yêe fũa."
+    },
+    {
+      "en": "i need soap",
+      "kpe": "ŋa wɔ̂lii a waa kpôlo"
+    },
+    {
+      "en": "i need shampoo",
+      "kpe": "ŋa wɛ̂lii a nuu ŋûa waa kpôlo."
+    },
+    {
+      "en": "i need pain reliever",
+      "kpe": "ŋa ŋɔlîi a kpono sôli ŋaa yeŋ sàle."
+    },
+    {
+      "en": "i need cold medicine",
+      "kpe": "ŋa ŋɔlîi a kwɛlɛ kpɛ sâla."
+    },
+    {
+      "en": "i need stomach medicine.",
+      "kpe": "ŋa ŋɔ́lîi a koi sale."
+    },
+    {
+      "en": "i need a razor.",
+      "kpe": "ŋa ŋɔlîi a ŋuŋ-ɓô kɔli."
+    },
+    {
+      "en": "i need an umbrella.",
+      "kpe": "ŋa ŋɔlîi a fólo kpanâŋ."
+    },
+    {
+      "en": "i need sunblock lotion.",
+      "kpe": "ŋa wɛ̂lii a fo̍lo lêŋ soŋ wûlɔ."
+    },
+    {
+      "en": "i need a postcard.",
+      "kpe": "ŋa wɛ̂lii a worɛ̂ɛ tɛɛ kɔ̂lɔ."
+    },
+    {
+      "en": "i need postage stamps.",
+      "kpe": "ŋa wɛlîi a kɔlɔ mɛ̂ni kpanaŋ kɔ̂li."
+    },
+    {
+      "en": "i need batteries",
+      "kpe": "ŋa wɔ̂lii a ŋɔŋ kɔ̂li kɔni."
+    },
+    {
+      "en": "i need writing paper.",
+      "kpe": "ŋa wɔ̂lii a kɔlɔ lâa."
+    },
+    {
+      "en": "i need a pen.",
+      "kpe": "ŋa wɔ̂lii a kɔlɔ pɔ̂ye kpâu."
+    },
+    {
+      "en": "i want to rent a car.",
+      "kpe": "ŋa wɔ̂lii ŋa keleŋ seɣaŋ soŋ."
+    },
+    {
+      "en": "can i get insurance?",
+      "kpe": "ŋa pɔ̂ri tɨ́naa tuɛ pêre kpɔŋ-maa sɔlɔ ɓôi?"
+    },
+    {
+      "en": "i haven't done anything wrong.",
+      "kpe": "fe nîi mɛni nyɔmɔɔ da kɛŋ ni."
+    },
+    {
+      "en": "it was a misunderstanding.",
+      "kpe": "ife ŋä kaaŋ ma a nɛlɛɛ."
+    },
+    {
+      "en": "where are you taking me?",
+      "kpe": "ɓa lîi a nyãa mita pere?"
+    },
+    {
+      "en": "am i under arrest?",
+      "kpe": "ïpa nyoŋ nîi?"
+    },
+    {
+      "en": "i am an american/australian/british/canadian citizen.",
+      "kpe": "ŋaa a yóo ŋa loŋ/ ɔsôlia nûu/ bilête loŋ/ kanada loŋ."
+    },
+    {
+      "en": "i am an american citizen.",
+      "kpe": "ŋaa a yóo ŋa loŋ."
+    },
+    {
+      "en": "i am an australian citizen.",
+      "kpe": "ŋaa a yóo ɔsôlia nûu loŋ."
+    },
+    {
+      "en": "i am an british citizen.",
+      "kpe": "ŋaa a yóo bilête loŋ."
+    },
+    {
+      "en": "i am an canadian citizen.",
+      "kpe": "ŋaa a yóo kanada loŋ."
+    },
+    {
+      "en": "i want to talk to the american/australian/british/canadian embassy/consulate.",
+      "kpe": "ŋa ŋɔ̂lii ŋá lǒno yoo na ɓelai/ ɔsôlia ɓelai/ bilête ɓelai di pɛ́rɛi mu ɓelai pɔ."
+    },
+    {
+      "en": "i want to talk to the american embassy.",
+      "kpe": "ŋa ŋɔ̂lii ŋá lǒno yoo na ɓelai di pɛ́rɛi mu ɓelai pɔ."
+    },
+    {
+      "en": "i want to talk to the american consulate.",
+      "kpe": "ŋa ŋɔ̂lii ŋá lǒno yoo na ɓelai di pɛ́rɛi mu ɓelai pɔ."
+    },
+    {
+      "en": "i want to talk to the australian embassy.",
+      "kpe": "ŋa ŋɔ̂lii ŋá lǒno yoo ɔsôlia ɓelai di pɛ́rɛi mu ɓelai pɔ."
+    },
+    {
+      "en": "i want to talk to the australian consulate.",
+      "kpe": "ŋa ŋɔ̂lii ŋá lǒno yoo ɔsôlia ɓelai di pɛ́rɛi mu ɓelai pɔ."
+    },
+    {
+      "en": "i want to talk to the british consulate.",
+      "kpe": "ŋa ŋɔ̂lii ŋá lǒno yoo bilête ɓelai di pɛ́rɛi mu ɓelai pɔ."
+    },
+    {
+      "en": "i want to talk to the british embassy.",
+      "kpe": "ŋa ŋɔ̂lii ŋá lǒno yoo bilête ɓelai di pɛ́rɛi mu ɓelai pɔ."
+    },
+    {
+      "en": "i want to talk to the canadian embassy.",
+      "kpe": "ŋa ŋɔ̂lii ŋá lǒno yoo kanada ɓelai di pɛ́rɛi mu ɓelai pɔ."
+    },
+    {
+      "en": "i want to talk to the canadian consulate.",
+      "kpe": "ŋa ŋɔ̂lii ŋá lǒno yoo kanada ɓelai di pɛ́rɛi mu ɓelai pɔ."
+    },
+    {
+      "en": "i want to speak to a lawyer.",
+      "kpe": "ŋa ŋɔlîi ŋa lɔ́no nuu maa lôno kɛ nûu pɔ."
+    },
+    {
+      "en": "can i just pay a fine now?",
+      "kpe": "ŋa pɔ̂ri tɔ̂ŋ kpɛɛ̂ lonii ma?"
+    },
+    {
+      "en": "can you recommend a local tour guide?",
+      "kpe": "ya pɔ̂ri núu da lɛ̂i nyii a sîa a núui?"
+    },
+    {
+      "en": "where can i buy a sim card?",
+      "kpe": "mí ɓé ŋa pɔ̂ri toil ɓo kɔ̂li ŋɔ kâpa kɔlɔ yâi naai?"
+    },
+    {
+      "en": "is there a mobile phone shop nearby?",
+      "kpe": "toil ɓo kɔ̂li kɔlɛ̂i kaa ɓɛ kɔlɛ mâ?"
+    },
+    {
+      "en": "can you help me book a taxi?",
+      "kpe": "ya pɔ̂ri kpɔŋ nîi mâ ɨ́ keleŋ kpera mî?"
+    },
+    {
+      "en": "how long does it take to get to the airport?",
+      "kpe": "tãi yɛɛlu ɓe ya pɔ̂ri ziɣêi a gɛɛ í  lí goôŋ keleŋ pelâŋ kwaai mâi?"
+    },
+    {
+      "en": "do you have a map of the city?",
+      "kpe": "lɔi ŋaa kɔlɛ kɔ̂lɔ kaa íyêi daa lêe mɛni ma?"
+    },
+    {
+      "en": "where can i find local handicrafts?",
+      "kpe": "mí ɓe ŋa pɔ̂ri nuu da kâai naa nyii a sãâ kpɛtɛi?"
+    },
+    {
+      "en": "are there any local festivals happening?",
+      "kpe": "kʋ́u kɛ mɛni da kaa liî tuɛ pêre?"
+    },
+    {
+      "en": "what time does the last train leave?",
+      "kpe": "mí tãi ɓe géleŋ gbɛɛŋai a li lai?"
+    },
+    {
+      "en": "is it safe to walk around here at night?",
+      "kpe": "nʋ́u a pɔ̂ri siâi ɓɛ a kpini?"
+    },
+    {
+      "en": "do you offer vegan meals?",
+      "kpe": "ya wolo-wûlii tumalaa mii-sɛŋ kpɛtɛ?"
+    },
+    {
+      "en": "do you offer vegetarian meals?",
+      "kpe": "ya wolo-wûlii tumalaa mii-sɛŋ kpɛtɛ?"
+    },
+    {
+      "en": "where is the nearest internet café?",
+      "kpe": "gwǐi worɛ̂-woo tɛɛ kɔ̂lii pɛrɛ naa kpǔaai kɔ̂ɔ?"
+    },
+    {
+      "en": "can i have directions to the nearest pharmacy?",
+      "kpe": "ŋa pɔ̂ri zale kwɛlɛ kwâai mâ kpuaai naa pere kɔlɔŋ nîi?"
+    },
+    {
+      "en": "what are the tipping customs here?",
+      "kpe": "mɨ́ta ɓɛ́ nuu a sɛŋ lôŋ tɛɛ naai?"
+    },
+    {
+      "en": "can you help me find a car rental service?",
+      "kpe": "ya pɔ̂ri kwaa mâ lɛ̂i mâ nyii núu a keleŋ siɣaŋ soŋ naa?"
+    },
+    {
+      "en": "how do i connect to the wi-fi?",
+      "kpe": "ŋa pɔ̂ri gɛ̌i leŋ a gɛ́ɛ ŋa kɔlii é waa-fâai soŋ?"
+    },
+    {
+      "en": "is there public transportation to this area?",
+      "kpe": "kwaa mâ kaa ɓɛ keleŋ siɣe mɛ̂ni ma?"
+    },
+    {
+      "en": "is this seat taken?",
+      "kpe": "daâ zee kɛɛ ŋɨ́ su siɣe?"
+    },
+    {
+      "en": "is it safe to drink the tap water?",
+      "kpe": "nɛ́lɛ̂i a gɛɛ ŋa nyai mɛi pêre ŋɔi kpele?"
+    },
+    {
+      "en": "can you help me with directions to the embassy?",
+      "kpe": "ya pɔ̂ri bɛrɛi lɛ̂i mâ nyii nɔi ŋai ŋɛi gao a kɛ̂ naai?"
+    },
+    {
+      "en": "what is the weather forecast for tomorrow?",
+      "kpe": "ŋelei sû a pâi kɛ̂i leŋ tɨ́naa?"
+    },
+    {
+      "en": "can you recommend a good place to watch the sunset?",
+      "kpe": "ya pɔ̂ri kwaa mâ lɛ́lɛɛ lɛ̂i mâ voloi liî káa mɛni ma?"
+    },
+    {
+      "en": "is there a dress code for this place?",
+      "kpe": "maa ŋîri seɣe kȧa ma ɓɛ mɛni ma?"
+    },
+    {
+      "en": "do i need a reservation to visit this attraction?",
+      "kpe": "ŋa pɔ̂ri kili-ŋa pôno sɔlɔ ɓôi ŋa lɛɛ pɑi mɛni lɛlɛɛi ŋí naa kâai?"
+    },
+    {
+      "en": "where is the nearest petrol station?",
+      "kpe": "ŋɔŋ yâ kɔlɛ kwâai ma kaa mɨ́ pêre?"
+    },
+    {
+      "en": "can you help me find a babysitter?",
+      "kpe": "ya pɔ̂ri lóŋ soŋ nûu kɔ̂ri mî?"
+    },
+    {
+      "en": "where can i rent a bicycle?",
+      "kpe": "mi ɓe ŋa pɔ̂ri soo kɔ̂li loŋ seɣaŋ soŋ nîi naai?"
+    },
+    {
+      "en": "do you know if this area has uber?",
+      "kpe": "i gɔ́lɔŋ a kɛ uber kaa gwaai ŋi mâ?"
+    },
+    {
+      "en": "do you know if this area has lyft?",
+      "kpe": "i gɔ́lɔŋ a kɛ lyft kaa gwaai ŋi mâ?"
+    },
+    {
+      "en": "do you know if this area has bolt?",
+      "kpe": "i gɔ́lɔŋ a kɛ bolt kaa gwaai ŋi mâ?"
+    },
+    {
+      "en": "can i take this food to-go?",
+      "kpe": "ŋa pɔ̂ri mii-sɛ̂ŋ ŋi siɣêi ŋa li?"
+    },
+    {
+      "en": "where can i buy souvenirs?",
+      "kpe": "mi ɓe ŋa pɔ̂ri kili-too ŋǎ sɛŋ sɔlɔ ɓôi naai?"
+    },
+    {
+      "en": "is this a good spot for swimming?",
+      "kpe": "kwaa mâ lɛlɛɛ ɓei ŋɨ́ waa yâi kɛ mɛni ma?"
+    },
+    {
+      "en": "are there any local delicacies i should try?",
+      "kpe": "mii sɛ̂ŋ lɛlɛɛ kaa ɓɛ ŋa pɔ̂ri gɔ̂ɔŋ nii?"
+    },
+    {
+      "en": "how can i get to the city center?",
+      "kpe": "ŋa pɔ̂ri gɛ̂i leŋ a gɛ̌ɛ ŋa lï daai sâmai?"
+    },
+    {
+      "en": "what time is sunset here?",
+      "kpe": "voloi li tɛ̃i ɓa lě ɓɛ?"
+    },
+    {
+      "en": "where can i charge my phone?",
+      "kpe": "mi ɓé ŋa pɔ̂ri ŋɨ́ toil ɓo kɔ̂li ŋɔŋ pûi naa zui?"
+    },
+    {
+      "en": "is there a safe place to store my luggage?",
+      "kpe": "kwaa mâ lɛlɛɛ kaa naa a gɛɛ ŋa ŋa sãai lɛɛ naa?"
+    },
+    {
+      "en": "can you help me find a travel adapter?",
+      "kpe": "ya pɔ̂ri kpɔŋ nîi mâ i ŋɔŋ ɣɛ̂li soŋ sɛŋ sɔlɔ ɓó mî?"
+    },
+    {
+      "en": "where can i buy local sim cards?",
+      "kpe": "mí b̀é ŋa pɔ̂ri tóli ɓo kɔ̂li ŋɔ kâpa kɔlɔ yâi naai?"
+    },
+    {
+      "en": "can you recommend a good spa or wellness center?",
+      "kpe": "ya pɔ̂ri pêle kɛ kwaa ma lɛlɛɛ lɛ̂i ma?"
+    },
+    {
+      "en": "what are the best viewpoints in this area?",
+      "kpe": "ɓɛ mɨ̂ta ɓe nuu a kwaa lɛlɛɛ kaa naai?"
+    },
+    {
+      "en": "can i visit the local market?",
+      "kpe": "ŋa pɔ̂ri lîi nɔ̌-kpalaŋ ŋa?"
+    },
+    {
+      "en": "is this a pedestrian-friendly area?",
+      "kpe": "kwaa mâ lɛlɛɛ ɓe ŋi dia mɛ̂ni ma da sîa di kɔɔ ŋai?"
+    },
+    {
+      "en": "where is the best place to exchange money?",
+      "kpe": "mi ɓe nɛlɛ̂i a gɛɛ nuu e kâpa maa faleŋ naai?"
+    },
+    {
+      "en": "do you have a guidebook in english?",
+      "kpe": "kwii pêre lɛ kɔlɔ kaa i yêi?"
+    },
+    {
+      "en": "can i get a tour of the city?",
+      "kpe": "ŋa pɔ̂li siyâi daa lêei ŋi sû?"
+    },
+    {
+      "en": "is there a restriction on alcohol in this area?",
+      "kpe": "kwaa mâ kaa ɓɛ nyii nuu fa lɔɔ kpêle naa?"
+    },
+    {
+      "en": "do i need to show id for this purchase?",
+      "kpe": "fɛ̂ɛ nɔ́ ŋa núu maa tee kɔ̂lɔ kpu lɛ́ bɔnii ŋi tɔɔ mɛ̂ni ma?"
+    },
+    {
+      "en": "what is the emergency evacuation procedure?",
+      "kpe": "mɛni fãa a kula núu ma ɓɛ, a gɛ́ pêre kɛ leŋ ɓɛ?"
+    },
+    {
+      "en": "can i smoke in this area?",
+      "kpe": "ŋa pɔ̂ri sikalêe kpelêi gwaai ŋi mâ?"
+    },
+    {
+      "en": "can i smoke in this area?",
+      "kpe": "ŋa pɔ̂ri taanê kpelêi gwaai ŋi mâ?"
+    },
+    {
+      "en": "is there a designated smoking area?",
+      "kpe": "sikalêe kpele kwâa ma kaa b̀ɛ?"
+    },
+    {
+      "en": "do i need to carry my passport at all times?",
+      "kpe": "ŋa pɔ̂ri lɨ̂i a ŋa sia kɔlɔi a tãi kelee?"
+    },
+    {
+      "en": "can you recommend a good beach?",
+      "kpe": "ya pɔ̂ri ya lêe kwɛlɛ lɛlɛɛ lɛ̂i mâ?"
+    },
+    {
+      "en": "what are the local traffic rules?",
+      "kpe": "geleŋ sia tɔ̂ŋ ŋaai ɓa le?"
+    },
+    {
+      "en": "where can i find a quiet place to relax?",
+      "kpe": "gwaai nekɛɛ ɓe naa mɛi saài a gɛɛ ŋa ŋvii tɔɔ naai?"
+    },
+    {
+      "en": "can you help me find a wheelchair-accessible route?",
+      "kpe": "ya pɔ̂ri kpɔŋ nîi mâ a gɛɛ ku zee sɛ̂ŋ nyii a siai  dɛɛ pêre kaa?"
+    },
+    {
+      "en": "is there a pharmacy that's open late?",
+      "kpe": "sale kwɛlɛ kwâa ma kaa ɓɛ nyii di fa naa ɓô a somuɔɔ?"
+    },
+    {
+      "en": "can you help me with public transportation?",
+      "kpe": "ya pɔ̀ri kpɔŋ mâa tɛɛ̂i mbɔ a keleŋ fêlafee?"
+    },
+    {
+      "en": "what is the best route to avoid traffic?",
+      "kpe": "berei nekɛɛ ɓe kéleŋ tamaa fa tɛ̂ɛ naai?"
+    },
+    {
+      "en": "are there any local delicacies i should avoid?",
+      "kpe": "kpɛlɛɛ mii-sɛŋ da kaa naa nyii fa pɔ̂ri miî?"
+    },
+    {
+      "en": "where can i find a place to watch sports?",
+      "kpe": "mi ɓe ŋa pɔ̂ri pêle kɛ kwaa ma kâi naai?"
+    },
+    {
+      "en": "can you recommend a place for breakfast?",
+      "kpe": "ya pɔ̂ri kwaa da ma lɛi mâ ɣele wâla mii-sɛŋ mii mɛ̂ni ma?"
+    },
+    {
+      "en": "i would like to make love",
+      "kpe": "ŋa pɔ̂ri mii-sɛŋ wɛ̂li kɛ̂i"
+    },
+    {
+      "en": "we have cleared this land with  cutlasses - from here to there  - to make a garden. now i want  to show you how to plant the  seeds and grow the plants.",
+      "kpe": "kwaa nɔii ŋi ma kpɛtɛ a ku gbêɣa ŋa. ku nàa kpɛ́tɛ a gɛ̀ɛ ku sisɛŋ si naa. ŋá wɛ́lii ŋá sisɛŋ si pere lɛ́ yá."
+    },
+    {
+      "en": "what is the first thing i do?",
+      "kpe": "le ɓe ɓa meni due-tuɛ ŋá gɛ̀i?"
+    },
+    {
+      "en": "first, you make a straight row  and plant your seeds.",
+      "kpe": "ye pere gɑ̃a tee fúlɔi i isisɛŋ si zu."
+    },
+    {
+      "en": "but how do i plant them?",
+      "kpe": "kɛ́lɛ, ŋá pɔ́ri gɛ̀ pere kɛ́ leŋ ŋa di si?"
+    },
+    {
+      "en": "you make holes in the soil one foot apart.",
+      "kpe": "yá pɔ́ri ma lôa tée bere su tɔnɔ-tɔnɔ."
+    },
+    {
+      "en": "put the seeds in  the holes.",
+      "kpe": "à kɛ́ ti i zi-sɛŋ kau pu nôai su."
+    },
+    {
+      "en": "put water on them.",
+      "kpe": "i yá pú ma."
+    },
+    {
+      "en": "how will i know they are growing?",
+      "kpe": "ŋá pɔ́ri gɔ̀lɔ̀ŋ ni leŋ a gɛ́ɛ ŋá si-sɛŋ a ɓɔɔlɔi?"
+    },
+    {
+      "en": "you will see them sprouting.",
+      "kpe": "yá pá dikáa dikáa dikɛ́ ɓɔɔlɔ."
+    },
+    {
+      "en": "now, do you think you can do this?",
+      "kpe": "yá pɔ́ri mà nyiŋi kɛ?"
+    },
+    {
+      "en": "yes, let's try it.",
+      "kpe": "owei. ku zu kɔɔ̂ŋ."
+    },
+    {
+      "en": "dig a hole here and put three seeds in it.",
+      "kpe": "ye loa tee bɛ ŋi i si-sɛŋ-kau pu zu."
+    },
+    {
+      "en": "cover the seeds.",
+      "kpe": "ye zi-sɛŋ-kau mɛi pɛ̂lɛ."
+    },
+    {
+      "en": "now dig six more holes in a row.",
+      "kpe": "ye loa lɔɔlu mɛi da tee ŋɔnɔ bere su."
+    },
+    {
+      "en": "no, that is crooked, make it straight.",
+      "kpe": "kpao, nyiti kpinâŋɔɔ, kɛ́lɛ ye zãa."
+    },
+    {
+      "en": "okay, we are ready to water it.",
+      "kpe": "kwaa, naa ku kpiŋ kpɛ́tɛ a kɛ́ɛ yá pu mà."
+    },
+    {
+      "en": "we will have a good garden.",
+      "kpe": "kwa pá loa-kpele lɛ́lee kɛ́."
+    },
+    {
+      "en": "maternal health",
+      "kpe": "loŋ lee-1aa kɔlɔi pono."
+    },
+    {
+      "en": "marrying by loving.",
+      "kpe": "wɛlii-nyii laai."
+    },
+    {
+      "en": "sumo and gbini were in the same town and farmed as neighbors.",
+      "kpe": "sumo da gbini di kɛ̀ taa tɔnɔ su. akɛ ti da kaa tii laa-tɔŋ."
+    },
+    {
+      "en": "so when ever sumo killed a deer, he had to give gbini some of it.",
+      "kpe": "sumo a kaa sua pàa fɛɛ é gbini ǹɔi tɛ́ɛ."
+    },
+    {
+      "en": "he was doing it so gbini could gain his love.",
+      "kpe": "e kɛ́ gɛî ti a gɛɛ di nɛɛ a digie."
+    },
+    {
+      "en": "in that manner, sumo approached gbini for love and gbini agreed.",
+      "kpe": "gɛɛ ti, sumo e wɛli-mɛni mò gbini ma. gbini e faá ŋweli mɛnii ma."
+    },
+    {
+      "en": "while they were in love, they had five children (two boys and three girls).",
+      "kpe": "di kɛɛ ŋwɛli su, di lonii lɔɔlu (sinaa ferrɛ, da nɛ́yaa saaɓa) sɔlɔɓò."
+    },
+    {
+      "en": "they were together till they became married couples.",
+      "kpe": "di lɛ̀ ŋwɛli perei su, e pène a tûa-laa."
+    },
+    {
+      "en": "since sumo and gbini worked for her parents and lived harmoniously, they never talked about their marriage.",
+      "kpe": "eî di kɛ̀ tûa-laa lɛlɛɛ ma, di kɛ́ tii ke gbini ŋɔnûa, dîɛi di fè ŋɔnɔ ŋwɛlii-mɛni kpanàŋ ti."
+    },
+    {
+      "en": "gbini's father and mother died.",
+      "kpe": "gbini naŋ da nèe di sàa."
+    },
+    {
+      "en": "since she was the older child, she took over the affairs of her brothers, sisters and her parents' properties.",
+      "kpe": "eî gbini ɓe kɛ̀ ɛ a nuu pɔlɔi, e lɛ̀ɛ neɣeni mɛi da di nûa kɔliŋ."
+    },
+    {
+      "en": "so they lived an unofficial married life until they got old and died.",
+      "kpe": "nya ɓe di lɛ̀ɛ ŋwɛli-tûa laa ŋi su, si pɔlɔ di sáa."
+    },
+    {
+      "en": "this is how to offer a woman.",
+      "kpe": "neni tɛɛi a nîa ka ŋi."
+    },
+    {
+      "en": "yarkpawolo and his wife dinia bore six children.",
+      "kpe": "yakpawolo da ŋɔnɛni, dinîa, di lonii lɔɔlu mɛida sɔlɔɓò."
+    },
+    {
+      "en": "the men were two plus four women.",
+      "kpe": "zinaai di kɛ feerɛ, di ɓɛlɛ nɛnii naaŋ ma."
+    },
+    {
+      "en": "they were just rice farmers.",
+      "kpe": "di kɛ nɔ̂ a ɓa-tii kɛ nûa."
+    },
+    {
+      "en": "none of their children went to school.",
+      "kpe": "dilonii da fè lî ni kɔlɔ-pɔrɔŋ."
+    },
+    {
+      "en": "they had in mind that one of the girls should marry a wealthy man who could give them help.",
+      "kpe": "e kɛ di kili-ŋa a gɛɛ nɛni-ŋa ŋi dɔnɔ e surɔûŋ yée-kpanaŋɔ kula nyii apɔri kpɔɔ-maa tɛɛ dipɔ."
+    },
+    {
+      "en": "yarkpawolo used to make palm wine and killed many game animals.",
+      "kpe": "yakpawolo a kaa lɔɔ kɛ́ kpɔ pûŋ, a kɛ ti gɛɛ sua paa a dama."
+    },
+    {
+      "en": "a worthy hard working young man had a good friendship with yarkpawolo.",
+      "kpe": "lo-naâŋa yee-kpanaŋɔ sɛŋ-kɔriɛ́ gɛ zɔlɔɓo̍ ŋɔpere su, da yakpawolo, laôì laa lɛlɛɛ kpanaŋɔ e kɛ̀ dilokwai."
+    },
+    {
+      "en": "so yarkpawolo thought of giving one of his girl children to his friend zinaida as his wife.",
+      "kpe": "nya ɓe yakpawolo e gbɛtɛ gili-ŋa e ŋ̍oŋnɛnii-ŋ tɔnɔ kɛ, ǹaoi zinaida m̀i a nîa."
+    },
+    {
+      "en": "when they were at the palm wine tree, he informed zinaida about it.",
+      "kpe": "di kɛɛ nɔɔ-wuluii nui è dòo zinâida woli."
+    },
+    {
+      "en": "oh!, zinaida agreed and was very happy about it.",
+      "kpe": "oo!, è faà ma kṕɔ a lii-nɛɛ kpɛ́ɛ pôlu."
+    },
+    {
+      "en": "he went and told his wife and she also agreed to it.",
+      "kpe": "e li e mò ŋɔnɛni, dinîa ma. ǹyaa maŋ e ŋenɔ faà ma."
+    },
+    {
+      "en": "they decided to offer their third born girl to zinaida.",
+      "kpe": "di gbɛ̀tɛ a gɛɛ di lonii nɛyaai zaaɓa ɣelei tɛɛ xinâida pɔ."
+    },
+    {
+      "en": "they told gormah-lon and she also agreed to it.",
+      "kpe": "nya ɓe di mò gɔma-loŋ ma, ǹyea maŋ e fàa ma."
+    },
+    {
+      "en": "from that time, they advised her to be drawing water for zinaida and be visiting him, regularly.",
+      "kpe": "kula tîa ti ma, di'nia-woo ɓò a gɛɛ gɛ ya kɔɔ zinâida mî, a kɛ ti, gɛ nàa kaa."
+    },
+    {
+      "en": "the other children, flomo-lon, siaker, gorpu, and liimu went and stayed with them.",
+      "kpe": "dilonii nyii-ŋa ti flomo-loŋ, sîakɛ, gɔpu, nyenpu, da liimu di lɛ̀ɛ dikɔlɛ."
+    },
+    {
+      "en": "they told him that they are ready to offer him gormah-lon as his wife, and he should prepare for her.",
+      "kpe": "di mò zinâida ma gɛɛ da kɛ náa pai gɔma-loŋ̂ see m̀î a ǹîa, a kɛ ti é gbété maa mɛni ma."
+    },
+    {
+      "en": "he prepared himself well.",
+      "kpe": "e gbɛtɛ kpɔ a lɛlɛɛ."
+    },
+    {
+      "en": "when time came ziniaida called the elders to his house.",
+      "kpe": "tãi sereɛi zinâida e nɔi-ɓlai tòli ŋɔ-pɛrɛi la."
+    },
+    {
+      "en": "so garmah-lon father called the elders attention and said to them 'i love zinaida so much, from today's date i am offering him my daughter gormah-lon as his wife.'",
+      "kpe": "nya ɓe gɔma-loŋ ǹâŋ e nûai woli tɔɔ, e mò dîa, e zinâida wɛli a dama a kɛ ti di gɔlɔŋ a naa kɛ́ ńoŋ nɛnii gɔma-loŋ kɛî'm̀î a nîa."
+    },
+    {
+      "en": "all the people were happy for gormah-lon.",
+      "kpe": "nûai kélee lii e nèɛ gɔma-loŋ mɛni ma."
+    },
+    {
+      "en": "the chief did it and zinaida accepted her and he gave her white kola nut.",
+      "kpe": "gɔma-loŋ ǹâŋ e zòŋ a ǹyee, e tɛ̀ɛ galôn pɔ a gɛɛ e dɛɛ zinâida pɔ. galôŋ e gɛ́ ti, zinâida e ǹŷee sèe mu a sɛŋ-kole."
+    },
+    {
+      "en": "after that he put a gown on the father-in-law and turned around and clothed the mother-in-law.",
+      "kpe": "naa pôlu ma, e seɣe tɔ̀ɔ mɔlɔ-nuui kɔŋ̂ ma, e tìnaŋ e seɣe ƴ̀iri nyûara nuui ma."
+    },
+    {
+      "en": "he made marriage feast with two goats, thirteen chickens, and drinks.",
+      "kpe": "e nɛni tɛɛ kuu kɛ̀ a ɓoli feerɛ, tɛ́ɛ puu-kao saaɓa e bɛlɛ la kpele-sãa dia."
+    },
+    {
+      "en": "he told his father-in-law and mother-in-law to have confidence in him and they will live in a better life together.",
+      "kpe": "e mò mɔ̀lɔ da ǹyuâra ma, di dikili kɛ́ ma, da dia ni da pai tûa-laa lɛlɛɛ kɛi."
+    },
+    {
+      "en": "this is how (zinaida) he married his wife.",
+      "kpe": "bere ŋi ɓe e ŋɔnɛnii kùla la."
+    },
+    {
+      "en": "kebbeh engaged gbango and told her that they will pay her dowry.",
+      "kpe": "kɛâpɛɛ e gbâŋo kɔri-kao làa e nɛ̀ ma a gɛɛ da pai ma a-sɛŋ kɔlɛi."
+    },
+    {
+      "en": "she went and told her father and mother.",
+      "kpe": "e li a mõ'nâŋ da'nee dîa."
+    },
+    {
+      "en": "kerkula and mrs kwitta agreed to it.",
+      "kpe": "náâ-kula da ǹée-kwiita di fàa ma."
+    },
+    {
+      "en": "it did not stay long before ma kebbeh went to ask about the engagement.",
+      "kpe": "ńaa fé nɛ̂muɛ ni, ne-kɛâpɛɛ kɛli gɔri-kaoi naa mare kɛi."
+    },
+    {
+      "en": "they told her that they are agreed.",
+      "kpe": "di mòmâ, di faaî."
+    },
+    {
+      "en": "so the engagement is still standing.",
+      "kpe": "a kɛni gɔrii-kaoi ka-a vulu."
+    },
+    {
+      "en": "so the engagement is still acceptable.",
+      "kpe": "a kɛni gɔrii-kaoi ka-a vulu."
+    },
+    {
+      "en": "she showed them when time when to pay gbango's dowry.",
+      "kpe": "e kuu lɛ̀ dia tãi da pai gbaŋo ma-sɛŋ kɔlɛî la."
+    },
+    {
+      "en": "when the time reached for mr. kollie meling and ma kebbeh went to pay gbango's dowry.",
+      "kpe": "tãi seɣeɛi naŋ-miñiŋ, da ne-kɛapɛɛ̂ diì gbaŋo ma-sɛŋ kɔlɛĩ."
+    },
+    {
+      "en": "they were happy.",
+      "kpe": "di lii è nɛ̀ɛ."
+    },
+    {
+      "en": "so they called the elders to come to the marriage feast.",
+      "kpe": "nya ɓe e nɔi-belai tòli a gɛɛ di pá nènii tɛɛ-kuui su."
+    },
+    {
+      "en": "when they came, kollie meling spread down the mat, he gave the leopard tooth, the chimpanzee(baboon) tooth, he put a gown on his father-in-law, kerkula, and he tied lappas on his mother-in-law.",
+      "kpe": "nûai p̀aî, kɔli-mẽnîŋ e zaai pɔ̀ɔŋ, e gɔ̂li-nyîŋ da golo-nyìŋ ge, yôkpo tòo mɔlɔ kɛkula kɔŋ ma, e seɣe ɣiri ǹyûara mâ."
+    },
+    {
+      "en": "besides those things, they paid a hundred and sixty dollars as the dowry.",
+      "kpe": "naa pôlu ma, di nɛni maa-sɛŋ kɔlɛ̀ a pôŋ buu-naaŋ."
+    },
+    {
+      "en": "next, they made a big feast.",
+      "kpe": "di t̀inaŋ di kuu kpɛɛ-pôlu kɛ́."
+    },
+    {
+      "en": "the people rejoiced.",
+      "kpe": "nûai di lii-nɛɛ kûla."
+    },
+    {
+      "en": "all the people thanked them and went home.",
+      "kpe": "nùai kelee di di sɛɣɛi fè, di li pôlu dipɔ naa-ŋa."
+    },
+    {
+      "en": "gbango will remain in the marriage home, and do all the work women can do, until she gets old and die.",
+      "kpe": "gban̂ŋo a pai kɛi nyûara-perei su, gɛ́ nɛnii kɛ kolo kélee a pori gɛi, kɛ, e lɛɛ la zu é pɔlɔ é saa."
+    },
+    {
+      "en": "also, mr meling will take care of her as he does for the other women.",
+      "kpe": "akɛ ti náŋ-mîniŋ a pai zoniî yê berei a nɛ́yaai nyii-ŋa soniî la."
+    },
+    {
+      "en": "he is stealing it.",
+      "kpe": "a ŋ̀umâi."
+    },
+    {
+      "en": "he is making steal.",
+      "kpe": "a ŋúma kɛ̂i."
+    },
+    {
+      "en": "do it well.",
+      "kpe": "kɛ́ à ǹɛ́lɛɛ."
+    },
+    {
+      "en": "it is good.",
+      "kpe": "gaa à ǹɛ́lɛɛ."
+    },
+    {
+      "en": "it was good.",
+      "kpe": "è kɛ̀ à ǹɛ́lɛɛ."
+    },
+    {
+      "en": "this shirt is pretty like that one.",
+      "kpe": "zeɣw ŋí ǹɛ́lɛɛ̂i yɛ̂ɛ nyiti."
+    },
+    {
+      "en": "i don't see the way you do.",
+      "kpe": "fa sɛŋ kâa yɛ̂ɛ berei ya gàa lai."
+    },
+    {
+      "en": "some houses.",
+      "kpe": "bɛrɛ ta."
+    },
+    {
+      "en": "four chickens.",
+      "kpe": "tɛ́ɛ naaŋ."
+    },
+    {
+      "en": "how much?",
+      "kpe": "yɛɛlu ɓe?"
+    },
+    {
+      "en": "how many are there?",
+      "kpe": "yɛɛlu kàa naa?"
+    },
+    {
+      "en": "when you believe that you are going to have a baby, go to the clinic.",
+      "kpe": "ya gɔlɔŋ a gɛɛ nuu-kpune mɛni a pelaŋ ya li zale-pɛrɛ loŋ la."
+    },
+    {
+      "en": "the doctor can tell you how to take care of yourself.",
+      "kpe": "datai a pɔri néi ya berei ya pɛri ikpiŋ imaa-mɛni kɛi la."
+    },
+    {
+      "en": "plan for your baby's arrival.",
+      "kpe": "da berei ya pɔri noloŋ ŋɔsãai mɛni kpɛtɛi la."
+    },
+    {
+      "en": "take care of your baby.",
+      "kpe": "da berei ya pɔri noloŋ maa mɛni kȧi la."
+    },
+    {
+      "en": "when you are pregnant, eat proper foods.",
+      "kpe": "nuu-kpune mɛni a kɛ ɓia mii-sɛŋ sãŋa kalɛɛ mii."
+    },
+    {
+      "en": "when you are pregnant, rest and sleep well.",
+      "kpe": "nuu-kpune mɛni a kɛ ɓia kɛ ifii-tɔɔi i kɛ nyii a nɛlɛɛ."
+    },
+    {
+      "en": "when you are pregnant, do your house work as usual",
+      "kpe": "nuu-kpune mɛni a kɛ ɓia kɛ ipɛrɛi mu tii kɛi yɛɛ bereɛi ya gɛ lai."
+    },
+    {
+      "en": "when you are pregnant, bath your body every day.",
+      "kpe": "nuu-kpune mɛni a kɛ ɓia i waa a ɣeke kelee."
+    },
+    {
+      "en": "when you are pregnant, see your doctor if you are ill.",
+      "kpe": "nuu-kpune mɛni a kɛ ɓia ikɛlɛi a a kɛ a bonoɔ idatai kaa."
+    },
+    {
+      "en": "do not lift heavy loads.",
+      "kpe": "ife sɛŋ wiɛɛ nu-siɣee."
+    },
+    {
+      "en": "do not carry heavy water pots on your head.",
+      "kpe": "ife ya sɛŋ-folo wiɛɛ iŋuã."
+    },
+    {
+      "en": "do not work when you feel too tired.",
+      "kpe": "ife tii kɛ kfii a kɛ kpɛɛi a damaa."
+    },
+    {
+      "en": "if you will be delivered at home: have your hut clean.",
+      "kpe": "ya kɛ pai nàái yɛɛi ipɔnaa: iperɛi mu kpɛtɛ a nɛlɛɛ."
+    },
+    {
+      "en": "if you will be delivered at home: wash all your blankets and put them in the sun.",
+      "kpe": "ya kɛ pai nàái yɛɛi ipɔnaa: ilaa-seɣe-ŋai kelee waa i di pu voloi ŋa."
+    },
+    {
+      "en": "if you will be delivered at home: have ready clean clothes for the baby.",
+      "kpe": "ya kɛ pai nàái yɛɛi ipɔnaa: noloŋ ŋɔsãai da nɔseɣe-ŋai kpɛtɛ a nɛlɛɛ."
+    },
+    {
+      "en": "baby food, water and eating utensils must be kept clean.",
+      "kpe": "noloŋ ŋɔmii-sãai, ŋɔkpele yai da naa-mii saa-folo-ŋai kpɛtɛ a tai kelee."
+    },
+    {
+      "en": "the baby should have his own eating utensils.",
+      "kpe": "noloŋ laa-mii sɛŋ-folo di kɛ a bere tie."
+    },
+    {
+      "en": "always wash your hands before you feed the baby.",
+      "kpe": "iyee ŋa waa a tai kele i lɛɛ pa noloŋ kɔi."
+    },
+    {
+      "en": "after selecting their farm site, in the middle of the dry season, farmers brush their land",
+      "kpe": "da nâa kpɛ̀ɛ a dí kpalaŋ ŋa tii kɛ́ lɔɔi su káa vólo laa-ɓóɔɔi sû, díi kɛ́ ɓalai da dí tíi ɓò."
+    },
+    {
+      "en": "this means that they cut out the undergrowth.",
+      "kpe": "nyíŋi su-kulâi ɓa a gee di dilɔɔi ɓó."
+    },
+    {
+      "en": "then they leave the brush until it is dry.",
+      "kpe": "a ké ti da ɲɛɛ naa e lɛ́ɛ la zu e kpála."
+    },
+    {
+      "en": "when it is dry they burn it.",
+      "kpe": "à nâa kpála dí géreŋ."
+    },
+    {
+      "en": "near the end of the dry season, they plant the rice seed and let it grow.",
+      "kpe": "da mɔlɔŋ sî a vólo-laa ɓóɔɔi kpɛɛ ŋa a gɛɛ e kpɛ́tɛ a ǹɛ́lɛɛ."
+    },
+    {
+      "en": "during the rainy season, the rice grains will appear on the plants.",
+      "kpe": "zama yâ tãi, mɔlɔŋ a kûla zu é ɓɔɔlɔ a ɲɛ́lɛɛ."
+    },
+    {
+      "en": "at this time, small children watch the fields and scare the birds away.",
+      "kpe": "tã̂i ŋí sû, nîa-pɛlɛɛ-ŋai da ɲɔnii kpɛ̂ mɔlɔŋ ma."
+    },
+    {
+      "en": "some people put up nets to catch the birds.",
+      "kpe": "nùai da ŋaa da diɣaŋ pîli a gɛɛ è ŋɔnii sóŋ."
+    },
+    {
+      "en": "also, the farmers must weed their fields at this time.",
+      "kpe": "gbáláŋ ŋa tii-kɛ ɓelai da di kálai kûla mɔlɔŋ su a tãi ŋí."
+    },
+    {
+      "en": "when the dry season comes, the rice will ripen and work crews will go from farm to farm harvesting rice and drinking palm wine.",
+      "kpe": "vóloi laa a ɓò gɛni, mɔlɔŋ aâ nâa mɔ̀, gúu ŋâa da lî gbâlaŋ  ŋai ŋá mɔlɔŋ têei dikɛ kéle lɔ̂ɔ kpêle."
+    },
+    {
+      "en": "if you are pregnant, you should go to the clinic.",
+      "kpe": "a kɛ í koo kaa yâ, maa-ɲɛɛ̂i, i li zale-pɛrɛi la."
+    },
+    {
+      "en": "every clinic has a special day for pregnant women.",
+      "kpe": "sale pɛ̂rɛ kelee mu, koo nîa li tãi kaa naa ma."
+    },
+    {
+      "en": "remember to eat plenty of good food, especially fish or meat, greens, and fruit.",
+      "kpe": "gɔ́lɔŋ a gɛ́ɛ fɛ̂ɛ í mii-sɛ̂ŋ lɛ́lɛɛ tama mii, ŋʋŋ kpîŋ ɓa nyɛ̃ɛ kpaa sua, tumalâa da wúru ɓâ."
+    },
+    {
+      "en": "it will keep you healthy and give you a strong, baby.",
+      "kpe": "nyíŋi a pɔri ma e wala-wâla-laa tɛɛ ípɔ é lóŋ kponôi kpanaŋɔɔ tɛɛ i pɔ."
+    },
+    {
+      "en": "rest every day so you do not get too tired.",
+      "kpe": "ifii- tɔɔ a ɣele kelee nyii pâi gɛ̂i í fii fé kɛ̀ɛ a ŋánaa."
+    },
+    {
+      "en": "do not lift heavy loads.",
+      "kpe": "ifé tĩɛ (sɛŋ) wìyɛɛ siɣe."
+    },
+    {
+      "en": "this baby is too fine.",
+      "kpe": "nôloŋ ŋí lɛ́lɛ̂i kpɔ a ŋanaa."
+    },
+    {
+      "en": "whenever anybody sees the baby, they want to hold him.",
+      "kpe": "tãi kele nùu à nôloŋ ŋí kàa lai,da soŋ wɛ̂li a zɔŋ."
+    },
+    {
+      "en": "he has fine skin and fine hair.",
+      "kpe": "gɔlɔ lɛ́lɛ̂i ma. ŋuŋ-lîya lɛ́lɛɛ ŋɔ́nɔ ŋùa."
+    },
+    {
+      "en": "his eyes are clean.",
+      "kpe": "ŋɛ́i-gao lɛ́lɛɛ ŋɔ́nɔ"
+    },
+    {
+      "en": "he is strong and fat and happy.",
+      "kpe": "gbonôi kpanàŋɔ̀i, gɛ́tɛɛ,  níí nɛ̃ɛ."
+    },
+    {
+      "en": "when he gets bigger, he will work hard and provide good support for his family.",
+      "kpe": "à kɛ a kɛtɛ, a pai tíi kɛ̂i a ɡbananɔɔ a gɛ́ɛ é  kpɔŋ mâa  tɛɛ  ŋɔ-nûai pɔ."
+    },
+    {
+      "en": "what can make this baby fine so?",
+      "kpe": "lé ɓé a nôloŋ ŋí kɛ̀ é lɛ́lɛ tí?"
+    },
+    {
+      "en": "his mother gives him plenty of good food.",
+      "kpe": "ńee a mii-sɛŋ lɛ́lɛe támaa tɛɛ bɔ́."
+    },
+    {
+      "en": "this is flumo.",
+      "kpe": "fulomo káa ŋi."
+    },
+    {
+      "en": "he crashed his motorbike because he was going too fast.",
+      "kpe": "é tòo à ŋɔsoo-kɔlii, kpɛni fêi è kɛ̀ kîrɛ siɣêi a ŋánaa."
+    },
+    {
+      "en": "he has a cut on his head and a broken arm.",
+      "kpe": "è tòo é ŋwãna ŋuŋ ma é m̀óoŋ ɣale."
+    },
+    {
+      "en": "fortunately, someone is taking him to the hospital.",
+      "kpe": "è kɛ̀ kpɔ nɔ tí, núu da é ziɣɛ é li la zale-pɛrɛi la."
+    },
+    {
+      "en": "the doctor will set his arm and stitch his cut.",
+      "kpe": "gwii-zooi a pâi nyée seêi gîe ŋa e tela ŋɔpalai sɔ́lɔ  ŋuŋ ma."
+    },
+    {
+      "en": "then he will have to stay in bed and rest for a while.",
+      "kpe": "gɛni, a pâi lɛɛ̂i naa  gbíŋ ŋa a gɛ́ɛ e vii tɔɔ a kuro."
+    },
+    {
+      "en": "baby health",
+      "kpe": "gwatalai ŋɔkɔlɔ ponoi."
+    },
+    {
+      "en": "what is the baby's name?",
+      "kpe": "noloŋ láa ɓa gbɛɛ?"
+    },
+    {
+      "en": "when was he born?",
+      "kpe": "yɛlɛ ɓe di zɔlɔ bo la?"
+    },
+    {
+      "en": "i am going to weigh the baby.",
+      "kpe": "ŋa lii noloŋ kɔɔnii keei ŋa."
+    },
+    {
+      "en": "your baby is healthy.",
+      "kpe": "iloloŋ kaa kɔlɛi?"
+    },
+    {
+      "en": "your baby is sick.",
+      "kpe": "iloloŋ da-loŋ lɛlɛi saa."
+    },
+    {
+      "en": "your baby is better today.",
+      "kpe": "ilonoŋ a gɛ́ kɔlɛi a tãi su-koya kɛɛ lɛŋ?"
+    },
+    {
+      "en": "how long has your baby been sick?",
+      "kpe": "gɔlɔ e kɛ a vãa ma?"
+    },
+    {
+      "en": "has his body been hot? (fever)",
+      "kpe": "kɔlɔ-fela kɔlɔ faa-maa?"
+    },
+    {
+      "en": "does he eat well?",
+      "kpe": "a ǹá-mii a nalɛɛ?"
+    },
+    {
+      "en": "does he vomit after eating?",
+      "kpe": "a ǹá-mii a gula"
+    },
+    {
+      "en": "does he sleep well?",
+      "kpe": "a nyii a nɛlɛɛ?"
+    },
+    {
+      "en": "does he cry a great deal?",
+      "kpe": "a wɔlɔ a damaa?"
+    },
+    {
+      "en": "does he cough?",
+      "kpe": "a tɔ̃lɛ̃?"
+    },
+    {
+      "en": "does he have runny stomach?",
+      "kpe": "goi a kpoloŋ?"
+    },
+    {
+      "en": "do you give the baby boiled water?",
+      "kpe": "ya yà ɣilɛɛ tɛɛ noloŋ pɔ?"
+    },
+    {
+      "en": "take your baby to the clinic.",
+      "kpe": "li a iloloŋ zale-pɛrɛi la."
+    },
+    {
+      "en": "do not lose the baby's card.",
+      "kpe": "ife noloŋ ŋɔkáai kpaa ŋɔkɔki laŋ."
+    },
+    {
+      "en": "take the card with you to the clinic.",
+      "kpe": "ya kɛ lii zale-pɛrɛi la li a gɔlɔi."
+    },
+    {
+      "en": "babies under the six months of age do not need any other food than milk, preferably breast milk.",
+      "kpe": "loloŋ nyii ve nii ɣaloŋ lɔɔlu-mɛi-da kɛ... nii maa fe nɛɛ ni di seŋ kelee tɛɛ ŋini-ya. nee ŋini-ya ɓe nɛlɛi e tɛɛ ŋini-ya kelee ma."
+    },
+    {
+      "en": "to prepare powdered milk for your baby:",
+      "kpe": "ya kɛ nuŋa-nini-ya fũã kpɛtɛi iloloŋ mɛmi ma:"
+    },
+    {
+      "en": "boil water, then let it stand until it is cool.",
+      "kpe": "nyai nɛŋ, nɛɛ naa e laɣe ŋini-ya fũãi gɔpu naaŋ su i zumo a gie."
+    },
+    {
+      "en": "mix one up of the milk powdered and four cups of the warm water.",
+      "kpe": "ife nɛɛ naa noloŋ fe ŋini-ya fũãi da mii."
+    },
+    {
+      "en": "give the baby one quarter of this tablet, three times a day.",
+      "kpe": "zale kanei ŋi su-tee a gbua naaŋ, gbua saaɓa tɛɛ bɔ folo tɛnɛ yee mu."
+    },
+    {
+      "en": "in the morning when you wake up, at noon..at night before you go to bed.",
+      "kpe": "ya i ŋɛi la ɓo a ɣele waa gbua tɔnɔ. folo a tɛ ŋuŋ ma gbua tɔnɔ. kpini a pɛlɛ ya kɛ pai laai gbua tɔnɔ."
+    },
+    {
+      "en": "smallpox is a dangerous disease.",
+      "kpe": "soo kaa a kɔlɔ-fela nyɔmɔɔ."
+    },
+    {
+      "en": "it can spoil your skin.",
+      "kpe": "a pɔri ikɔlɔ karai."
+    },
+    {
+      "en": "it can make you blind or deaf.",
+      "kpe": "a pɔri iŋɛi pui kpaa e iwoli tiniŋ."
+    },
+    {
+      "en": "it may even kill you.",
+      "kpe": "ɣele da e i paa maŋ."
+    },
+    {
+      "en": "everyone should be vaccinated.",
+      "kpe": "nuu kelee e makii siɣe."
+    },
+    {
+      "en": "young people and old people, pregnant women and newborn babies, all should be vaccinated.",
+      "kpe": "ǹúu tɔɔ-nai da ǹúu pɔlɔ-ŋai, koo-nia-na da kwatala-na di kelee di makii siɣe."
+    },
+    {
+      "en": "do not be afraid of a vaccination.",
+      "kpe": "ife yau makii ma."
+    },
+    {
+      "en": "this is the way we kpelle build houses in our region. i will explain it to you",
+      "kpe": "berei sîi ŋí ɓe kwa pɛrɛ tɔɔ la ku kpɛlɛɛ taai su,ŋa pâi ŋá lɛ̂i yâ."
+    },
+    {
+      "en": "in old times, people, when you got married, helped you go to the bush to cut sticks and bring them to town.",
+      "kpe": "wɔ́lɔ-wɔlɔ tí su,nûa, a kɛ ɓa nɛnî kula, da kpɔ̂ŋ yâ dí lí nɔɔi sû a gɛ́ɛ dí wuru tee di pa la daai su."
+    },
+    {
+      "en": "after bringing them to town, all the people help you build a house.",
+      "kpe": "da nâa kpɛɛ pâi a wúrui daai sû, ǹúui kelee da kpɔ̂ŋ yâ di pɛrɛ tɔnɔ tɔɔ."
+    },
+    {
+      "en": "after tying the sticks with rope and arranging them, the roof is fixed.",
+      "kpe": "da nâa kpɛɛ ŋúruii ɣirîi a ɣɛli gîe ma, gɛni daâ nâa kpɛɛ náa tɛ̂i ma."
+    },
+    {
+      "en": "they cut the palm fronds and put them on.",
+      "kpe": "dia dou laai têe dí bú gîe ma."
+    },
+    {
+      "en": "the main part of the house is made of camwood or piassava palm wood.",
+      "kpe": "bɛ́rɛi gbanaŋ sɛŋ ɓa wúru kpaa-maŋ kpalo"
+    },
+    {
+      "en": "then you tell the people to help you daub.",
+      "kpe": "a kɛ tí, í mó nûai dîa a gɛɛ dí kpɔŋ yâ ká bɛ́rɛi sɔɔ."
+    },
+    {
+      "en": "after it gets dry, your wives work hard rubbing it.",
+      "kpe": "a nâa kpɛɛ a kpalaa, ínãyâai dí bɛ́rɛi síya."
+    },
+    {
+      "en": "after it gets dry, your wife works hard rubbing it.",
+      "kpe": "a nâa kpɛɛ a kpalaa, ínɛnîi dí bɛ́rɛi síya."
+    },
+    {
+      "en": "you put in the door. then you go inside and make a sacrifice.",
+      "kpe": "í gbôŋ too.  a  kɛ tí, ílɔ bɛ́rɛi mu í sâla kula."
+    },
+    {
+      "en": "there are two ways to get around in kpelle country: feet and motor vehicles (money buses or taxis).",
+      "kpe": "pere sîi feerɛ nɔ́ ɓe naa núu a tɛ̂ɛ la gɛ́ lî kpɛlɛɛ lɔi sû:íkɔ́ɔ ŋa kpaa-maŋ keleŋ su (keleŋ-ŋaa)"
+    },
+    {
+      "en": "main centers like gbarnga and kakata have parking stations where taxis and money buses wait for passengers.",
+      "kpe": "kwaa mâ kɛɛ yɛ̂ gbaŋ-ŋa da kákà-taa ɓɛi keleŋ ŋaa tɔɔ̂i naa  dí kɛ sia ɓêlaa maa kpɛ̂ŋ."
+    },
+    {
+      "en": "if you are in one of these centers you will go to a parking station to arrange for transport, otherwise you stand along the highway and roads, waiting for a vehicle to pass your way.",
+      "kpe": "a kɛ̀ í kaa gwaa ŋai ŋi dɔnɔ ma ya pâi liî ɓɛi géleŋ ŋai da tɔɔ̂ŋ naai a grɛ́ɛ ka mɛnɨ kpɛtɛɛ kɛ í siai mɛni ma,a wala kɛ tí ya pâi kɛ̂i tɔɔ̂ŋ berei kɔlɛ í kɛ geleŋ maa kpɛ̂ŋ nyii pâi tɛɛ̂i a í pɔnaa pêrei."
+    },
+    {
+      "en": "the prices for taxis and money buses are set by the government.",
+      "kpe": "gɔ́mɛtii ɓé a géleŋ felafei lɛ̂."
+    },
+    {
+      "en": "although you may often hear arguments about charges for children, additional bundles and loads.",
+      "kpe": "yele da ya pâi  sia too wôo mɛnii é pîlaŋ géleŋ fela-feei mâ nîa pɛlɛi da kpîri  ŋaa mɛni ma."
+    },
+    {
+      "en": "a money bus consists of a pickup truck with 2 wooden benches along the sides and a canvas top.",
+      "kpe": "bɔ̂si keleŋ nyii  géleŋ wulâŋ-ŋa téɛɛi é kpɔŋ  see sɛ̂ŋ kóyâa feerɛ da wuru gãla  laa tɛɛ ma."
+    },
+    {
+      "en": "a money bus consists of a pickup truck with 2 wooden benches along the sides and a canvas top.",
+      "kpe": "zàa-kãla keleŋ nyii  géleŋ wulâŋ-ŋa téɛɛi é kpɔŋ  see sɛ̂ŋ kóyâa feerɛ da wuru gãla  laa tɛɛ ma."
+    },
+    {
+      "en": "as many as 20 people may be squeezed into one, along with bundles, suitcases, animals, etc. in addition to a driver, there is a car boy who signals for passengers, collects fares, lifts loads, etc.",
+      "kpe": "berei maŋ núu kɛɛ yɛ̂ núu buu-feerɛi(20) da pâi kɛ̂i la a dí fɔ̃anaa la dɔnɔ sui, é pɛlɛ la dí kpîri ŋai dîa, dí seɣe kãla ŋai, dí taa tûlɛ ŋai da nyii kélee pâi  kɛ̂i naai é pɛlɛ géleŋ sia nûui mâ, da géleŋ téniŋ tɔɔ nuui nyii  a kɛ̂ nûa tôlii géleŋ mai gɛ́ géleŋ felafei soŋ di yêi, gɛ́ gbîrii pîli géleŋ su, da dakpɛni ŋaa"
+    },
+    {
+      "en": "he is often considered to be less than human by the drivers, at least this is how the apprenticeship of these would be drivers often seems.",
+      "kpe": "géleŋ sia nûui a giɣe nɔ́ a núu kpɛni a gɛɛ gáa nɔ́ tíi kɛ̂i a gɛɛ é sɛŋ maa kɔ́rii. bere nɔ ɓe géleŋ sia ɓelai da gaa la."
+    },
+    {
+      "en": "during the dry season, these trucks are dusty; during the rainy season they may get stuck in mud (passengers are then expected to help.",
+      "kpe": "vɵ̌lo láa ɓo tãi, géleŋ kpaya-kpayai da kɛ̂ a dí liɓiɛɛ, zama yâ tãi da pɔ̂ri kânaŋ-nii  bârai su (diai  pâi kɛ̂i géleŋ tí sui dí kili a pâi kɛ̂i dîa a gɛɛ di kpɔŋ dia."
+    },
+    {
+      "en": "monrovia is on the coast of the atlantic ocean",
+      "kpe": "dukɔ̂ɔ káa you kɔlɛ"
+    },
+    {
+      "en": "liberia's capital city is monrovia.",
+      "kpe": "laibía ŋɔtaa lêei ɓa dɔkɔ̂ɔ."
+    },
+    {
+      "en": "sierra leone is north of liberia; ivory coast is east of liberia",
+      "kpe": "sɛlalɔŋ káa laibîa koo teneŋ ma, âfelekô kɛ́ ɓo laibîa volo seɣêi pere."
+    },
+    {
+      "en": "there are mountains in lofa county (the wologisi) and in nimba county (nimba mountains).",
+      "kpe": "yée támaa kaa dúã lɔii su (yɛ̂ɛ wologisi)gɛ ni da kɛ ɓo gîo lɔii  su (niŋba yeei)"
+    },
+    {
+      "en": "the kpelle live in the center of liberia, between the st. paul and st. john rivers.",
+      "kpe": "gbɛlɛɛ ŋai dí kaa laibîa samai, siŋ pɔ̂ɔ da siŋ zɔ̂ɔŋ ya leei ioai."
+    },
+    {
+      "en": "the big kpelle chiefdoms are: jorquellie, zonta, sanoyea, kpaai.",
+      "kpe": "gbɛlɛɛ lɔi kpiniŋ kɛ́tɛ ŋai ɓa zɔkɔlɛ, zóo-taa, sanɔ̂yee da kpaâi."
+    },
+    {
+      "en": "most kpelle used to be farmers.",
+      "kpe": "kpɛlɛɛ ŋaa tama dí kɛ̀ a kpâlaŋ ŋa tii kɛ́ ɓelaa."
+    },
+    {
+      "en": "now, many are rubber workers at firestone and some work at bong mines.",
+      "kpe": "lonii ma, dí tamaa ɣêle  dí kaa lɔ̂ɓa tii kɛ̂i faya-tûŋ, da ŋaa dí kɛ̀ ɓo bɔ̃ŋ yeei ma."
+    },
+    {
+      "en": "there are 6 big rivers with waterfalls.",
+      "kpe": "ya lêe lɔɔlu-mɛida (6) kaa nyêi da súluŋ ŋaa."
+    },
+    {
+      "en": "liberia has forests, swamps and savannah.",
+      "kpe": "lɔɔ, pâra da wolâa kaa laibîa yêi."
+    },
+    {
+      "en": "listen while your tutor reads it.",
+      "kpe": "í wóli tɔɔ ǹúui ma nɛ̂i yâi a gɛ́ɛ é nóno"
+    },
+    {
+      "en": "do not read this text.",
+      "kpe": "ífe ŋorɛ̂ɛ wooi ŋí lono."
+    },
+    {
+      "en": "then have him ask you the questions.",
+      "kpe": "gɛni  gɛ́ é i marê kɛ."
+    },
+    {
+      "en": "if necessary, have him read it 2 or 3 times.",
+      "kpe": "a pɔ̂ri kpîŋ nónôi gíyêi feerɛ kpaa maŋ saaɓa."
+    },
+    {
+      "en": "he will buy fish for fifty cents.",
+      "kpe": "a pâi ŋyɛ̃́ɛ yái a sêleŋ feerɛ nɛ̃i."
+    },
+    {
+      "en": "agree to go along with him on his farm.",
+      "kpe": "fáa káa li ŋɔ-kpâlaŋ ŋa."
+    },
+    {
+      "en": "there is twenty cents greens, twenty five cents banana  and also fifty cents rice.",
+      "kpe": "sêleŋ tuma-laa kaa ma, sêleŋ fɔŋ gôi kaa ma maŋ da sêleŋ feerɛ nɛ́i mɔlɔŋ-kau."
+    },
+    {
+      "en": "everything price is $1:45 cents",
+      "kpe": "gélee sɔ̃ɔ káa a sêleŋ lɔ́ɔlu mɛi feerɛ fɔ́ŋ. a kɛ̀ tí, a pâi nao yîlii."
+    },
+    {
+      "en": "the soup will come  and i will eat it today.",
+      "kpe": "naoi a pai pâi nyaŋ ŋa  pâi mìi sâa."
+    },
+    {
+      "en": "fahn is in gbatala along with  his two sisters including his younger sibling.",
+      "kpe": "fãa káa gbátâla-la da  záa-ɓɔ̂lɔ nɛni feerɛi é pɛlɛ nêɣe ma."
+    },
+    {
+      "en": "his father is not alive.",
+      "kpe": "nâŋ fé seêŋ ni."
+    },
+    {
+      "en": "home ownership",
+      "kpe": "núu kɛ̂i kɛ́ɛ ma."
+    },
+    {
+      "en": "home ownership is both very important and very difficult.",
+      "kpe": "núu kɛ̂i kɛɛ ma kaa gíyêi nɛ́lɛ̂i kɛrɛ gbanaŋɔ̂ɔi."
+    },
+    {
+      "en": "in the city areas many families rent their homes from landlords, although most village homes are owner occupied.",
+      "kpe": "daa lêe ŋai sû, nuu tamaa da pɛ́rɛ sêɣaŋ soŋ nɔi namui yêi, berei maŋ diai gbanâŋ ŋai lai da kɛ̂ la dí kpɔɔi pɛ̂rɛ ŋaa mui."
+    },
+    {
+      "en": "when you go into a new place and are looking for a place to rent, it is advisable to get a feel for prevailing rents.",
+      "kpe": "a kɛ ya lì kwaa nina ma nyaŋ íkaa  kwaa mâ kɔ́rii a gɛ́ɛ i kɛ naa i kɛ zɔ̃ɔ kpɛ̂ɛ nɛ́lɛ̂i gápâi é kɛ iyêi gwaai ti ma mɛni ma."
+    },
+    {
+      "en": "you may have to pay more than your liberian counterparts, but you really shouldn't pay so much that you, in effect, raise rents for everyone.",
+      "kpe": "ya pɔ̂ri kâpa tamaa  kpɛɛ̂i é tɛɛ i ɓarâŋ laibia nuui ma, kɛrɛ,maa fe nɛɛŋ ni i kâpa kɛɛ ti kpɛɛ, ɓa gɛ ti gɛni ya pâi  gɛ̂i  zɔ̃ɔ e tɛ nuui kelee mɛni ma."
+    },
+    {
+      "en": "many home owners do not live in their best homes. these are rented to others as a source of further income.",
+      "kpe": "bɛ́rɛ nàŋ ɓelaai dámaa ɣêle dí faa nyîi dí kpɔɔi pɛrɛi ŋai mu. dí kaa pɛ́rɛ da kpɛni sɔ̃ɔ kpɛɛ̂i a gɛɛ nɔ́ di kâpa tamaa sɔlɔ ɓó."
+    },
+    {
+      "en": "as you become familiar with a given area, you will notice a large number of partially completed buildings.",
+      "kpe": "a kɛ ɓa kwaa da ma maa kpɛ̂ɛ kpɔ a nɛ́lɛɛ, ya pâi gɔ́lɔŋ nîi a gɛ́ɛ bɛ́rɛi da ŋaa kaa naa dí fe nii kpɛɛŋ ni ma."
+    },
+    {
+      "en": "—people will put up as much of a house as they have money for and continue to do so until it is finally finished. this task may take several years.",
+      "kpe": "nûa da pâi pɛlɛ̂i pɛ́rɛ tamaa tɔɔ̂i tãi ma kâpa kaa la di yée ŋai é lɛɛ la zu dí gélee kpɛɛ. díi ŋí a pɔ̂ri kóraŋ tamaa siɣêi."
+    },
+    {
+      "en": "when kpelle visit each other they often exchange gifts.",
+      "kpe": "a kɛ kpɛlɛɛ ŋaa da dí kîe niŋ naa kaa, da samasɛ̂ŋ tɛ̀ɛ dí kîe nìŋ pɔ́."
+    },
+    {
+      "en": "this is because visits are usually exchanged between family members who live far apart and because generally one is coming from a city to the village (or vice versa).",
+      "kpe": "nyiŋí a kɛ̂ kpɛni fêi naa-kaa kɛ́ɛ kaa a sɛŋ maa faleŋɔɔ nya ɓa íkaa yɔ́ɔi nyii gáa kwaa koyâa mai a kûla daa lêei sû é lí gbanâŋ la kpaa maŋ (gáa nyée veerɛ mɛi)."
+    },
+    {
+      "en": "the villager will usually bring a chicken or some fruit or palm wine.",
+      "kpe": "gbanâǹ la nuui tí a pai pâi a tɛ́ɛ kpaa maŋ wúru ɓâ naa kpaa maŋ kéle lɔ̂ɔ."
+    },
+    {
+      "en": "the city person will usually bring cloth or a food item from a store or beer.",
+      "kpe": "daa lêei su nuui a pâ a seɣe kpaa maŋ mii sãa kpaa maŋ kwíi lɔ̂ɔ."
+    },
+    {
+      "en": "visiting friends in town is relatively informal and not prearranged.",
+      "kpe": "daa lêei su naa kaa kɛ́ɛi kaa nɔ a gula a dia nâa kaa va kɛ̂ a mɛni kpɛtɛɛ."
+    },
+    {
+      "en": "if men are visiting they may drink beer or palm wine together.",
+      "kpe": "a kɛ sinâa da kɛ naa kaa kêi, da kwíi lɔ̂ɔ kpèle kpaa maŋ kéle lɔ̂ɔ gîe ma."
+    },
+    {
+      "en": "visitors expect to be offered water or something similar to drink.",
+      "kpe": "naa kaa kɛ́ ɓêlaai zɛŋ dá ŋɔ́lîi nya ɓa yá kpaa maŋ zɛŋ móloŋɔ̂ɔi kpele sɛ̂ŋ mai a gɛ́ɛ dí gbèle."
+    },
+    {
+      "en": "if you are invited for dinner or a visit, you should offer to bring beer and soft drinks.",
+      "kpe": "a kɛ da ɓɛlɛ tôli ɓò a yá ɣele wûlii mii sɛŋ ma kpaa maŋ nàa kaa mɛni ma, pa a kwíi lɔ̂ɔ da kpele sɛ̂ŋ kɔlɔ sàá ma ŋaa."
+    },
+    {
+      "en": "i am hungry- i will eat soon.",
+      "kpe": "púru káa mâ. ŋá pâi somûi a sɛŋ míi-ɛɛ."
+    },
+    {
+      "en": "my houseboy is cooking rice, fish, and greens.",
+      "kpe": "ŋá pɛrɛi-mu ɓɔi káa ɓá ɣílîi, gɛ́ ŋyɛ̃ɛ ɣîli da tuma-lâa."
+    },
+    {
+      "en": "i will clean the fish. i like liberian food very much.",
+      "kpe": "ŋá pâi ŋyɛ́ɛi kpɛtɛ̂i. ŋa laibîa mìi-sɛŋ wɛ̂lii a dámaa."
+    },
+    {
+      "en": "i am tired and sleepy. i will go to bed.",
+      "kpe": "ɱvìi a kpɛɛ̂í, nyii kaa mâ. ŋa pâi liî lâai."
+    },
+    {
+      "en": "there are two markets in gbarnga: the big market and the sunday market.",
+      "kpe": "lɔ́ɔ-kpâlaŋ feerɛ káa gbaŋ-ŋa. nɔ́ɔ-kpâlaŋ kɛ́tɛi da sɔne lɔɔ-kpalaŋ."
+    },
+    {
+      "en": "the women sell rice, peppers, greens, onions, eggs, and oil there.",
+      "kpe": "nɛnî-ŋai da mɔlɔŋ, kiyɛ̂ŋ, tuma-lâa, yaɓa, tɛ́ɛ-ɣâloŋ da wúlɔ kɔlɛ naa."
+    },
+    {
+      "en": "you can buy rice by the cup and eggs by the dozen.",
+      "kpe": "ya pɔ̂ri mɔlɔŋ-kau yâi kɔ̀ɛɛ (kɔ̂pu) ma da tɛ́ɛ ɣâloŋ puu-kau feerɛ ma."
+    },
+    {
+      "en": "greens cost 5 cents a bunch.",
+      "kpe": "tuma-lâa ɣiri tɔnɔ káa a fɔŋ."
+    },
+    {
+      "en": "prices are not too high.",
+      "kpe": "sãâ sɔ̃ɔ fé kɛtɛŋ ni."
+    },
+    {
+      "en": "i came from gboryormu town.",
+      "kpe": "ŋá kula gbɔyɔimu daâi."
+    },
+    {
+      "en": "my name is waah-tee gbarmue.",
+      "kpe": "náa ɓa waa-tee gbamû."
+    },
+    {
+      "en": "he is in gbarnga town. his mother and father are working people.",
+      "kpe": "gáa gbaŋ-ŋá-daaî. nèe da nâŋ, dikáa a tii-kɛ-ɓela."
+    },
+    {
+      "en": "i am going back to school today.",
+      "kpe": "ŋa líî people's high kɔlɔ-pɛ̂rɛi-mu."
+    },
+    {
+      "en": "i am learning english.",
+      "kpe": "ŋáa kwií-woo maa kɔrìì."
+    },
+    {
+      "en": "i want to go to monrovia. my younger brother matthew, what did he do? he is a student.",
+      "kpe": "ŋa ŋɔlîi ŋá lí dukɔ̂ɔ. nêɣe-surɔŋ, maifiu, le ɓe a gɛ? gáa a kɔlɔ-pɛrɛ-mu ɓɔi."
+    },
+    {
+      "en": "i am working at the phebe hospital in gbarnga, bong county.",
+      "kpe": "ŋá tii kɛ̂i fíibîi sale-pɛrɛi mu, gbâŋa, bɔŋ -káŋ-tè."
+    },
+    {
+      "en": "i am a health worker, but  i can teach nursing students to know about medicine.",
+      "kpe": "ŋáa a sale-tii-kɛ́-nûu, kɛ́rɛ  ŋa sále-kɔlɔ-lɛ̀-nûai dia a  gɛ́ɛ di sale kɔ́lɔŋ."
+    },
+    {
+      "en": "i can talk about the replacement of a medication for them to understand.",
+      "kpe": "ŋá sale pɔ́ɔ ŋa too sâle mɛni ɓó a gɛ́ɛ di mɛni ŋá-káa."
+    },
+    {
+      "en": "they can monitor pregnant women including those that are sick.",
+      "kpe": "da koo-nîa-ŋaa mɛi káa é pɛlɛ diai dîa dikáa kɔlɛ̂i."
+    },
+    {
+      "en": "these patients might be suffering from  infections, malaria and other sicknesses.",
+      "kpe": "gɔlɔ-fela-ɓelai ŋi da pɔri kɛ̂i mɔ̃lɛi kane-kãyaŋ yêi, kɔlɔ-fãa maa da kɔlɔ féla da kpɛni ŋaa."
+    },
+    {
+      "en": "when a sick person goes to the hospital her family members can follow her.",
+      "kpe": "kɔlɔ-fela-nuu a li sale-pɛ̂rɛ lá, ŋɔnûai da lɛ̂ɛ bɔ́lu."
+    },
+    {
+      "en": "when a sick person goes to the hospital his family members can follow him.",
+      "kpe": "kɔlɔ-fela-nuu a li sale-pɛ̂rɛ lá, ŋɔnûai da lɛ̂ɛ bɔ́lu."
+    },
+    {
+      "en": "i am working very hard  in order to remain a good teacher that his students can be a good nurses.",
+      "kpe": "ŋa tíi kɛ̂i a gbanaŋɔɔ a gɛ́ɛ ku  lɛɛ a sɛŋ-le-núu lɛ́lɛɛ nyii ŋɔ -ɓôi ŋaai da pɔ̂ri mà dikɛ a sale-tii-kɛ-ɓelaa lɛlɛɛ."
+    },
+    {
+      "en": "i told my  students to work very hard because they will be treating the people to become well.",
+      "kpe": "ŋá mò  ŋá ɓɔ̂i ŋai- dia a gɛ́ɛ di tii kɛ kpɔ a  gbanaŋɔɔ  kpɛni fêi dia ɓe pái kɛ̂i nuai salei a gɛ́ɛ di kɔlɔi e pono."
+    },
+    {
+      "en": "the woman is here. she is under the kitchen. she is cooking. the woman is cooking food. the soup is sweet.",
+      "kpe": "nɛnîi káa ɓɛ́. gáa gêrei mu. gáa tíi kɛ̂i. gáa leɣi ɣîlii. nɛnîi káa ɓá ɣîlii. gáa ɓá ɣîlii da láo. ǹàoi nɛɛ̂i."
+    },
+    {
+      "en": "meat and pepper are in the soup. oil is on the soup. the woman is cooking the soup very good.",
+      "kpe": "sua da kiyɛ̂ŋ káa ǹáoi su. wúlɔ káa ǹáoi ma. nɛnii káa neɣii ɣîlii a ǹɛ́lɛɛ."
+    },
+    {
+      "en": "it was soon in the morning. the women went on the farm. they took seed rice.",
+      "kpe": "e kɛ̀ a ɣele-wala pɛpɛ. nɛyaii di lì gbâlaŋ ŋá. di moloŋ-kanya síɣe."
+    },
+    {
+      "en": "they took hoe. they saw the work that the men burned. it was good. they went to scratch the farm.",
+      "kpe": "di kâli sìɣe. di díi káa zinâai di géreŋ. e kɛ̀ a ǹɛ́lɛɛ. di lì gwaii sîi."
+    },
+    {
+      "en": "they worked very hard. they planted the rice very well. they went in the town during the evening hour.",
+      "kpe": "di tíi kɛ̀ a gbanaŋɔɔ. di mɔlɔŋ sî a ńɛ́lɛɛ. di lì daai su a ŋele-wulii."
+    },
+    {
+      "en": "loads are in the town. plenty loads are in the town. the men brought the loads yesterday.",
+      "kpe": "kpîri-ŋa dikáa daai su. kpîri támaa káa daai su. zinâai di wɛ́ɛ pà a gbîri-ŋai."
+    },
+    {
+      "en": "they brought rice. they brought eddoes. the town people will buy the rice. the people will buy the eddoes.",
+      "kpe": "di pà a mɔlɔŋ. di pà a gbunɔ̂ɓele. daa-ɓelai da pai mɔlɔŋ yâi. nuai da pai gbunɔ̂ŋelei yâi."
+    },
+    {
+      "en": "maybe greens will come.",
+      "kpe": "ɣele da tuma-laa a pai pâi."
+    },
+    {
+      "en": "plenty loads will come tomorrow.",
+      "kpe": "kpîri-tamaa a pâi tínaa pâi."
+    },
+    {
+      "en": "maybe palm nut will come.",
+      "kpe": "ɣele da tóu a pai pâi."
+    },
+    {
+      "en": "the woman went in the water. she went to fishing. she took fishing net. she put the net in the water.",
+      "kpe": "nɛnii e lì ǹyái su. e lì yá kpɛ̂i. e tuma siɣe. e dumai lɔ̂ ǹyái su."
+    },
+    {
+      "en": "she cut seven smaller fish. she cut one big fish. she carry the fish in the town.",
+      "kpe": "e nyɛɛ̂ pɛlɛɛ lɔɔlumɛi feerɛ sôŋ. e ńyɛɛ kɛ́tɛ tɔnɔ sòŋ. e lí a ǹyɛ̃ɛi daai su."
+    },
+    {
+      "en": "the woman dry some of the fish. she cooked the balance with soup.",
+      "kpe": "nɛnii e ǹyɛ̃ɛi da kpala. e gbéli ɣìli a lào."
+    },
+    {
+      "en": "the man climb in the palm tree. he climb with his cutlass. he cut one palm head. he carry the palm in the town.",
+      "kpe": "nalôŋ e tɛ̀ dóui su. ɛ tɛ̀ a ŋɔbêɣai. e tóu-ŋuŋ tɔnɔ tɛe. e lì a dóui daai su."
+    },
+    {
+      "en": "the palm nut was good. the woman will cook the palm nut. she will fix it with oil.",
+      "kpe": "dóui e kɛ̀ a ǹɛ́lɛɛ. nɛnîi a pai dóui ɣîlii. a pai gɛ̂i a wúlɔ."
+    },
+    {
+      "en": "the palm nut will produce good oil. the man will sell the oil. the man want three dollars ($3.00) for the oil.",
+      "kpe": "dóui a pa wúlɔ lɛ́lɛɛ kɛ̂i. nalôŋ a pai ŋúlɔi kɔlɛ̂i. nalôn̂ a dâla saaba wɛlii ŋúlɔi mɛni ma."
+    },
+    {
+      "en": "when it was in the morning, the man and the woman left the town. the woman carry the load, the man carry the cutlass.",
+      "kpe": "tãi e kɛ̀ a ɣele-waai, nalôŋ da nɛnii di dimu síɣe di kúla daai su. nɛnii e lì a gbîrii, nalôln e lì a gbêɣai"
+    },
+    {
+      "en": "they reach to one town, they went to the town chief. the old man told them, the town chief is in the town.he is plating country cloth.",
+      "kpe": "di sèri taa tɔnɔ su, di lì gâloŋ ŋɔpɛrɛi lá. ziɛ-pɔlɔi ǹyɛɛ dîa, 'gâloŋ a daai su. gáa seɣe palâi"
+    },
+    {
+      "en": "the man told the woman 'sit down here and rest. i am going to look for the chief.'",
+      "kpe": "nalôŋ ǹyɛɛ nɛnii ma, 'see ɓɛ. i ifii tɔ́ɔ, ŋa liî gâloŋ kɔ́rîi.'"
+    },
+    {
+      "en": "he saw the town chief under the cloth platting hut. they spoke to one another.",
+      "kpe": "e gâloŋ kàa zeɣe-pala-kpakii su, di dilá ti dikîe ma."
+    },
+    {
+      "en": "they thank the chief. the man said to them, 'the sun will shine today, i will go, because this town is far.'",
+      "kpe": "di gâloŋ sɛɣɛi fe. nalôŋ ǹyɛɛ dîa, 'vóloi a pâi sâa toôi. ŋa pai liî. kpɛni fei, daai ŋi su koyai.'"
+    },
+    {
+      "en": "while going, the rain fell. the woman told the man, 'let us go and stand under that big tee, before the rain wet us.'",
+      "kpe": "di kɛɛ liî, dunai e pù. nɛnii ǹyɛɛ zurɔ̂ŋ ma, 'ku lí ku tɔɔ ŋúru kɛ́tɛi mu, dunai fe lâa kulókwa la.'"
+    },
+    {
+      "en": "when they got in the town, the moon was shining. the man told them,'my uncle is here, let us go in his house.'",
+      "kpe": "tãi di sèri  la daai sui, ŋálôŋ e kɛ̀ fólôi. nalôŋ ǹyɛɛ dîa, 'mâleŋ káa ɓɛ́. ku lí ŋɔpɛ́rɛi mu.'"
+    },
+    {
+      "en": "the time they were sitting, one person came to help them. he was carrying a rubber. the two of them carry the woman on the road.",
+      "kpe": "tãi di kɛ̀ seê ni zîŋ ŋái, núu tɔnɔ e pà kpɔnîi dîa. e kɛ̀ liî a lɔ̂ɓa. difeerɛ-ŋɔɔ di lì a nɛnîi berei su."
+    },
+    {
+      "en": "the man said to him ,'where are you coming from?' he said 'i am coming from the bus tapping rubber'. the man said to him,'are you going in the town?'",
+      "kpe": "nalôŋ ǹyɛɛ mà, 'mi ɓe ya siɣêi naai.' nyɛɛ ma, 'ŋa siɣêi nɔɔi su lɔ̂ba téêi.' nalôŋ nyɛ m̀a,'ya liî daa su?'"
+    },
+    {
+      "en": "they all went to the town.",
+      "kpe": "dikelee di lì daai su."
+    },
+    {
+      "en": "he said, i am going there.",
+      "kpe": "nyɛɛ ma, 'ŋa lii naa."
+    },
+    {
+      "en": "give me some of your loads let me carry it so that you can help the woman.",
+      "kpe": "ikpîrii da tɛɛ mbɔ́ ŋá lí la a gɛɛ i kpɔ́ŋ inɛnîi ma."
+    },
+    {
+      "en": "he set the load on his head.",
+      "kpe": "e gbîrii sèe ŋ̀ûa."
+    },
+    {
+      "en": "when they got in the town, the drum beaters were playing.",
+      "kpe": "tãi di sèri la daai sui, gbuŋ-gbuŋ tua-ɓelai di kɛ̀ pêle kɛ̂i."
+    },
+    {
+      "en": "the man laughed , he told the woman, the people are happy because the king has killed a cow. they will play the hold night.",
+      "kpe": "nalôŋ e ɣɛ̀lɛ e m̀ó nɛnîi ma, 'nûai líi nɛɛ̂i, kpɛni fei, gâloŋ e niŋa pàa. da pai sâa nyiî pêle kɛ̂i.'"
+    },
+    {
+      "en": "the woman told them, let us go and add on them. and so they went where the people were playing.",
+      "kpe": "nɛnîi ǹyɛɛ dîa, 'ku lí kú tóo dîa.' nya ɓe di lî ɓɛi nûai di kɛ̀ bêlei kɛ̂i naai."
+    },
+    {
+      "en": "they too played. when it was dark,the man told the woman,'let us go and look for lodging. we will go far off tomorrow'",
+      "kpe": "dia máŋ di pêle kɛ̀. tãi gbínii e pɛ̀lɛ lai, nalôŋ e kɛ̀ nɛnîi ma, 'ku lí ku ku lâii kɔ́ri. kwa tínaa liî kwaa kôya ma.'"
+    },
+    {
+      "en": "while they were going on the road, the man told the woman, wait let me bring my gun.",
+      "kpe": "tãi di kɛ̀ liî la berei mai, nalôŋ e kɛ̀ nɛnii ma, tɔɔ kpɔ ŋá pá a ŋagbânai."
+    },
+    {
+      "en": "the woman said, 'for what?' because many monkeys were in the tree over the road. they are very closer. i cannot miss them.",
+      "kpe": "nɛnii ǹyɛɛ ma, 'le-mɛni ma?' kpɛni fei, kwala támaa káa ŋ̀úrii su berei mɛi. dimaa kpuâi, fa pɔri pɔarai dîa."
+    },
+    {
+      "en": "the woman did not say anything. when the sun got hot, they reached on the motor road.",
+      "kpe": "nɛnii fe ŋɔ́nɔ mɛni da kelee ɓó ni. tãi vóloi e kpànaŋ lai, di seri môto-peri ma."
+    },
+    {
+      "en": "when the woman saw the cars for the first time, it was strange. she told her husband 'are we sleeping here today or we are getting in the  car to go to monrovia?'",
+      "kpe": "tãi nɛnii e môto-ŋai kàa la a maa ŋuŋ, è kùla la. nyɛɛ bɔ̂ŋ ma, 'kwa nyîi sâa ɓɛ, kpaa kwa pilîi môtoi  su ku li dukɔ̂ɔ?"
+    },
+    {
+      "en": "he said, 'we are sleeping here.'",
+      "kpe": "nyɛɛ ma, 'kwa nyîi ɓɛ.'"
+    },
+    {
+      "en": "they did not sleep fine because, the children and the car were sounding.",
+      "kpe": "dife nyii ni a ǹɛ́lɛɛ. kpɛni fei, nîa-pɛlɛɛi da motoi diwoo e kɛ̀ tɛ̂i."
+    },
+    {
+      "en": "they woke up before day got clear. the man told the woman, 'do'not be afraid'. she said 'i am not afraid'",
+      "kpe": "di dimu sîɣe ɣele e lɛ́ɛ ɓɔi. nalôŋ ǹyɛɛ nɛnîi ma, 'ife yào.' nyɛɛ ma, 'ŋafe yâwôi.'"
+    },
+    {
+      "en": "he said, 'why are you trembling?' the woman laugh and said 'i am afraid'. i never got in car before.",
+      "kpe": "nyɛɛ ma, 'le kpɛ̃liŋ ɓe ya m̀ôi?' nɛnii e ɣɛ̀lɛ e m̀ó ma, 'ŋa yâwôi'. fe tà pili ni môto su tɔnɔɔ."
+    },
+    {
+      "en": "when they got in the car, the woman took the load and put it between  her legs. many people were in the car.",
+      "kpe": "tãi di pìli la môtoi sui, nɛnîi e gbîrii sìɣe e zee gɔ́ɔ loai. núu tàmaa di kɛ géleń su."
+    },
+    {
+      "en": "they all were laughing and lecturing. they told the driver, 'let all of us go to monrovia'.",
+      "kpe": "dikelee di kɛ̀ ɣɛlɛ̂i dikɛ́ zɛpɛ pù. diyɛɛ môto sia-nuui ma, 'kwaa lí dukɔ̂ɔ.'"
+    },
+    {
+      "en": "that is a good crafter, he is crafting a mortar for his wife.",
+      "kpe": "wúru saa-nuu lɛ́lɛɛ ká tí gáa ko—nâ saâi ŋɔnɛnii mɛni ma."
+    },
+    {
+      "en": "mortar is the one we use to clean our rice.our girls children can not do away with it.",
+      "kpe": "konâ káa a kumɔlɔŋ sia-sɛŋ. kulônîi-nɛ̃yaai difa pɔri kɛ̂i ŋ̀ɛ́i pólu."
+    },
+    {
+      "en": "even though people have brought in mailing machines to mail our rice within short period of time.",
+      "kpe": "berei máŋ kwii-ŋa da pá la a mɔlɔŋ sia-kɔli kulɔii su nyii a mɔlɔŋ támaa sìa tãi kpua yée mui."
+    },
+    {
+      "en": "there are special trees for fixing mortar, and special iron for crafting  it.",
+      "kpe": "konâ-wuru-ŋa dikáa mà diŋuŋ ŋa, zàa-kɔli-ŋa dikɛ́ ɓò mà diŋuŋ ŋá."
+    },
+    {
+      "en": "mortar crafters can get money from women during harvesting time through their crafting.",
+      "kpe": "konâ saa-ɓela da sɛŋ-kao sɔlɔ ɓô diyɛlɛ kɛ́ɛi su see-ŋuŋ-ŋa nɛ̃yaa yéei a mɔlɔŋ tée-tãi."
+    },
+    {
+      "en": "during february, the women can go fishing in order to feed their husbands those that have already started their farming activities  during that month.",
+      "kpe": "nyéŋ-yeŋ su ɓe nɛ̃yâa da pɛ́lɛ nâa ya kpɛ́ɛ ma a gɛɛ di disinâai ŋá kɔ́ŋ, nyii-ŋai da nâ dikpâlaŋ ŋá-tii kɔ́ɔ pìlaŋ a màa-ɣaloŋ."
+    },
+    {
+      "en": "the women can go fishing in group.",
+      "kpe": "nɛ̃-yâai da yá kpɛ̀ dikpulu ma."
+    },
+    {
+      "en": "before the time reach, the women has already finished plating their fishing nets.",
+      "kpe": "tãi ŋí é lɛ́ɛ pâi serîi, nɛ̃yâai da nâa kpɛ̀ɛ a dituma-ŋai paláa."
+    },
+    {
+      "en": "they can plait their nets with lashing/sisal and bamboo;when they finished plating the net, they can take the bamboo from within it and be left with the lashing.",
+      "kpe": "da dituma-ŋai pàla a malêŋ da kpáleŋ. da kpɛ̀ɛ a dumai paláa da gbáleŋ kúla zu é lɛ́ɛ nɔ a malêŋ."
+    },
+    {
+      "en": "the presence of umbrella have stopped the assistance of piassava thatch hat for a long time. only few people are still fixing it",
+      "kpe": "fólo-kpanâŋ-mɛni a wɔ́lɔ kélee-laa-gbaɓɛlɛ mɛni kpera a tãi su kôya. núu tɛi-tɛi nɔ́ ɓe niî gbɛtɛ̂i."
+    },
+    {
+      "en": "they use to fix it for rain and sun.",
+      "kpe": "da kâa gbɛ̀tɛ tuna-mɛni ma da fólo."
+    },
+    {
+      "en": "they can fix piassava thatch hat with piassava thatch.",
+      "kpe": "da kéele-laa gbaɓɛlɛ kpɛtɛ a kéele-laa, líi da kpáleŋ."
+    },
+    {
+      "en": "a fast person can fix one or two per day.",
+      "kpe": "yée ma-fela-nuu a pɔri dɔnɔ kpɛtɛ̂i kpaa màŋ veerɛ a fólo tɔnɔ."
+    },
+    {
+      "en": "we should not forget about some of our traditions that are good for us.",
+      "kpe": "kwaa kufe nìa kutûa-pere pɔlɔ-ŋai da-ni dîa nyii-ŋai dilɛ̂lɛi ku-mɛni mai."
+    },
+    {
+      "en": "pumpkin is a food that black people can eat, that is the reason we the liberian can plant it for eating.",
+      "kpe": "téa káa a núu-tɛ̂i-ŋaa láa mii-sɛŋ nyii kúai a laibia-ŋai kwa zì mii-mɛni mai."
+    },
+    {
+      "en": "it is for money making crops at this time.",
+      "kpe": "gáa nâa a sɛŋ-kao sɔlɔ ɓó si-sɛŋ tãi ŋi su."
+    },
+    {
+      "en": "it can grow where there is no too much cold.",
+      "kpe": "a pɔri lɛ̂lɛi ɓɛ́i kelee kɔ́lɛ támaa fé naai."
+    },
+    {
+      "en": "there are some pumpkin pets can not just destroy it .",
+      "kpe": "téa-sii da-ni káa naa, si-sɛŋ kara kolo fa gàra nɔ́ ti."
+    },
+    {
+      "en": "pumpkin can spread, and so you have to plant it to a wider old farm in order to spread more.",
+      "kpe": "téa káa a kpɔlɔ-sɛŋ, mɛni ma fɛ̂ɛ núu é zí sûa su kɛ́tɛ su a gɛɛ gbɔlɔ é sâla a zu kɛ́tɛ."
+    },
+    {
+      "en": "you can plant pumpkin in february or august.",
+      "kpe": "ɓa pɔri téa sîi a dɛ́niŋ kpaa máŋ manâi."
+    },
+    {
+      "en": "you can only plant the seeds. you can put four seeds in one hole.",
+      "kpe": "ɓa zì nɔ a gáo, i gáo náaŋ pú lóa tɔnɔ su."
+    },
+    {
+      "en": "the planting distance should be eight feet. you can also plant pumpkin in rice on your farm.",
+      "kpe": "ǹoai kúla gîe ma a kɔ́ɔ-loai lɔɔlu mɛi saaɓa. ɓa pɔri máŋ téa sîi mɔlɔŋ su ikpâlaŋ ŋá."
+    },
+    {
+      "en": "garden eggs are good crops for planting on the  african soil. it is good for eating. it is also a money making thing.",
+      "kpe": "ɓulɛ-kwɛlɛɛ káa a ǹúu-tɛi-lɔii su si-sɛŋ lɛ́lɛɛ. ǹɛ̂lɛi mii-mɛni ma, gɛ́ ɓo a sɛŋ-kao sɔ-lɔ ɓó sí-sɛŋ."
+    },
+    {
+      "en": "the one that seed is long, the skin look like half reap, that is the one that is good because it is surplus, pets cannot spoil it.",
+      "kpe": "nyii m̀á kôya-koyai, gɔlɔ kɛ́ɛ mà sɔyɔŋ, ǹyaa ɓe ǹɛ̂lɛɛi, kpɛni fêi, ǹáa toɔ̂i, kɔlɔ-fela-kolo fa zòŋ nɔ tí."
+    },
+    {
+      "en": "put the garden egg seeds in water, when it get wet , you put it on nursery, when it germinate. then you take it from there and put it on different nursery.",
+      "kpe": "gwɛlɛɛ-kaoi pú yâi à yɔɔi í lɛ́ɛ bûi bêe ma, à pɔ̀muŋ, í gula i zí bêe da kpɛni ma."
+    },
+    {
+      "en": "clay soil and sandy soil  that are wet are the ones that are good for said crops.",
+      "kpe": "ɓóo-lɔii da ŋɛ̃ya-lɔii nyii nyɔɔ̂i, ǹyaa ɓé ǹɛ̂lɛi gwɛlɛɛ-sii ŋi mɛni ma."
+    },
+    {
+      "en": "put d.d.t on it so that it can not get disease.",
+      "kpe": "d.d.t pú mà kɔlɔ-fela fa laa zoŋ la."
+    },
+    {
+      "en": "potato can give too much strength to human being, it can give strength to the teeth and bones, it helps the eyes.",
+      "kpe": "kwiyeŋ a wála-wala támaa tɛ̀ɛ núu pɔ́, gɛ́ núu káo da ǹyíŋ kpànaŋ, gɛ́ kpɔŋ-maa tɛ̀ɛ nuu ŋɛ́i pɔ́. a kpɔŋ mâa tɛ̀ɛ núu ŋɛ́i pɔ."
+    },
+    {
+      "en": "potato is a good food; it can give people money.",
+      "kpe": "kwiyeŋ káa a mii-sɛŋ lɛ́lɛɛ, gɛ́ ɓò ŋɔnɔ a sɛŋ-kao sɔlɔ ɓò sɛ̂ŋ."
+    },
+    {
+      "en": "the potato that inside is yellow is the good one.",
+      "kpe": "kwíyeŋ nyii zu kpelêŋɔɔi, ǹyaa ɓé ǹêlɛi."
+    },
+    {
+      "en": "sandy soil and clay soil are good for potato, if you manage it very well.",
+      "kpe": "ŋãya-lɔii da ɓóo-lɔii ɓé ǹêlɛi kwíyeŋ mɛni ma, à kɛ̀ ɓà mɛ̀i kaa kpɔ́ a ǹɛ́lɛɛ."
+    },
+    {
+      "en": "plant it in a hole on a line, cut the vine, wrap it and put the middle end in different holes.",
+      "kpe": "zí lóa su ɣɛli ma. gwíyeŋ-kpaai su tée-tee, i gbíniŋ i zâmai lɔ́ lóa tɛi-tɛi su."
+    },
+    {
+      "en": "you should cover it with dirt. you should buy insecticide and put it on the leaf.",
+      "kpe": "i bɔ̂rɔi pú mɛ̀i. da sale da kɔ̀-lɛ bɛŋsîŋ kɔlɛ kwaa-ŋai ma, da ɓé i ǹya i bú gwíyeŋ ǹàa ma."
+    },
+    {
+      "en": "some times you apply the treatment before planting the potato.",
+      "kpe": "tãi da ɓa zálei pù nɔii ma i lɛ́ɛ pai gwiyeŋ sîi."
+    },
+    {
+      "en": "if you apply the medicine on the potato  leaf, you have to wait for one week before you eat some of the leaf.",
+      "kpe": "ɓà zálei pù nâa gwíyeŋ-laai ma, fɛ̂ɛ lɔkuu tɔnɔ é tɛ́ɛ i lɛ́ɛ pai ǹáa da miî."
+    },
+    {
+      "en": "if in the dry season and your potato garden is not closer to water, you have to be putting water on it every morning.",
+      "kpe": "a kɛ̀ a fólo-ɣele nyaŋ ikwiyeŋ-kpalaŋ fé yá kɔlɛ, fɛ̂ɛ i kɛ́ yá pûi ikwiyeŋ bee-ŋai dîa a ɣele-wala."
+    },
+    {
+      "en": "this time is very important. that is the time a woman can be getting prepare to receive her child.",
+      "kpe": "tãi ŋi mɛni kpanaŋɔi a dámaa. maa-tãi ti ɓe nɛnii a kɛ̂ gbŋ̂ kpɛtɛi la gɛ́ ŋɔlôloŋ maa kpɛ̂ŋ a gɛɛ e pá."
+    },
+    {
+      "en": "she have to take care of herself in order to gain strength in her pregnancy the time she will be giving birth including the time she will be having her child.",
+      "kpe": "fɛ̂ɛ nɔ nyaŋ e gbîŋ soŋ a ǹɛ́lɛɛ a gɛɛ e kpanaŋ sɔlɔ ɓó gooi su da tãi a pai kɛ̂i nôloŋ maa sɔlɔ ɓôi lai, e pɛ́lɛ tãi ma nôloŋ a pai kɛ̂i la ǹyéei."
+    },
+    {
+      "en": "it is good to be healthy, satisfy, she should again believe that god will carry her through safely.",
+      "kpe": "nɛlɛ̂i e kɛ́ a gɔlɔ̂i ponɔɔ, ǹíi láa, ǹáa ŋɔ́nɔ la a gɛɛ ɣâla a pai gulâi mɛnii ŋi su nɛ́ŋkpɛrɛɛ."
+    },
+    {
+      "en": "the man too can help the woman in order to be satisfy in her pregnancy. that is the only way marriage unique.",
+      "kpe": "zurɔŋ-ɣelei nyaŋ a kpɔŋ nɛnîi ma gɛɛ ǹíi e láa gooi su. nya ɓa gɛ́ tua laa é kɛ a ǹɛ́lɛɛ."
+    },
+    {
+      "en": "the child that is growing in the mother's womb is satisfy and growing  very well and strong.",
+      "kpe": "nôloŋ gáa ɓɔɔlɔ̂i ǹee koei ǹíi láai gɛ́ ɓɔlɔ a ǹɛ́lɛɛ, zu kpanaŋɔ ŋɔ́nɔ."
+    },
+    {
+      "en": "if at all the woman will be successful tomorrow,only those that love her and have ideas about pregnancy and know how to treat pregnant woman should be around her.",
+      "kpe": "a kɛ̀ nɔ a sɛŋ a gɛɛ nɛnîi e tínaa kúla goo-mɛnii ŋi ǹɛ́lɛ́ɛ̂i, fɛ̂ɛ nɔ ŋɔwɛ́li-ɓelai da-ŋa di kɛ́ gɔlɛ nyii-ŋai mɛni támaa kɔ́lɔŋ e pêlaŋ la koo-mɛni ma da bere núu a pɔri koo-nɛni sonîi la a ǹɛ́lɛɛi."
+    },
+    {
+      "en": "these are the people that can take care of the pregnant women and advice her to go to the hospital every time.",
+      "kpe": "nûai ŋi ɓe nyaŋ da goo-nɛnii ŋi mɛi kâa, di kɛ́ ǹia-woo ɓò a gɛɛ gɛ́ li sale-pɛrɛi mu a tãi kelee."
+    },
+    {
+      "en": "some midwives who can teach people concerning  these things.",
+      "kpe": "maa fûloŋ-ɓelai da-ŋa nyii-ŋai da mɛni lɛ̂ núu ma e pêlaŋ la mɛni-ŋai ŋi mai."
+    },
+    {
+      "en": "there are two good things in cleanliness.",
+      "kpe": "mɛni lɛ́lɛɛ feerɛ ɓe gáa maa-kpɛtɛ su."
+    },
+    {
+      "en": "the first one is, if you are clean, you are well every day.",
+      "kpe": "maa-ŋuŋ ɓa, à kɛ̀ ɓa kɛ a imaa kpɛtɛɛ, ikɔlɔ̂i ponoôi nɔ a ɣele kelee."
+    },
+    {
+      "en": "the second one is, if you treat yourself fine, you are fine before everyone.",
+      "kpe": "veerɛi ɓa, à kɛ̀ bà ikpîŋ sòŋ a nèɛ́lɛɛ, ɓa kɛ̂ a ilɛ́lɛɛ núu kelee ŋɛ́i."
+    },
+    {
+      "en": "of the two good things, let us talk about the first one.",
+      "kpe": "tɔɔ ku lóno é pîlaŋ mɛni lɛ́lɛɛ feerɛi ŋi màa-ŋuŋ ma."
+    },
+    {
+      "en": "if we treat ourselves good, we can be healthy and live longer.",
+      "kpe": "à kɛ̀ kwa kukpiŋ sóŋ a ǹɛ́lɛɛ, ku kɔlɔ̂i a pôno a ǹɛ́lɛɛ ku ŋɔnɔ tûa ɣele ma a zu kôya."
+    },
+    {
+      "en": "it is true that dirtiness can cause sickness.",
+      "kpe": "nyaŋ gáa kpɔ a tɔ̃yâ a gɛɛ liɓi a pâ a kɔlɔ-fela."
+    },
+    {
+      "en": "dirtiness is eating rotten food, sweat, lightness, dust, dirt including anything that human being can throw away.",
+      "kpe": "liɓi ɓa; miisɛŋ lula, fɔ́nɔ, fɔiŋ, muluŋ, kala, da sɛŋ-sii kelee núu a bilii."
+    },
+    {
+      "en": "we know again that flies/insects can travel with these sicknesses they can want to hide in dirty place including dirt.",
+      "kpe": "ku gɔ́lɔŋ ŋɔnɔ a gɛɛ goôŋ-kolo-ŋai da sîa a gɔlɔ-fela-kolo-ŋai ŋi, da ŋwɛ̀li di dilóo kwaa liɓiɛ-ŋa dîa da kala su."
+    },
+    {
+      "en": "so if we clean all of our dirty places, then we drive some other sicknesses.",
+      "kpe": "mɛni ma, à kɛ̀ kwa gwaa liɓiɛ-ŋai ma kpɛ̀tɛ, gɛ ni kwa gɔlɔ-felai da kpɛ́."
+    },
+    {
+      "en": "we have come to the second thing.",
+      "kpe": "kwa ŋɔnɔ pá mɛnii veerɛi ma."
+    },
+    {
+      "en": "when we treat ourselves fine, we are fine before everyone.",
+      "kpe": "kwà kukpîŋ sòŋ a ǹɛ́lɛɛ, kwa lɛ̀lɛ núu ŋɛ́i."
+    },
+    {
+      "en": "if you see any child with dirty trouser, with burned teeth, you will not say, 'that child is too fine'",
+      "kpe": "nyan i máŋ lôloŋ da káa mà-bɛrɛ liɓiɛ, ǹyíŋ kéreŋɔɔ ǹá, ife pai m̀ôi, 'nôloŋ ti lɛ́lɛ̂i kpɔ.'"
+    },
+    {
+      "en": "you will say, that child's mother cannot take care of herself.",
+      "kpe": "ɓa pai m̀ôi a gɛɛ ǹôloŋ ti ǹee fa gbiŋ sòŋ a ǹɛ́lɛɛ."
+    },
+    {
+      "en": "or , if you see any woman with dirty clothes, her skin smelling, you will not want you and that woman to lecture.",
+      "kpe": "kpaa máŋ à kɛ̀ ɓa nɛnî da kàa màa-sêye liɓiɛ, gɔlɔ-kuŋ nyɔmɔɔ, ife pai ŋwɛ̂lii ka m̀aa-nɛnii ká zɛpɛ mu gie ma."
+    },
+    {
+      "en": "or, if you see any man with old dirty trouser and has not wash it for long time, you will not say he is clean.",
+      "kpe": "kpaa máŋ ɓà nalôŋ da kaa bɛrɛ-saa liɓiɛ kɛ́ ɓò mà, ve ta wɔlɔ ŋ̀wàa ni a tãi su kôya, ife pai m̀ôi a gɛɛ mà kpɛ-tɛ́ɛ̂i."
+    },
+    {
+      "en": "there are some things that are still there for us to tell you concerning taking care of a child.",
+      "kpe": "mɛni da-ŋaa dikáa naa a gɛɛ ku m̀ó e pîlaŋ lóŋ mɛi káa mɛni ma."
+    },
+    {
+      "en": "those things are, for the baby to sleep, the head depressed fracture, for the baby stomach to be dry, baby vomiting, and mouth sore.",
+      "kpe": "mɛni-ŋai ŋi ɓa, nôloŋ nyĩi mɛni, dôŋsu mɛni, goi kpála mɛni, ŋuŋ pili mɛni da ǹá-pala mɛni."
+    },
+    {
+      "en": "sleeping business, during the first month, it is better for the baby to sleep too much.",
+      "kpe": "nyii mɛni. ŋáloŋ maa-ŋuŋ-ŋai yée mu, maa nɛ̃ɛ̂i a gɛɛ ǹôloŋ e nyĩi a dámaa."
+    },
+    {
+      "en": "too much sleeping is good for the child because, it is good sleep that can make the baby to grow.",
+      "kpe": "nyĩi lɛ́lɛ́ɛ̂i maa mɛni ma. kpɛni fei, nyii ɓa ǹôloŋ kɛ̂tɛ a maa-felaa."
+    },
+    {
+      "en": "in the first few weeks, the baby can be growing, he can not sleep too much during the day.",
+      "kpe": "nɔ̂kuui maa-ŋuŋ-ŋai su, máŋ gwâtarai a kɛ́ kɛ̂tɛi, va ŋɔ́nɔ nyĩi a dámaa a fólo."
+    },
+    {
+      "en": "in the first few weeks, the baby can be growing, she can not sleep too much during the day.",
+      "kpe": "nɔ̂kuui maa-ŋuŋ-ŋai su, máŋ gwâtarai a kɛ́ kɛ̂tɛi, va ŋɔ́nɔ nyĩi a dámaa a fólo."
+    },
+    {
+      "en": "when the baby is about six months old, he can sleep two or three times a day.",
+      "kpe": "nôloŋ a nâa kɛ̀ a ɣáloŋ lɔ́ɔlu mɛida-loŋ, a nyĩi feerɛ kpaa máŋ saaɓa fólo tɔnɔ ma."
+    },
+    {
+      "en": "when the baby is about six months old, she can sleep two or three times a day.",
+      "kpe": "nôloŋ a nâa kɛ̀ a ɣáloŋ lɔ́ɔlu mɛida-loŋ, a nyĩi feerɛ kpaa máŋ saaɓa fólo tɔnɔ ma."
+    },
+    {
+      "en": "some times the child can be sleeping with his head.",
+      "kpe": "tãi da a kɛ nyiî a ŋuŋ."
+    },
+    {
+      "en": "some times the child can be sleeping with her head.",
+      "kpe": "tãi da a kɛ nyiî a ŋuŋ."
+    },
+    {
+      "en": "it is good for you to hang net over your baby's bed at night.",
+      "kpe": "nɛ́lɛ̂ɛi a gɛɛ í tɛ̂nɛ sɛlɛŋ ílólôŋ ɲɔ-ɡbìŋ mɛi a kpíni."
+    },
+    {
+      "en": "if you do not do that, the mosquitoes will suck the baby in the night.",
+      "kpe": "ya wala nyiíŋi kɛ́, ŋìna ŋína-ŋai da pai ɡbelêi a ɡbíníi."
+    },
+    {
+      "en": "this can make the baby sick too much.",
+      "kpe": "nyíŋi a nôloŋ kɔ̀lɛ a dámaa."
+    },
+    {
+      "en": "you know that when mosquito bites someone, then that person can get sick.",
+      "kpe": "i ɡɔ́lɔŋ a gɛɛ ŋína-ŋina a núu kpêle gɛ́ ni maa-nuuí ti a kɔ̀lɔ-fela sìyɛ."
+    },
+    {
+      "en": "if the baby get sick, it is a problem for the baby because, it can spoil the baby blood in the body.",
+      "kpe": "a kɛ ti kɔ̀lɔ fâa-maa à ɡwátárai sòn ɡáa kpɔ a mɛni kpanaŋɔ nôloŋ mɛni ma, kpɛní fei, a nôloŋ ŋama kàra ɡbonôi."
+    },
+    {
+      "en": "that is the reason why net business is fine for the baby because, the net can drive away the mosquito from him so that they should not suck him.",
+      "kpe": "mɛnií ŋí ɓe tɛ̂nɛ mɛnií lɛ́lɛ́ɛi la nôloŋ mɛnií ma. kpɛní fêi, tɛ́nɛí a ŋína-ŋina-ŋai kpɛ̂ ma a gɛɛ dífe ɡbele."
+    },
+    {
+      "en": "in some water, the baby can get more sicknesses from there.",
+      "kpe": "ya támaa su, nôloŋ a kɔ̀lɔ-fela támaa kúla naa."
+    },
+    {
+      "en": "if they are sleeping on the farm and the kitchen they are sleeping under is not good,then of course the mosquitoes from the water will suck the baby.",
+      "kpe": "à kɛ̀ da kɛ̀ nyííi kpàlaŋ ŋá nyaŋ ɡêreí da nyíî mu ɡbálaŋ ŋái, vě lɛ́lɛŋ ní, gɛ ni ŋína-ŋina-ŋai da kúla nyáí tí su di pâ nɔoloŋ kpelǝí."
+    },
+    {
+      "en": "about the head.",
+      "kpe": "dôŋsu mɛni."
+    },
+    {
+      "en": "one of the things that the baby mothers supposed to think about is the baby head/depressed fracture.",
+      "kpe": "mɛnii dɔnɔi gɔ̃ɔ-lee-ŋai da pɔri dikíli ŋá siâi mai, nya ɓa gwâtarai tôŋsu mɛni."
+    },
+    {
+      "en": "we saw that the baby head/depressed fracture is a sickness.",
+      "kpe": "ku gàa a gɛɛ ǹôloŋ tôŋsu káa a kɔlɔ-fela."
+    },
+    {
+      "en": "the things that we are explaining to you is very good.",
+      "kpe": "mɛnii ŋi kwa zu kulâi yâi, gáa a mɛni lɛ́lɛɛ."
+    },
+    {
+      "en": "the baby skull is divided in to four.",
+      "kpe": "gwâtarai ŋuŋ-kau ŋá kɔlɛɛ̂i gîei náaŋ."
+    },
+    {
+      "en": "the four can meet on top of the head/the depressed fracture.",
+      "kpe": "dinaaŋɔɔ di kuyaâŋɔi dôŋsu."
+    },
+    {
+      "en": "when the baby is about to be born, the head can be too big for it to come out.",
+      "kpe": "da kɛ̀ pai ǹôloŋ maa sɔlɔ ɓôi, ŋuŋ a kɛ̀ a gɛ́tɛ kpɔ a dámaa gula mɛni ma."
+    },
+    {
+      "en": "that is the reason why god made the baby head like that so that when the baby is about to be born, it should not be difficult.",
+      "kpe": "mɛnii ŋi ɓe ɣala e ǹôloŋ ŋuŋ su kɛ̀ la ti a gɛɛ da kɛ̀ pai maa sɔlɔ ɓoi, ǹaa fe kɛ̀ a gbanaŋɔ."
+    },
+    {
+      "en": "when the baby is born, after few times, then the head will be fix the way a suppose to be.",
+      "kpe": "a kɛ̀ da ǹôloŋ maa sɔlɔ ɓô, ǹaa da-loŋ à kɛ̀ ti, gɛ ni ŋuŋ a pai kpɛtɛ̂i yɛ̂ɛ berei maa nɛɛ̂i e kpɛtɛ lai."
+    },
+    {
+      "en": "it is not good for you to fix the baby head yourself.",
+      "kpe": "kɛ̀lɛ maa fe nɛɛ ni a gɛɛ ká ǹôloŋ ŋuŋ kpɛtɛ káa kpiŋ."
+    },
+    {
+      "en": "if you leave it god will fix it.",
+      "kpe": "ka ɓò ma ɣâla ɓe pai gbɛtɛ̂i."
+    },
+    {
+      "en": "when the baby is getting big,the skull will come together.",
+      "kpe": "nôloŋ à kɛ̀ kɛ̂tɛi, ŋuŋ-kau-ŋai da pai seêi dikîe-ni lá."
+    },
+    {
+      "en": "when the baby is one year old, then all the bones will be one.",
+      "kpe": "gwâtarai a gbàa kɛ́ a kóraŋ tɔnɔ-loŋ, gɛ ni gáu-ŋai da kɛ́ zu tɔnɔ."
+    },
+    {
+      "en": "they can say the head/depressed fracture is good.",
+      "kpe": "da mò a gɛɛ dôŋsu mɛnii káa a mɛni lɛ́lɛɛ."
+    },
+    {
+      "en": "if it is so, people can be afraid of it for what reason?",
+      "kpe": "e máŋ kɛ́ ti, kpîŋ da yâo mɛnii ŋi ma le mɛni su?"
+    },
+    {
+      "en": "it is not hard to understand this, you can see some young babies dying before the head closed/bulging.",
+      "kpe": "nyiŋi ŋá-kâai fe kpanaŋ ni. ya kwâtara támaa káa gɛ́ sàa dôŋsu e lɛ́ɛ pai pîlanii gîe lá."
+    },
+    {
+      "en": "for this reason you can say this is what killed the baby.",
+      "kpe": "mɛni ma ka mò kâa nyiŋi ɓe ǹôloŋ paa."
+    },
+    {
+      "en": "but, it is not because of the baby head/depressed fracture that killed him.",
+      "kpe": "kɛ́lɛ ǹôloŋ tôŋsu fe e pá baa."
+    },
+    {
+      "en": "the baby is not strong more than sickness.",
+      "kpe": "nôloŋ yée fe kpanaŋ ni e tɛ́ɛ gɔlɔ-felai ma."
+    },
+    {
+      "en": "if the mother does not properly care for the child, allowing mosquitoes to bite him or not ensuring clean water, this can cause the baby to become sick or even die.",
+      "kpe": "mɛni ma a kɛ̀ ǹee fe mɛi káa ni a ǹɛ́lɛɛ e lɛ́ɛ zu ŋina-ŋinai e gbele, kpaa máŋ ve ǹyái mɛi káa ni a ǹɛ́lɛɛ, nyiŋi a ŋɔlôloŋ kɛ̀ e kɔ́lɛ, e sáa."
+    },
+    {
+      "en": "because the messenger for death is sickness. big person can also get sick.",
+      "kpe": "kɛ́lɛ zaai ŋɔkélai nɔ ɓa gɔlɔ-felai. kɔlɔ-fela a núu kɛtɛ kpîŋ soŋ."
+    },
+    {
+      "en": "head/depressed fracture can not be the cause for death.",
+      "kpe": "toŋsu-wôloi fa pɔri kɛ̂i a saa-kɔlɔ-fela."
+    },
+    {
+      "en": "the illness could lead the baby to develop a depressed fracture very quickly.",
+      "kpe": "gɔlɔ-felai à gɛ̀ ǹôloŋ tôŋsu e tóo a maa-felaa."
+    },
+    {
+      "en": "if the baby is getting depressed fracture very fast then he is sick.",
+      "kpe": "a kɛ ǹôloŋ toŋsu a kɛ toôi a maa-felaa gɛ ni gáa kɔlɛi."
+    },
+    {
+      "en": "there was a woman whose peers used to gossip about her in her town.",
+      "kpe": "kpòma-nɛni tɔnɔ ɓé wɔ́lɔ kɛ̀naa, m̀arâai da kâa kɛ̀ ǹàa ɓói ŋɔtaai su."
+    },
+    {
+      "en": "this used to worry her, but there was no way for her to have a child.",
+      "kpe": "mɛnii ŋi è kɛ̀ mà a lii-sɛlɛŋ. kɛ́lɛ pere fe kɛ́ ni naa a gɛɛ é lóŋ sɔlɔ ɓó."
+    },
+    {
+      "en": "she and her husband travel around the country for people to help her but, there was nobody to help her.",
+      "kpe": "da ŋɔsurɔ̂ŋ di ɣìliŋ nɔii su gwaa kelee a gɛɛ sale kɛ́-ɓela di kpɔŋ-maa tɛɛ ɓɔ́. kɛ́lɛ núu da fe pɔri ni kpɔnîi mà."
+    },
+    {
+      "en": "the woman was worried for many years, until she became frail as if she were ill.",
+      "kpe": "nɛnîi è kɛ̀ lii-sɛlɛŋ su a kóraŋ tá-maa, é lɛ́ɛ zu é kpála kpɔ yɛ̂ɛ ǹyaa ɓé è kɛ̀ kɔ̂lɛi"
+    },
+    {
+      "en": "she used to be alone because, when she was among her friends, they would mock her or talk about their children in front of her.",
+      "kpe": "a kâa kɛ̀ nɔ ǹyaa tɔnɔ ŋuŋ ma. kpɛni fei, à kɛ̀ màrâai sáma, da kɛ̂ nɔ ɣɛ́lɛ-maa kulâi zu, kpaa máŋ dikɛ́ di-nîa-pɛlɛɛi maa-mɛni ɓò ŋ̀ɛ́i."
+    },
+    {
+      "en": "the woman was getting older, and she was worried because she had not given birth to a child.",
+      "kpe": "nya ɓe nɛnîi è kɛ̀ nâa pɔlɔ̂i, ǹíi kɛ́ nâa sɛ̀lɛŋ, kpɛni fei, vé lóŋ káaŋ ni-"
+    },
+    {
+      "en": "time was passing. the worry made her crazy, and she went into the forest where wicked animals were.",
+      "kpe": "tãi è nâa kɛ̀ tɛɛ̂i. níi-sɛlɛŋ è ŋuŋ su kɛ̀ ma é bili wolâ su, ɓɛ́i ŋwana-lɔɔ-sua támaa di kɛ̀ naai."
+    },
+    {
+      "en": "her husband and the town people got crazy for her business. the town chief added four men on the husband for them to look for her.",
+      "kpe": "ŋɔsurɔ̂ŋ da daa-belai di ɓoo a màa-mɛni. daa-kaloŋ è kpàkolo náaŋ pɛ̀lɛ ŋɔsurɔ̂ŋ ma a gɛɛ di gɔ́ri."
+    },
+    {
+      "en": "they spent many days in the bush, but they did not see her.",
+      "kpe": "nyaŋ di fólo támaa kɛ̀ nɔɔi su, dife gáa ni."
+    },
+    {
+      "en": "the swamp rice business we are talking  about in this book, it is concerning the rice people can plant with hands on lay out bed in swamp.",
+      "kpe": "bâra-mɔlɔŋ -mɛnii ɓôi gɔlɔi ŋi sui, bîlaŋɔɔi mɔlɔŋ ma da zi a diyée bêe kpua ŋá kpɛtɛɛ ma- pâra sui."
+    },
+    {
+      "en": "they can call this bed potion.",
+      "kpe": "nyaŋ da m̀aa-bee ŋi tòli a nyii-kpîniŋ."
+    },
+    {
+      "en": "dividing swamp rice work by potion side by potion.",
+      "kpe": "pâra mɔlɔŋ-tii ŋáa kɔlɛ̂ɛ a kpîniŋ-ŋa gîe-ni kɔlɛ."
+    },
+    {
+      "en": "they can plant the potions at one time or, different time just the way the workers are.",
+      "kpe": "da pɔri gbîniŋ-ŋai ŋi sîi a tãi tɔnɔ, kpaa máŋ a tãi da kpɛni-ŋa, yɛ̂ɛ berei nɔ dii kɛ̂-belai dikáa lai."
+    },
+    {
+      "en": "it is advised that a swamp farmer should start with two or three potions until they become familiar with swamp farming.",
+      "kpe": "gáa a lia-woo a gɛɛ pâra mɔlɔŋ-tii kɛ́-nuu é gɔ́ɔ pîlaŋ a kpîniŋ feerɛ kpaa máŋ saaɓa é lɛ́ɛ la zu é pâra mɔlɔŋ-tii kɛ́-tare támaa kɔ́lɔŋ."
+    },
+    {
+      "en": "upon the time the swamp worker knows about swamp work and getting rice from it, he can now make his farm larger.",
+      "kpe": "tãi nâa pâra mɔlɔŋ-tii kɛ́-nuu a gɛ́-pere kɔ̀lɔŋ la gɛ́ mɔlɔŋ sɔlɔ ɓô zui, a pɔri nâa ŋɔtii su kɛ̂tɛi."
+    },
+    {
+      "en": "half a lot or a whole plot of land can be sufficient for the entire family.",
+      "kpe": "lɔii ŋɔ kpôra kpaa máŋ êka tɔnɔ a pɔri gula kɛ̂i núu-suu tɔnɔ mɛni ma."
+    },
+    {
+      "en": "they can build the swamp to create a level area where they can direct water to and drain water from the plots.",
+      "kpe": "da pɔri pâra-tii kɛ̂i kwaa seeɛɛ ma ɓɛ́i da pɔri yá tɛ̂i naa dii-kpíniŋ-ŋai su di ŋɔnɔ gula disui."
+    },
+    {
+      "en": "they have to do it in a way that they can send water to the plots throughout the year.",
+      "kpe": "fɛ̂ɛ di gɛ́ yá kɔlɛ nyii a pɔri yá tɛɛ̂i dii pɔ́ a tãi kelee góraŋ sui."
+    },
+    {
+      "en": "that is the one that is important, and it has to be there for the swamp work.",
+      "kpe": "nyaŋ nyá ɓe m̀ɛni kpanaŋɔɔi, nyaŋ fɛ̂ɛ é kɛ́ naa pâra-mɔlɔŋ-tii kɛ́-mɛni su."
+    },
+    {
+      "en": "accept water to be there all the time where people can drain it and send it back there.",
+      "kpe": "fɛ̂ɛ nɔ yá é kɛ́ naa a tãi kelee nyii núu a pɔri gbâlai é ŋɔnɔ dɛ́ naa pôlui."
+    },
+    {
+      "en": "black dirt swamp and red clay swamp are good for swamp rice farming.",
+      "kpe": "pâra-tɛi da ɓóo-para kpɔlu di lɛ́lɛ̂i pâra-mɔlɔŋ-tii kɛ́-mɛni ma."
+    },
+    {
+      "en": "chalk clay soil and sandy clay soil are not good for swamp rice farming.",
+      "kpe": "ɓóo-kole da ŋɛ̃ya-boo fe lɛ́lɛ ni pâra-mɔlɔŋ mɛni ma."
+    },
+    {
+      "en": "when the kiwi business had not yet expanded internally, the land was shared in this way.",
+      "kpe": "gwii mɛnii kɛ́ɛ ve nií kɛ̀ pá ni gbɛlɛɛ-lɔii sui, nɔii mɛnii ŋá kɔlɛ̂i è kɛ̀ bere-sii ŋi su."
+    },
+    {
+      "en": "the boundaries between the towns, the old people were the ones made them.",
+      "kpe": "goyaŋ-pere-ŋai daa-ŋai loai wɔ́lɔ wɔlɔ nûai ɓe gbɛtɛ."
+    },
+    {
+      "en": "the reason is, the land closer to the town near the boundary belongs to that town.",
+      "kpe": "nyiŋi su kulâi ɓa a gɛɛ nɔii daai kɔlɛ goyaŋ-pere su-perei, gáa a daai pɔ́ɔ."
+    },
+    {
+      "en": "this means the town people own the land, which is divided by quarters within the town.",
+      "kpe": "nyiŋi su kulâi ɓa a gɛɛ daa-ɓelai ɓe dipɔ́ɔ ɓa nɔii nyii ŋ̀á kɔlɛ̂i góli-ŋai dîa daai sui."
+    },
+    {
+      "en": "the quarter chief is the one that can own the land at that time.",
+      "kpe": "góli-kaloŋ nyaŋ ɓe bɔ́ɔ a kɛ̂ a nɔii ti."
+    },
+    {
+      "en": "if someone wanted to get farming land, he had to ask the quarter chief for the land.",
+      "kpe": "a nii núu da a kâa kɛ̀ ŋwɛ̂lii a tíi kɛ́ lɔ̂i sɔlɔɓo, fɛ̂ɛ e góli-kâloŋ marê ké nɔii mɛni ma."
+    },
+    {
+      "en": "if at all the worker took the land from him.",
+      "kpe": "a nii dii kɛ́-nuui e nɔii kùla ǹyéeì."
+    },
+    {
+      "en": "more lands were there, that was the reason why any one you wanted, that was the one you will take and make your farm on it.",
+      "kpe": "lɔii támaa e kɛ̀ naa, mɛni ɓe nyii nûai da kâa ŋwɛ̀lii, ǹya nɔ ɓe da kâa ziɣe di tíi kɛ́ ma."
+    },
+    {
+      "en": "why has the old plan changed?",
+      "kpe": "le mɛni ɓe bere-pɔlɔi maa e fàleŋ lai."
+    },
+    {
+      "en": "when the kiwi business came into the country, with the government's order, we saw a new idea.",
+      "kpe": "gwii mɛnii páa nɔii su da gɔmɛnɛ wala-walai, kwa nâa pere-nina káa."
+    },
+    {
+      "en": "why we should change?",
+      "kpe": "le ɓe fɛɛ ku kumaa fáleŋ?"
+    },
+    {
+      "en": "we have to change because it won't be long before there is limited land for everyone in this land.",
+      "kpe": "fɛ̂ɛ ku kumaa fáleŋ, kpɛni fei, naa su fe nâa kôya ni a gɛɛ lɔii támaa fe pai kɛ̂i naa núui kelee mɛni ma nɔii ŋi sui."
+    },
+    {
+      "en": "if two people that do not like one another want the same piece of land, noise will arise between them.",
+      "kpe": "a níi nûa feerɛ nyii-ŋai dife dikîe-ni wɛ́li nii, da kɛ̀ lɔlii-kpûa tɔnɔ wɛ̂lii, sóoŋ a tôo diloai."
+    },
+    {
+      "en": "it is important to settle the problem between them. it is good to show the person who owns the land. the government is ahead.",
+      "kpe": "nyaŋ gáa a sɛŋ fɛ̂ɛ di mɛnii ŋi kpɛtɛ. gáa a mɛni-lɛlɛɛ di núui lɛ́ nyii nɔii káa a bɔ́ɔi. gɔmɛnɛi káa tuɛ-"
+    },
+    {
+      "en": "see the reason why, sometimes, people will end up fighting over land business.",
+      "kpe": "bere káa a gɛɛ ɣele da a pai serîi nûa da pai kɛ̂i kɔ̂i lɔii mɛni ma."
+    },
+    {
+      "en": "that is the reason why the government is showing land ownership.",
+      "kpe": "mɛnii ŋi ɓe gɔmɛnɛi a nâa pɛlɛ lɔii nâmu kɛ̂i la ma."
+    },
+    {
+      "en": "for the future, if anyone comes to you and asks you for a piece of land and says, 'i want this piece of land,' you will be able to tell him, 'this is my land.'",
+      "kpe": "a gɛɛ wɔ́lɔ-wɔlɔ da núu da à pà e lɔii-kpûa da maa mɛni ɓó nyɛɛi, 'ŋa ŋwɛ̂lii a nɔii-kpuai ŋi', ya pai pɔrii môi m̀a yɛ̂ɛi, 'ŋalɔii ká ŋi."
+    },
+    {
+      "en": "you will only work on it if i agree.",
+      "kpe": "ya pai pɔrii tíi kɛ̂i ma à kɛ̀ ŋa fàa ma."
+    },
+    {
+      "en": "you will have a document, it will be in the power of the government, and it will also show that you are the landowner.",
+      "kpe": "kɔlɔ a pai kɛ̂i iyéei, doɔ́ gɔmɛnɛi ŋɔwala walai mɛni ma, gɛ́ ŋɔ́nɔ ǹɛ a gɛɛ ya ipɔ́ɔ ɓa nɔii."
+    },
+    {
+      "en": "no differing talk will be between you and that person if the document given by the government is correct.",
+      "kpe": "lóno da kelee fe pai kɛ̂i kaloai ka ǹúui ti à nìi ikɔlɔi gɔmɛnɛi e dɛɛ zãâi."
+    },
+    {
+      "en": "no differing talk will be between you and that person if the document given by the government is genuine.",
+      "kpe": "lóno da kelee fe pai kɛ̂i kaloai ka ǹúui ti à nìi ikɔlɔi gɔmɛnɛi e dɛɛ zãâi."
+    },
+    {
+      "en": "the story i will tell you is about the sun and the moon.",
+      "kpe": "bɔlɔi  ŋa pâi ŋ̀wɛ̂ɛi yâi è pílaŋ la fólo da ɣáloŋ dîa."
+    },
+    {
+      "en": "sun took upon itself and went to moon and said moon, i am coming to visit you.",
+      "kpe": "fólo é wɔ́lɔ sia sîɣe é lí ɣaloŋ pɔ naa nyɛɛ ma, ɣáloŋ ŋá pai i naâ káa."
+    },
+    {
+      "en": "moon said yes, sit here. i agree for you to come and visit me.",
+      "kpe": "ɣáloŋ nyɛɛ ma, owei seeɓɛ. mvâai mu a gɛ́ɛ í pa íńaa káa."
+    },
+    {
+      "en": "while they were sitting for a long time, the sun asked the moon, 'what news do you have? it's been a long time since we've seen you here.'",
+      "kpe": "di kɛ́ɛ see-ní a zu-koyia, ɣáloŋ  è fólo marɛ̂-kɛ nyɛɛ ma, fólo ku mɛ̀ni nyaŋ kufe ta i káa ní ɓɛ."
+    },
+    {
+      "en": "moon said to sun, i have something on my mind that is the reason why i came here. what did you bring? sun asked him.",
+      "kpe": "ɣáloŋ é mò fólo ma nyɛɛ, mɛni da káa ŋ́goi ńyâ ɓe ŋá pa la ɓɛ. le mɛni ɓe í pá lai? fólo e marê-kɛ."
+    },
+    {
+      "en": "moon said to the sun, 'i came so that we can eat each other's babies.'",
+      "kpe": "ɣáloŋ e mò fólo ma nyɛɛ, ŋá pa a gɛ́ɛ kuku-kie-ni lóŋ mii."
+    },
+    {
+      "en": "then the sun said, 'i agree. but whose son will be first?'",
+      "kpe": "ǹya ɓe fólo é mò ma nyɛɛ ŋá fáa. kɛ́lɛ gbɛɛ ɓe kwa pâi ǹóŋ mii fúlɔi?"
+    },
+    {
+      "en": "then the sun said to the moon, 'i am coming to you so that we can eat your son first before we eat my son.'",
+      "kpe": "ǹya ɓe fólo e mò ɣaloŋ ma nyɛɛ, ŋá pâi i pɔ́ naa ku ilóŋ mii ku lɛɛ pai ŋ́ɔi lónŋ mii."
+    },
+    {
+      "en": "moon told him, 'm̀ḿ, the thing you are saying, before i agreed, now i do not agree.'",
+      "kpe": "ǹya ɓe ɣáloŋ è mò mà nyɛɛ, m̀ḿ, mɛnii yá mm̂ môi, ti ŋá lɛɛ pái fáa mà ḿvé fáa ti mà."
+    },
+    {
+      "en": "let us eat your child before we eat my child tomorrow. then they ate the sun's only son.",
+      "kpe": "ku ilóŋ mii ku lɛɛ pá ŋ́ɔi mii tinâa ǹya ɓe di fólo ŋɔlóń mii."
+    },
+    {
+      "en": "sun told moon , i will come to your house very soon so that we can eat you son.",
+      "kpe": "fólo è mò ɣáloŋ ma nyɛɛ, ŋá tinaa so-mui i pɛ́rɛi lá a gɛɛ ku i lóŋ mii."
+    },
+    {
+      "en": "when day broke, sun went to moon for them to eat his child.",
+      "kpe": "tãi ɣele è ɓɔ lái fólo e li ɣáloŋ pɔ naa a gɛ́ɛ di ǹóŋ mii."
+    },
+    {
+      "en": "then, moon told sun, go and come back tomorrow because, i have not prepared myself for us to eat my child.",
+      "kpe": "kɛ́lɛ ɣáloŋ e mò ma nyɛɛ, li i tinaa pá. kpɛni fei ḿvé ni ŋ́gbiŋ kpɛ́tɛ ni a gɛ́ɛ ku ńóŋ mii."
+    },
+    {
+      "en": "if you come tomorrow, we will eat  my child. sun told him,o, i do not want to come here tomorrow.",
+      "kpe": "à kɛ̀ yá tinaa pá kwa pái ńóŋ mii. ǹya be fólo é mò ma nyɛɛ. o, ḿvé ŋ̀wɛlii ŋà tinaa pá pôlu."
+    },
+    {
+      "en": "allow me to sleep here, when day brakes then, we can eat your child.",
+      "kpe": "ye ǹɛɛ naa ŋa nyii ɓɛ ɣele é ɓɔ ku iloŋ mii."
+    },
+    {
+      "en": "moon told him, m̀ḿ, you could sleep here, but, there is no way because, i will be receiving a stranger.",
+      "kpe": "ǹyá be ɣáloŋ e mò ma nyɛɛ, m̀ḿ, i maa nɛ̃ɛ i nyii ɓɛ, kɛ́lɛ pere fe zu kpɛni fei ŋɔ̃ɛɛ káa pâi ŋ́gɔ́ɔ mɛi."
+    },
+    {
+      "en": "you yourself know that my house is not big.",
+      "kpe": "yá kpiŋ i gɔlɔŋ a gɛ́ɛ ŋá pɛ́rɛi mu fe kɛ́tɛ ti."
+    },
+    {
+      "en": "you go, and the next day, he said, 'moon, i have come.' the moon told him, 'sun, do you not get tired?'",
+      "kpe": "ye li pôlu ma ɣele. nyɛɛ ɣáloŋ, ŋaâ pá. ǹya be ɣáloŋ e mò ma nyɛɛ, fólo ifii fá kpɛɛ?"
+    },
+    {
+      "en": "then, after a long time, the sun began to tire and left, and did not come back again.",
+      "kpe": "ǹya ɓe di lɛɛ zu fólo fii e kpɛɛ é li vé nɔnɔ paŋ ni pôlu."
+    },
+    {
+      "en": "that is the reason why the moon is always in the sky; we call it the moon. this is the end of the story about the sun and the moon.",
+      "kpe": "zeŋ ká ti wɔlɔ ɣáloŋ káa la ɣelêi, nyii kwa dóli a pɛmɛ̂nɛ-kau. mɛni-pɔlɔi nyii pîlaŋ fólo da ɣáloŋ mai gbɛɛ ŋa ká ti."
+    },
+    {
+      "en": "there were two chiefs, one was in monrovia, and the other one was like in gbarnga.",
+      "kpe": "kâloŋ feerɛ ɓe wɔlɔ kɛ̂ naa ǹúui dɔnɔ e kɛ́ yɛ̂ɛ dûkɔɔ. marɑŋ-nuui kɛ́ ɓo yɛ́ɛ gbaŋ-ŋa."
+    },
+    {
+      "en": "the chief who was in monrovia had a girl child.",
+      "kpe": "nyíŋi má kâloŋ kɛ́ yɛ́ɛ dûkɔɔ, e loŋ nɛni kaa."
+    },
+    {
+      "en": "this girl child was very clever.",
+      "kpe": "nóŋ-nɛniŋi e kɛ a daliɛ kpɔŋ a ŋanaa."
+    },
+    {
+      "en": "she told her father she wanted to marry a man who would be as clever as her.",
+      "kpe": "nya ɓe e m̀ó ǹâŋ ma nyɛ̃ɛ, à ŋ̀wɛ̂lii é surɔ̂ŋ kúla nyii pâi kɛ̂i a dàreɛ yɛ́ɛ ǹyaa."
+    },
+    {
+      "en": "the chief who was living in gbarnga had a son who said he wanted to marry a woman who would be as clever as him.",
+      "kpe": "nya ɓe gâloŋ ǹyii kɛ́ yɛ́ɛ gbaŋai ŋɔloŋ-surɔŋ e m̀o nyɛ̃ɛ, à ŋ̀wɛ̂lii e nɛnii kula nyii pâi kɛ̂i a dareɛ yɛ́ɛ ǹyaa."
+    },
+    {
+      "en": "one day the chief that was in gbarnga told his son, let us go and visit my friend.",
+      "kpe": "ǹya ɓe e kɛ́ a ɣele tɔnɔ da. gâloŋ nyii kɛ́ yɛ́ɛ gbaŋai e mò nóŋ-surɔŋ má pá kuli ńâoi nâa kaâ."
+    },
+    {
+      "en": "while on their way going,they reached in a town where one person die there.",
+      "kpe": "di kɛ́ɛ liî di kúla taa loŋ tɔnɔ da su nyii núu da e saa naa."
+    },
+    {
+      "en": "the people were crying so much",
+      "kpe": "nûai dikɛ́ wɔ́lɔi a dámaa."
+    },
+    {
+      "en": "the boy asked his father, 'the person they are crying for, did he really die or did he not die?'",
+      "kpe": ". nyà ɓe surɔ̂ŋ-loŋ ŋi e ǹaŋ marê-kɛ, nyɛɛ m̀a, núui ti da zaa-wɔlɔ-kɛi ti é saa kpaa maŋ vé saa ti?"
+    },
+    {
+      "en": "his father got angry with him and said to him, 'do not ask me stupid questions.'",
+      "kpe": "nâŋ lii è wãna mà nyɛɛ mà, ife móko marê-kɛ kɛ̀ a ńyaa."
+    },
+    {
+      "en": "when they reached the chief, the boy told his father, 'let someone give him water to drink.'",
+      "kpe": "gɛ̀ɛ da seri gâloŋ pɔ́ naai, surɔ̂ŋ noi è mò ǹaŋ má a gɛɛ é ɓo di yá tɛ́ɛ bɔ e gbele."
+    },
+    {
+      "en": "when the girl was bringing the water, the boy asked his father again, 'the water they are bringing, is the water in the cup or the cup in the water?'",
+      "kpe": "nɛni-loi kɛ́ɛ pai a nyài, surɔŋ-loi è ŋɔnɔ ǹâŋ marê-kɛ nyɛɛ mai, nyai ti da pai lâi gáa gɔɛ̂i su kpaa maŋ gɔɛ̂i káa nyài su?"
+    },
+    {
+      "en": "his father again got angry on him and said to his friend, my friend, this boy can ask foolish questions.",
+      "kpe": "nya ɓe ǹaŋ-lii è ŋɔnɔ wãna ma nyɛɛ ǹâoi, nóloŋ ŋi a ɓoko marê-kɛ támaa kɛ."
+    },
+    {
+      "en": "he asked me again on the road, the person they are crying for, is he dead or he did not die?",
+      "kpe": "e ŋɔnɔ da kɛ́ a ǹyaa berei su nyɛɛ m̀âi, núui da zaa-wɔlɔ-kɛi ti e saa kpaa mȧŋ vè saaŋ ni?"
+    },
+    {
+      "en": "the little girl told the chief, he did not ask foolish question.",
+      "kpe": "nyà ɓe nɛni-lo e mó gâloŋ má nyɛɛ, vè ɓoko marê-kɛ́ɛ kɛ́ŋ ni."
+    },
+    {
+      "en": "the person died or did not die means, the person who died, did his name die or did his name not die, because someone can die, but the name cannot die.",
+      "kpe": "núui é saa kpaa vè saa ni zukulâi ɓa núui ti zaai kɛ tii nàa e saa kpaa vè saa ni. kpɛni fe núu a saa, kɛ́lɛ, nàa fá saa."
+    },
+    {
+      "en": "the question he asked, 'is the water in the cup or is it not in the cup?' means, 'the woman you said you will give me, is she the one or not?'",
+      "kpe": "marê-kɛɛi e gɛ̀ nyɛɛ, nyài káa gɔɛ̂i su kpaa vè zui, zukalâi ɓa nɛ̀nii ikɛ́ ŋa pâi dɛɛ̂i i pɔi nyà ɓe ŋí kpaa nyà fêe?"
+    },
+    {
+      "en": "when the girl explained these parables, the two chiefs thought about what these children had earlier planned to do.",
+      "kpe": "gɛ̀ɛ naa nɛni-loi ŋi a zaŋ-male-kɛ-ŋai ŋi sukulâi, gâloŋ feerɛ di dikili-ŋa sia e pilaŋ la dilonii-woo ma,"
+    },
+    {
+      "en": "they said to them it is good for you both to get marry.",
+      "kpe": "diɛ dia, maa-nɛ̃ɛ nɔ ká kakiɛ-ni kúla a surɔ̂ŋ da nɛ́ni."
+    },
+    {
+      "en": "when the boy decided to go and visit the girl, he bought, snuff for wicky old lady, a meat for the big dog.",
+      "kpe": "nya ɓe tãi nôo-naai ŋi è gbìŋ kpɛ́tɛ la a gɛ́ɛ é pa nɛni naa kaâi, e taâŋ fũa yá wãna-lɔɔ nɛni-pɔlɔ mɛ̀ni ma. e sua yá ɣila sirɛ-kɛtɛ̂i maa mɛni ma."
+    },
+    {
+      "en": "when he reached to the chief house, he took the snuff and give it to the old lady, he passed and went to the dog and give it the meat.",
+      "kpe": "tãi e seri la gâloŋ ŋɔkorŋ̂ lai, e taŋ̂ fũaŋ seɣe e dɛ̀ɛ nɛɛ pɔlɔi pɔ. e tɛɛ è li é zuai tóo ɣilai mè."
+    },
+    {
+      "en": "then, he passed and went to the girl and asked her for love and the girl agreed.",
+      "kpe": "e tɛ́ɛ é li nɛni-lo pɔ́ naa. nya ɓe è mò nɛni-lo mà a gɛɛ a ŋ̀wɛ̂li. nɛnii e fáa mà."
+    },
+    {
+      "en": "while they were there, most of  the people got angry why that type of boy has taken away a beautiful girl from them.",
+      "kpe": "tãi di lɛɛ́ la zu, nûai támaa lii e wãna a gɛ́ɛ le ɓe kɛ́ lóloń kɛɛ-ti a nɛni lɛ́lɛɛ kúla diyéei."
+    },
+    {
+      "en": "for this reason they decided to kill him.",
+      "kpe": "nya ɓe dí maa-kili-tee a gɛ́ɛ di baa."
+    },
+    {
+      "en": "they captured him and carry him in the bush to kill him.",
+      "kpe": "di nɛɣɛ̃ŋ di li nɔɔi su a gɛ́ɛ di baa."
+    },
+    {
+      "en": "he told them, before you can kill me, allow me to eat from my wife.",
+      "kpe": ". nya ɓe è mò dia nyɛɛi, ká lɛ́ɛ pâi ḿbaâi, ká nɛ̀ɛ naa ŋá ŋanɛni ɣili-ɓa mii."
+    },
+    {
+      "en": "then he told one of them to go and tell his wife to cook dry rice and send it.",
+      "kpe": "nya ɓe è mò nùui tɔnɔ ma á gɛɛ e li e mò ŋɔnɛni ma é ɓá-kpala ɣili e dɛɛ."
+    },
+    {
+      "en": "if she cook it, she should put one chicken egg in the middle, she should put oil on it, put spoon inside it and send it.",
+      "kpe": "a ŋili e tɛ́ɛ-ɣâloŋ tɔnɔ lɔ zamai, e wúlɔ tinâŋ mà, é mîna too zu è dɛɛ."
+    },
+    {
+      "en": "when the woman head the message, she knew that something happen in the bush.",
+      "kpe": "nya ɓe tãi nɛnîi e ŋorɛ̂ɛ-wooi mɛni lai, è gɔlɔŋ a gɛɛ mɛni da aâ kúla nɔɔi su."
+    },
+    {
+      "en": "the woman said i hold word.",
+      "kpe": "nyà ɓe nɛnîi è mo ǹyɛɛi ŋ̀a maa soŋ."
+    },
+    {
+      "en": "she said in her heart, i am going to tell my father to sent people in the bush to rescue my husband.",
+      "kpe": "é mo goi pêre nyɛ̀ɛi–ŋaliî môi nâŋ ma é nûaa tɛ́ɛ nɔɔi su di ŋá surɔ̀ŋ kula-yéei kɛ́."
+    },
+    {
+      "en": "because, chicken egg, oil and rice means, he is amongst a dangerous group in the forest.",
+      "kpe": "kpɛni fei dɛ̀ɛ-ɣaloŋ, wúlɔi da m̀ái sukúlai ɓa, gaa kpɔŋ sama nɔɔi su mɛni kpôlu su."
+    },
+    {
+      "en": "the chief sent people to rescue him from the enemy very quickly and then brought him back; of course, that happened very fast.",
+      "kpe": "nyà ɓe gâloŋ e nûa tɛ́ɛ digula-yêei kɛ a maa-felaa di pa la, nyaŋ e kɛ ti a maa-felaa."
+    },
+    {
+      "en": "it is finished",
+      "kpe": "âa kpɛ̀ɛ."
+    }
+]
