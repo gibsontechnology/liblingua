@@ -8,6 +8,7 @@ import { createApiKey, listApiKeys, revokeApiKey } from '../api/apiKeys';
 import { updateProfile, changeEmail, changePassword, setup2FA, verify2FA, disable2FA } from '../api/auth';
 import { useLanguages, LANGUAGES as FALLBACK_LANGUAGES } from '../components/LanguageSelector';
 import { myBadges, myStreak } from '../api/badges';
+import { getStats } from '../api/stats';
 
 const DOMAIN_COLORS = {
   health:         'bg-green-100 text-green-800',
@@ -50,6 +51,13 @@ export default function Dashboard() {
   const langs = apiLangs.length > 0 ? apiLangs : FALLBACK_LANGUAGES;
 
   const [activeSection, setActiveSection] = useState('overview');
+
+  // Platform-wide per-language totals (same source as the landing page), shown
+  // beside the user's own counts so imported corpora are visible here too.
+  const [platformByLang, setPlatformByLang] = useState({});
+  useEffect(() => {
+    getStats().then(({ data }) => setPlatformByLang(data?.per_language || {})).catch(() => {});
+  }, []);
 
   // Translation history
   const [translations, setTranslations] = useState([]);
@@ -445,12 +453,14 @@ export default function Dashboard() {
 
                   {/* Language breakdown */}
                   <div className="card mb-6">
-                    <h3 className="font-bold text-liberia-red mb-4">Contributions by Language</h3>
+                    <h3 className="font-bold text-liberia-red mb-1">Translations by Language</h3>
+                    <p className="text-xs text-gray-500 mb-4">Platform total, including imported corpora. Your own contributions are shown underneath.</p>
                     <div className="grid grid-cols-2 sm:grid-cols-4 gap-3">
                       {langs.map((l) => (
                         <div key={l.value} className="text-center p-3 bg-gray-50 rounded-lg border border-gray-100">
                           <p className="text-sm font-semibold text-liberia-red">{l.label}</p>
-                          <p className="text-3xl font-bold mt-1 text-liberia-red">{byLang[l.value] || 0}</p>
+                          <p className="text-3xl font-bold mt-1 text-liberia-red">{(platformByLang[l.value]?.total || 0).toLocaleString()}</p>
+                          <p className="text-xs text-gray-500 mt-1">You: {byLang[l.value] || 0}</p>
                         </div>
                       ))}
                     </div>
