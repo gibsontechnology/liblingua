@@ -96,7 +96,7 @@ describe('getStats', () => {
     const res = mockRes();
     await getStats({}, res, jest.fn());
     const { per_language } = res.json.mock.calls[0][0];
-    expect(per_language.kpelle).toEqual({ total: 0, validated: 0, locked_samples: 0 });
+    expect(per_language.kpelle).toEqual({ total: 0, validated: 0, locked_samples: 0, source_items: 0 });
   });
 
   test('per_language merges translation counts correctly', async () => {
@@ -112,9 +112,9 @@ describe('getStats', () => {
     const res = mockRes();
     await getStats({}, res, jest.fn());
     const { per_language } = res.json.mock.calls[0][0];
-    expect(per_language.kpelle).toEqual({ total: 42, validated: 30, locked_samples: 7 });
-    expect(per_language.bassa).toEqual({ total: 10, validated: 5, locked_samples: 0 });
-    expect(per_language.grebo).toEqual({ total: 0, validated: 0, locked_samples: 0 });
+    expect(per_language.kpelle).toEqual({ total: 42, validated: 30, locked_samples: 7, source_items: 0 });
+    expect(per_language.bassa).toEqual({ total: 10, validated: 5, locked_samples: 0, source_items: 0 });
+    expect(per_language.grebo).toEqual({ total: 0, validated: 0, locked_samples: 0, source_items: 0 });
   });
 
   test('total_translations sums all language totals', async () => {
@@ -159,6 +159,18 @@ describe('getStats', () => {
     const { domain_breakdown } = res.json.mock.calls[0][0];
     expect(domain_breakdown).toContainEqual({ domain: 'health',  sample_count: 10 });
     expect(domain_breakdown).toContainEqual({ domain: 'general', sample_count: 8 });
+  });
+
+  test('credits Kpelle -> English items to Kpelle', async () => {
+    setupMocks({ perLang: [{ target_language: 'kpelle', total: 4, validated: 1 }] });
+    prisma.$queryRaw
+      .mockResolvedValueOnce([{ language: 'kpelle', total: 2979n, validated: 0n, audio: 0n }])
+      .mockResolvedValueOnce([{ language: 'kpelle', items: 2979n }]);
+    const res = mockRes();
+    await getStats({}, res, jest.fn());
+    const { per_language, total_translations } = res.json.mock.calls[0][0];
+    expect(per_language.kpelle).toMatchObject({ total: 2983, validated: 1, source_items: 2979 });
+    expect(total_translations).toBe(2983);
   });
 
   test('calls next(err) on prisma failure', async () => {

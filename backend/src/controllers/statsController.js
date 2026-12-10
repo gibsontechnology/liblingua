@@ -21,6 +21,8 @@ async function getStats(_req, res, next) {
       textOnlyCount,
       totalValidated,
       audioPerLanguage,
+      localSourceTranslations,
+      localSourceItems,
     ] = await Promise.all([
       prisma.englishSample.count(),
       prisma.contributor.count({ where: { is_active: true } }),
@@ -51,12 +53,28 @@ async function getStats(_req, res, next) {
         where: { audio_path: { not: null } },
         _count: { _all: true },
       }),
+      // Items whose source is a local language (e.g. Kpelle -> English) count
+      // toward that language; target_language alone would file them as English.
+      prisma.$queryRaw`
+        SELECT s.source_language AS language,
+               COUNT(*) AS total,
+               SUM(CASE WHEN t.review_state = 'APPROVED' THEN 1 ELSE 0 END) AS validated,
+               SUM(CASE WHEN t.audio_path IS NOT NULL THEN 1 ELSE 0 END) AS audio
+        FROM translations t
+        JOIN english_samples s ON s.id = t.sample_id
+        WHERE s.source_language <> 'english'
+        GROUP BY s.source_language`,
+      prisma.$queryRaw`
+        SELECT source_language AS language, COUNT(*) AS items
+        FROM english_samples
+        WHERE source_language <> 'english'
+        GROUP BY source_language`,
     ]);
 
     // Build per-language map
     const langStats = {};
     for (const lang of LANGUAGES) {
-      langStats[lang] = { total: 0, validated: 0, locked_samples: 0 };
+      langStats[lang] = { total: 0, validated: 0, locked_samples: 0, source_items: 0 };
     }
     for (const row of translationsPerLanguage) {
       if (langStats[row.target_language]) {
@@ -77,6 +95,17 @@ async function getStats(_req, res, next) {
       if (langStats[row.target_language]) {
         langStats[row.target_language].audio_count = row._count._all;
       }
+    }
+
+    for (const row of localSourceTranslations || []) {
+      const stats = langStats[row.language];
+      if (!stats) continue;
+      stats.total += Number(row.total);
+      stats.validated += Number(row.validated || 0);
+      stats.audio_count = (stats.audio_count || 0) + Number(row.audio || 0);
+    }
+    for (const row of localSourceItems || []) {
+      if (langStats[row.language]) langStats[row.language].source_items = Number(row.items);
     }
 
     const totalTranslations = Object.values(langStats).reduce((s, l) => s + l.total, 0);
