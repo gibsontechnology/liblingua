@@ -164,13 +164,27 @@ describe('getStats', () => {
   test('credits Kpelle -> English items to Kpelle', async () => {
     setupMocks({ perLang: [{ target_language: 'kpelle', total: 4, validated: 1 }] });
     prisma.$queryRaw
-      .mockResolvedValueOnce([{ language: 'kpelle', total: 2979n, validated: 0n, audio: 0n }])
+      .mockResolvedValueOnce([{ language: 'kpelle', target_language: 'english', total: 2979n, validated: 0n, audio: 0n }])
       .mockResolvedValueOnce([{ language: 'kpelle', items: 2979n }]);
     const res = mockRes();
     await getStats({}, res, jest.fn());
     const { per_language, total_translations } = res.json.mock.calls[0][0];
     expect(per_language.kpelle).toMatchObject({ total: 2983, validated: 1, source_items: 2979 });
     expect(total_translations).toBe(2983);
+  });
+
+  test('does not double-count when the target language is also tracked', async () => {
+    setupMocks({ perLang: [{ target_language: 'english', total: 2979 }] });
+    prisma.language.findMany.mockResolvedValue(['kpelle', 'english'].map((value) => ({ value })));
+    prisma.$queryRaw
+      .mockResolvedValueOnce([{ language: 'kpelle', target_language: 'english', total: 2979n, validated: 0n, audio: 0n }])
+      .mockResolvedValueOnce([{ language: 'kpelle', items: 2979n }]);
+    const res = mockRes();
+    await getStats({}, res, jest.fn());
+    const { per_language, total_translations } = res.json.mock.calls[0][0];
+    expect(per_language.kpelle.total).toBe(2979);
+    expect(per_language.english.total).toBe(2979);
+    expect(total_translations).toBe(2979);
   });
 
   test('calls next(err) on prisma failure', async () => {

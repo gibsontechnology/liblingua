@@ -57,13 +57,14 @@ async function getStats(_req, res, next) {
       // toward that language; target_language alone would file them as English.
       prisma.$queryRaw`
         SELECT s.source_language AS language,
+               t.target_language AS target_language,
                COUNT(*) AS total,
                SUM(CASE WHEN t.review_state = 'APPROVED' THEN 1 ELSE 0 END) AS validated,
                SUM(CASE WHEN t.audio_path IS NOT NULL THEN 1 ELSE 0 END) AS audio
         FROM translations t
         JOIN english_samples s ON s.id = t.sample_id
         WHERE s.source_language <> 'english'
-        GROUP BY s.source_language`,
+        GROUP BY s.source_language, t.target_language`,
       prisma.$queryRaw`
         SELECT source_language AS language, COUNT(*) AS items
         FROM english_samples
@@ -97,7 +98,11 @@ async function getStats(_req, res, next) {
       }
     }
 
+    // A translation is counted once in the overall total, even when it also
+    // appears under both its source and target language below.
+    let totalTranslations = Object.values(langStats).reduce((s, l) => s + l.total, 0);
     for (const row of localSourceTranslations || []) {
+      if (!langStats[row.target_language]) totalTranslations += Number(row.total);
       const stats = langStats[row.language];
       if (!stats) continue;
       stats.total += Number(row.total);
@@ -107,8 +112,6 @@ async function getStats(_req, res, next) {
     for (const row of localSourceItems || []) {
       if (langStats[row.language]) langStats[row.language].source_items = Number(row.items);
     }
-
-    const totalTranslations = Object.values(langStats).reduce((s, l) => s + l.total, 0);
 
     res.json({
       total_samples:         totalSamples,
