@@ -44,7 +44,9 @@ async function getTranslations(req, res, next) {
     const { sample_id, language, has_audio, page = '1', limit = '50' } = req.query;
     const where = {};
     if (sample_id)           where.sample_id       = sample_id;
-    if (language)            where.target_language = language;
+    // Per-language view: translations into the language and items whose
+    // source is in it (e.g. Kpelle -> English).
+    if (language)            where.OR = [{ target_language: language }, { sample: { source_language: language } }];
     if (has_audio === 'true')  where.audio_path    = { not: null };
     if (has_audio === 'false') where.audio_path    = null;
 
@@ -56,10 +58,10 @@ async function getTranslations(req, res, next) {
         where,
         include: {
           contributor: {
-            select: { id: true, name: true, native_language: true, region_of_origin: true, is_l1_speaker: true },
+            select: { id: true, name: true, native_language: true, region_of_origin: true, is_l1_speaker: true, is_external_source: true, external_source_url: true },
           },
           sample: { select: {
-            id: true, text: true, domain: true, difficulty: true,
+            id: true, text: true, domain: true, difficulty: true, source_language: true,
             surfaceSimilaritySignals: {
               select: { target_language: true, method: true, score: true },
             },
@@ -90,7 +92,7 @@ async function getContributorTranslations(req, res, next) {
     const [translations, total] = await Promise.all([
       prisma.translation.findMany({
         where:   { contributor_id: req.user.id },
-        include: { sample: { select: { id: true, text: true, domain: true, difficulty: true } } },
+        include: { sample: { select: { id: true, text: true, domain: true, difficulty: true, source_language: true } } },
         orderBy: { created_at: 'desc' },
         take,
         skip,
@@ -189,7 +191,7 @@ async function reviewQueue(req, res, next) {
             languageVariety: { select: { code: true, name: true, autonym: true } },
             orthography: { select: { code: true, name: true, script: true, version: true } },
             guideline: { select: { version: true, title: true, content_url: true } },
-            sample: { select: { id: true, text: true, domain: true, difficulty: true } },
+            sample: { select: { id: true, text: true, domain: true, difficulty: true, source_language: true } },
           },
         },
       },

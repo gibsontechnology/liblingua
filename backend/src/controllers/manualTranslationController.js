@@ -34,7 +34,7 @@ async function createManualTranslation(req, res, next) {
 
     // ── Find or create the English sample ──────────────────────────────────────
     let sample = await prisma.englishSample.findFirst({
-      where: { text: source_text.trim() },
+      where: { text: source_text.trim(), source_language: 'english' },
     });
 
     if (!sample) {

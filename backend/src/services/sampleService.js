@@ -36,6 +36,7 @@ async function pickSampleForContributor(contributorId, language) {
       where: {
         is_gold_standard: true,
         source_release_eligible: true,
+        source_language: 'english',
         translations: { none: { contributor_id: contributorId, target_language: language } },
       },
       take: 10,
@@ -50,7 +51,7 @@ async function pickSampleForContributor(contributorId, language) {
   const translatedSamples = await prisma.translation.findMany({
     where: {
       target_language: language,
-      sample: { is_gold_standard: false, source_release_eligible: true },
+      sample: { is_gold_standard: false, source_release_eligible: true, source_language: 'english' },
     },
     select: { sample: { select: { domain: true } } },
   });
@@ -81,6 +82,7 @@ async function _queryCandidates(contributorId, language, domain) {
     where: {
       is_gold_standard: false,
       source_release_eligible: true,
+      source_language: 'english',
       ...(domain ? { domain } : {}),
       translations: {
         none: { contributor_id: contributorId, target_language: language },
@@ -106,12 +108,12 @@ async function getLanguageProgress(language) {
   await _assertLanguageExists(language);
 
   const [total, translationGroups] = await Promise.all([
-    prisma.englishSample.count({ where: { is_gold_standard: false, source_release_eligible: true } }),
+    prisma.englishSample.count({ where: { is_gold_standard: false, source_release_eligible: true, source_language: 'english' } }),
     prisma.translation.groupBy({
       by: ['sample_id'],
       where: {
         target_language: language,
-        sample: { is_gold_standard: false, source_release_eligible: true },
+        sample: { is_gold_standard: false, source_release_eligible: true, source_language: 'english' },
       },
       _count: { _all: true },
     }),

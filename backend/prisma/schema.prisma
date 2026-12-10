@@ -230,6 +230,9 @@ model EnglishSample {
   is_gold_standard  Boolean    @default(false)
   legacy_iaa_score  Float?     @map("iaa_score") // retained only for migration compatibility
   created_at        DateTime   @default(now())
+  /// Language of `text`. "english" for the original English-first prompts; a
+  /// local language (e.g. "kpelle") for items translated into English.
+  source_language   String     @default("english") @db.VarChar(32)
 
   // Source and rights provenance. Legacy rows remain ineligible until reviewed.
   text_hash                 String?              @unique
@@ -265,6 +268,7 @@ model EnglishSample {
   @@index([near_duplicate_group])
   @@index([source_release_eligible])
   @@index([specialist_review_status])
+  @@index([source_language])
   @@map("english_samples")
 }
 
@@ -327,6 +331,11 @@ model Contributor {
   is_admin         Boolean   @default(false)
   role             Role      @default(CONTRIBUTOR)
   is_active        Boolean   @default(true)
+
+  /// Non-login attribution account for a third-party source (e.g. a licensed
+  /// Hugging Face corpus) credited as the translator of imported rows.
+  is_external_source  Boolean @default(false)
+  external_source_url String? @db.Text
 
   // Email verification
   email_verified       Boolean   @default(false)

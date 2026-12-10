@@ -97,6 +97,7 @@ module.exports = {
   REVIEW_STATUSES,
   SOURCE_KINDS,
   exactTextHash,
+  normaliseSourceText,
   initialSourceFields,
   evaluateSourceEligibility,
   validateProvenancePatch,

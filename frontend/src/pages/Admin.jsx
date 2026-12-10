@@ -22,6 +22,23 @@ import ReleaseManagementTab from '../components/ReleaseManagementTab';
 const DOMAINS = ['general', 'health', 'legal', 'education', 'news', 'conversational'];
 
 // ── Inline confirm dialog ─────────────────────────────────────────────────────
+// Source items can be English (English -> local language) or a local language
+// translated into English (e.g. Kpelle -> English from an imported corpus).
+const capitalise = (value) => (value ? value.charAt(0).toUpperCase() + value.slice(1) : '');
+const sourceLanguageLabel = (t) => capitalise(t.sample?.source_language || 'english');
+
+// Imported rows are credited to the third-party source they came from.
+function TranslatorCredit({ contributor, compact = false }) {
+  if (!contributor) return null;
+  if (contributor.is_external_source) {
+    return <>
+      <a href={contributor.external_source_url} target="_blank" rel="noreferrer" className="font-semibold text-liberia-blue underline">{contributor.name}</a>
+      <span className={`badge bg-amber-100 text-amber-800 ${compact ? 'mt-1 inline-block' : 'ml-1'}`}>Hugging Face source</span>
+    </>;
+  }
+  return <strong>{contributor.name}</strong>;
+}
+
 function ConfirmDialog({ message, onConfirm, onCancel, confirmLabel = 'Confirm', danger = false }) {
   return (
     <div className="p-3 bg-red-50 border border-red-200 rounded-lg text-sm mb-3">
@@ -228,7 +245,7 @@ function TranslationsTab() {
             <div key={t.id} className="card">
               <div className="grid md:grid-cols-2 gap-4">
                 <div>
-                  <p className="text-xs text-gray-400 mb-1">Source (EN)</p>
+                  <p className="text-xs text-gray-400 mb-1">Source ({sourceLanguageLabel(t)})</p>
                   <p className="text-sm text-gray-700">{t.sample?.text}</p>
                 </div>
                 <div>
@@ -237,8 +254,8 @@ function TranslationsTab() {
                 </div>
               </div>
               <div className="mt-3 flex flex-wrap items-center gap-3 text-xs text-gray-500">
-                <span>By: <strong>{t.contributor?.name}</strong></span>
-                <span>Region: {t.contributor?.region_of_origin}</span>
+                <span>{t.contributor?.is_external_source ? 'Translator:' : 'By:'} <TranslatorCredit contributor={t.contributor} /></span>
+                {!t.contributor?.is_external_source && <span>Region: {t.contributor?.region_of_origin}</span>}
                 {t.dialect && <span>Dialect: {t.dialect}</span>}
                 <span className={`badge ${t.review_state === 'APPROVED' ? 'bg-green-100 text-green-700' : 'bg-yellow-100 text-yellow-700'}`}>
                   {(t.review_state || 'PENDING_REVIEW').replaceAll('_', ' ')}
@@ -383,7 +400,7 @@ function ReviewQueueTab() {
               <div key={assignment.id} className="card space-y-4">
                 <div className="grid md:grid-cols-2 gap-4">
                   <div>
-                    <p className="text-xs text-gray-400 mb-1">Source (English)</p>
+                    <p className="text-xs text-gray-400 mb-1">Source ({sourceLanguageLabel(t)})</p>
                     <p className="text-sm">{t.sample?.text}</p>
                   </div>
                   <div>
@@ -852,8 +869,8 @@ function LangViewer({ lang, label, onClose }) {
           <table className="w-full text-sm">
             <thead>
               <tr className="border-b text-left text-gray-500 text-xs">
-                <th className="pb-2 font-medium px-4 py-3">Source (EN)</th>
-                <th className="pb-2 font-medium px-4">{label} Translation</th>
+                <th className="pb-2 font-medium px-4 py-3">Source</th>
+                <th className="pb-2 font-medium px-4">Translation</th>
                 <th className="pb-2 font-medium px-4">Contributor</th>
                 <th className="pb-2 font-medium px-4">Domain</th>
                 <th className="pb-2 font-medium px-4">Quality</th>
@@ -866,15 +883,15 @@ function LangViewer({ lang, label, onClose }) {
                 <tr key={t.id} className="hover:bg-gray-50">
                   <td className="px-4 py-3 text-gray-600 max-w-xs">
                     <p className="line-clamp-2 text-xs">{t.sample?.text}</p>
-                    <span className="text-xs text-gray-400">{t.sample?.difficulty} · {t.sample?.domain}</span>
+                    <span className="text-xs text-gray-400">{sourceLanguageLabel(t)} → {capitalise(t.target_language)} · {t.sample?.difficulty}</span>
                   </td>
                   <td className="px-4 py-3 font-medium text-gray-800 max-w-xs">
                     <p className="line-clamp-2">{t.translated_text}</p>
                     {t.dialect && <span className="text-xs text-gray-400">{t.dialect}</span>}
                   </td>
                   <td className="px-4 py-3 text-xs text-gray-500">
-                    <p className="font-medium text-gray-700">{t.contributor?.name}</p>
-                    <p>{t.contributor?.region_of_origin}</p>
+                    <p className="font-medium text-gray-700"><TranslatorCredit contributor={t.contributor} compact /></p>
+                    {!t.contributor?.is_external_source && <p>{t.contributor?.region_of_origin}</p>}
                     {t.contributor?.is_l1_speaker && <span className="text-liberia-red font-semibold">L1</span>}
                   </td>
                   <td className="px-4 py-3">

@@ -1,0 +1,2 @@
+# Third-party source snapshots must stay byte-identical to their recorded checksums.
+backend/data/sources/** -text

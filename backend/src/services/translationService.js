@@ -47,6 +47,13 @@ async function submitTranslation({
     const provenance = typeof sample.provenance_metadata === 'string'
       ? JSON.parse(sample.provenance_metadata || '{}')
       : (sample.provenance_metadata || {});
+    // English-first contributions only; local-language sources (e.g. Kpelle ->
+    // English) are curated through imports and review, not this queue.
+    if ((sample.source_language || 'english') !== 'english') {
+      const err = new Error('This prompt is not an English source sentence');
+      err.status = 409;
+      throw err;
+    }
     const isPendingContributorSource = sample.source_kind === 'MANUAL' && provenance.contributor_generated === true;
     if (!sample.source_release_eligible && !isPendingContributorSource) {
       const err = new Error('This source prompt has not passed provenance and rights review');
